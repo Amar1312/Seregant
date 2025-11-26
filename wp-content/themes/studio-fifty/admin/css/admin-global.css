@@ -1,0 +1,67 @@
+/*
+1. GENERAL
+2. METABOX
+3. MEGAMENU
+*/
+
+/* ****************
+    1. GENERAL
+******************* */
+
+.clear { clear: both; }
+.left { float: left; }
+.right { float: right; }
+.center { text-align: center; }
+hr { border: none 0; outline: 0; height: 1px; clear: both; border-top: 1px solid #dfdfdf; border-bottom: 1px solid #f1f1f1; }
+.postbox button.handlediv { position: relative; z-index: 1; }
+div.rs-update-notice-wrap { display: none !important; }
+#revslider-update,
+.mk_hidden { display: none; }
+
+/* ****************
+    2. METABOX
+******************* */
+#page_metabox .inside,
+#portfolio_metabox .inside { max-width: 1100px; border: 0; }
+.postbox-header { background: #f2f2f2; }
+.post-meta-description { color: #777; font-size: 14px; margin-top: 5px; margin-bottom: 10px; }
+.post-meta-option { padding: 20px 0 20px 0; box-sizing: border-box; border-top: 1px solid #eee; width: 100%; }
+.post-meta-option .post-meta-title-wrapper { display: inline-block; width: 60%; margin-right: 20px; }
+.post-meta-option .post-meta-title-field { display: inline-block; width: calc(40% - 20px); vertical-align: top; }
+.post-meta-option select { width: 100%; }
+.post-meta-description strong { color: #444; }
+.post-meta-option textarea.blur,
+.post-meta-option input[type=text].blur { color: #ccc; }
+.swm-meta-radios label { margin-right: 20px; vertical-align: text-top; }
+.swm-buttonset { border: 1px solid rgba(0, 0, 0, .1); display: inline-block; font-size: 14px; padding: 0; line-height: normal; border-radius: 3px; overflow: hidden }
+.swm-buttonset label { padding: 5px 10px; border-color: #eee; border-left: 1px solid rgba(0, 0, 0, .1); display: inline-block; float: left }
+.swm-buttonset label.ui-state-default { background: #fff }
+.swm-buttonset label.ui-state-hover { background: rgba(0, 0, 0, .05) }
+.swm-buttonset label.ui-button.ui-state-active { color: #fff; background: #008ec2 }
+.swm-buttonset label.ui-button { border: 0; line-height: normal; height: auto; width: auto; box-shadow: none; border-left: 1px solid rgba(0, 0, 0, .1); border-radius: 0; background: #fff; }
+.ui-button-text-only .ui-button-text { padding: 0 }
+.ui-buttonset .ui-button { margin-right: 0 }
+.swm_meta_section_link { margin-top: -30px; border: 0; padding-bottom: 10px; }
+.swm-meta-transparent-header { margin-bottom: 30px; margin-top: -20px; }
+#page-option-swm-meta-content-layout,
+#portfolio-option-swm-portfolio-item-image-orientation { border: 0; }
+
+/* ****************
+    3. MEGAMENU
+******************* */
+.mkMegamenuFieldTitle { position: relative; display: none; background: #2271b1; color: #fff; border-radius: 3px; padding: 0 15px 0 30px; height: 30px; line-height: 30px; cursor: pointer; margin: 10px 0 5px; }
+.mkMegamenuFieldTitle:before { content: '+'; position: absolute; top: 50%; width: 20px; text-align: center; margin-top: -17px; left: 10px; font-size: 18px; }
+.mkMegamenuFieldTitle:hover { background: #135e96; }
+.mkMegamenuFieldTitle.iMinus:before { content: '-'; font-size: 20px; }
+.menu-item-depth-0 .mkMegamenuFieldTitle { display: inline-block; }
+.mkMegamenuFields { display: block; background: #f2f2f2; padding: 15px 20px; border-radius: 3px; margin: 0 0 10px 0; }
+.mkMegamenuFields p { margin-bottom: 25px; }
+.mk-megamanu-title { width: 160px; display: inline-block; }
+.mkMegamenuFields input,
+.mkMegamenuFields select { width: calc(100% - 170px); }
+.mk-customwidth-fields { display: none; }
+#wpwrap .ocdi .plugin-item-wpforms-lite,
+#wpwrap .ocdi .plugin-item-all-in-one-seo-pack,
+#wpwrap .ocdi .plugin-item-google-analytics-for-wordpress,
+.ocdi-install-plugins-content-content .ocdi-content-notice--warning { display: none; }
+#adminmenu li.toplevel_page_swm-theme-panel > a { background: #555; }

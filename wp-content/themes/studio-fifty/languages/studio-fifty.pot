@@ -1,0 +1,1594 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: en_US\n"
+"POT-Creation-Date: 2024-12-05 11:17+0530\n"
+"PO-Revision-Date: 2019-06-22 10:08+0530\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.5\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_x;_n;esc_html__;esc_attr__;_c;esc_html_e\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPath-1: parts\n"
+"X-Poedit-SearchPath-2: functions\n"
+"X-Poedit-SearchPath-3: plugins\n"
+"X-Poedit-SearchPath-4: customizer\n"
+"X-Poedit-SearchPath-5: woocommerce\n"
+"X-Poedit-SearchPath-6: admin\n"
+"X-Poedit-SearchPath-7: inc\n"
+"X-Poedit-SearchPathExcluded-0: css\n"
+"X-Poedit-SearchPathExcluded-1: images\n"
+"X-Poedit-SearchPathExcluded-2: js\n"
+"X-Poedit-SearchPathExcluded-3: webfonts\n"
+
+#: 404.php:14
+msgid "Oops! Page is not available."
+msgstr ""
+
+#: 404.php:15
+msgid ""
+"The page you are looking for was moved, removed, renamed, or never existed."
+msgstr ""
+
+#: 404.php:17
+msgid "Back to Home"
+msgstr ""
+
+#: admin/theme-dashboard.php:14
+msgid "Theme Panel"
+msgstr ""
+
+#: admin/theme-dashboard.php:17
+msgid "Theme Dashboard"
+msgstr ""
+
+#: admin/theme-dashboard.php:20 admin/theme-dashboard.php:141
+msgid "Import Demo"
+msgstr ""
+
+#: admin/theme-dashboard.php:23
+msgid "Theme Options"
+msgstr ""
+
+#: admin/theme-dashboard.php:36
+msgid "Done!"
+msgstr ""
+
+#: admin/theme-dashboard.php:42
+msgid "Theme Setup Steps"
+msgstr ""
+
+#: admin/theme-dashboard.php:47
+msgid "1."
+msgstr ""
+
+#: admin/theme-dashboard.php:48
+msgid "Child Theme Installation"
+msgstr ""
+
+#: admin/theme-dashboard.php:48
+msgid "(optional)"
+msgstr ""
+
+#: admin/theme-dashboard.php:54
+msgid ""
+"We strongly recommend installing a Child Theme on this step. It saves you "
+"from losing any changes you make to the theme files during updates. Even if "
+"you're not going to do that we still recommend it."
+msgstr ""
+
+#: admin/theme-dashboard.php:57
+msgid "Go to Admin > Appearance > Themes"
+msgstr ""
+
+#: admin/theme-dashboard.php:58
+msgid "Click on \"Add New\" button."
+msgstr ""
+
+#: admin/theme-dashboard.php:59
+msgid "Click on \"Upload Theme\" button."
+msgstr ""
+
+#: admin/theme-dashboard.php:60
+msgid "Click on \"Choose file\" button."
+msgstr ""
+
+#: admin/theme-dashboard.php:61
+msgid "Select child theme zip file from main downloaded file."
+msgstr ""
+
+#: admin/theme-dashboard.php:62
+msgid "Click on \"Install Now\" button and activate the child theme."
+msgstr ""
+
+#: admin/theme-dashboard.php:69
+msgid "Install Child Theme"
+msgstr ""
+
+#: admin/theme-dashboard.php:80
+msgid "2."
+msgstr ""
+
+#: admin/theme-dashboard.php:81
+msgid "Plugins Installation"
+msgstr ""
+
+#: admin/theme-dashboard.php:87
+msgid ""
+"Install and activate theme-related plugins. You can add and remove plugins "
+"later on from within WordPress."
+msgstr ""
+
+#: admin/theme-dashboard.php:90
+msgid "Go to Admin > Appearance > Install Plugins"
+msgstr ""
+
+#: admin/theme-dashboard.php:91
+msgid "Install and Activate all required plugins."
+msgstr ""
+
+#: admin/theme-dashboard.php:106
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:336
+msgid "Install Plugins"
+msgstr ""
+
+#: admin/theme-dashboard.php:118
+msgid "3."
+msgstr ""
+
+#: admin/theme-dashboard.php:119
+msgid "Import Demo Content"
+msgstr ""
+
+#: admin/theme-dashboard.php:125
+msgid ""
+"Importing the theme’s sample content can be helpful to see how the theme "
+"works and to have a great starting point to make your website. You’ll be "
+"able to delete everything at any time and only keep what you need."
+msgstr ""
+
+#: admin/theme-dashboard.php:128
+msgid "Go to Admin > Appearance > Import Demo Data"
+msgstr ""
+
+#: admin/theme-dashboard.php:129
+msgid "Click on \"Import Demo Data\" button."
+msgstr ""
+
+#: admin/theme-dashboard.php:130
+msgid "Click on \"Continue & Import\" button."
+msgstr ""
+
+#: admin/theme-dashboard.php:154
+msgid "System Information"
+msgstr ""
+
+#: admin/theme-dashboard.php:155
+msgid "Here is an overview of your current server configuration info."
+msgstr ""
+
+#: admin/theme-dashboard.php:161
+msgid "PHP Version"
+msgstr ""
+
+#: admin/theme-dashboard.php:167
+msgid "WordPress Version"
+msgstr ""
+
+#: admin/theme-dashboard.php:173
+msgid "Max Upload Size"
+msgstr ""
+
+#: admin/theme-dashboard.php:177
+msgid ""
+"The largest filesize that can be uploaded to your WordPress installation. "
+"Please adjust this value to 64 in order to meet the theme requirements. "
+msgstr ""
+
+#: admin/theme-dashboard.php:180
+msgid "Post Max Size"
+msgstr ""
+
+#: admin/theme-dashboard.php:184
+msgid ""
+"The largest filesize that can be contained in one post. Please adjust this "
+"value to 64 in order to meet the theme requirements. "
+msgstr ""
+
+#: admin/theme-dashboard.php:187
+msgid "PHP Memory Limit"
+msgstr ""
+
+#: admin/theme-dashboard.php:191
+msgid ""
+"The current value is insufficient to properly support the theme. Please "
+"adjust this value to 256 in order to meet the theme requirements. "
+msgstr ""
+
+#: admin/theme-dashboard.php:194
+msgid "Max. Execution Time (sec)"
+msgstr ""
+
+#: admin/theme-dashboard.php:198
+msgid ""
+"The amount of time (in seconds) that your site will spend on a single "
+"operation before timing out (to avoid server lockups). Please adjust this "
+"value to 300 in order to meet the theme requirements. "
+msgstr ""
+
+#: admin/theme-dashboard.php:201
+msgid "Max Input Time"
+msgstr ""
+
+#: admin/theme-dashboard.php:205
+msgid ""
+"The current value is insufficient to properly support the theme. Please "
+"adjust this value to 1000 in order to meet the theme requirements. "
+msgstr ""
+
+#: admin/theme-dashboard.php:208
+msgid "PHP Max Input Vars"
+msgstr ""
+
+#: admin/theme-dashboard.php:212
+msgid ""
+"The maximum number of variables your server can use for a single function to "
+"avoid overloads. Please adjust this value to 4000+ in order to meet the "
+"theme requirements. "
+msgstr ""
+
+#: admin/theme-dashboard.php:215
+msgid "XML Reader Installed"
+msgstr ""
+
+#: admin/theme-dashboard.php:219
+msgid ""
+"Demo content import requires XMLReader extension to be installed. Please "
+"contact your web hosting provider and ask them to install and activate the "
+"XMLReader PHP extension."
+msgstr ""
+
+#: comments.php:7
+msgid "This post is password protected. Enter the password to view comments."
+msgstr ""
+
+#: comments.php:21
+msgid "No Comments"
+msgstr ""
+
+#: comments.php:21
+msgid "One Comment"
+msgstr ""
+
+#: comments.php:21
+msgid "% Comments"
+msgstr ""
+
+#: comments.php:57
+msgid "Comments are closed."
+msgstr ""
+
+#: comments.php:77
+msgid "Post Comment"
+msgstr ""
+
+#: comments.php:78
+msgid "Cancel Reply"
+msgstr ""
+
+#: customizer/arrays.php:27
+msgid "Standard"
+msgstr ""
+
+#: customizer/arrays.php:28
+msgid "Standard - Alternate"
+msgstr ""
+
+#: customizer/arrays.php:29
+msgid "Full Width Image"
+msgstr ""
+
+#: customizer/arrays.php:35 customizer/arrays.php:123 customizer/arrays.php:183
+msgid "Default"
+msgstr ""
+
+#: customizer/arrays.php:36 customizer/arrays.php:87 customizer/arrays.php:124
+msgid "Custom"
+msgstr ""
+
+#: customizer/arrays.php:42
+msgid "Entire Site"
+msgstr ""
+
+#: customizer/arrays.php:43
+msgid "On All Pages"
+msgstr ""
+
+#: customizer/arrays.php:44
+msgid "On All Posts"
+msgstr ""
+
+#: customizer/arrays.php:50
+msgid "Fade"
+msgstr ""
+
+#: customizer/arrays.php:51
+msgid "Bounce Dots"
+msgstr ""
+
+#: customizer/arrays.php:52
+msgid "Chase"
+msgstr ""
+
+#: customizer/arrays.php:53
+msgid "Circular Spin"
+msgstr ""
+
+#: customizer/arrays.php:54
+msgid "Dot Loading"
+msgstr ""
+
+#: customizer/arrays.php:55
+msgid "Five Dots"
+msgstr ""
+
+#: customizer/arrays.php:56
+msgid "Flow Dots"
+msgstr ""
+
+#: customizer/arrays.php:57
+msgid "Fold"
+msgstr ""
+
+#: customizer/arrays.php:58
+msgid "Horizontal Lines"
+msgstr ""
+
+#: customizer/arrays.php:59
+msgid "Kinetex Network"
+msgstr ""
+
+#: customizer/arrays.php:60
+msgid "Square"
+msgstr ""
+
+#: customizer/arrays.php:61
+msgid "Swing Dots"
+msgstr ""
+
+#: customizer/arrays.php:62
+msgid "Wandering Cubes"
+msgstr ""
+
+#: customizer/arrays.php:63
+msgid "Wave"
+msgstr ""
+
+#: customizer/arrays.php:69
+msgid "Normal"
+msgstr ""
+
+#: customizer/arrays.php:70
+msgid "Italic"
+msgstr ""
+
+#: customizer/arrays.php:76
+msgid "Thumbnail"
+msgstr ""
+
+#: customizer/arrays.php:77 customizer/fonts.php:5116
+msgid "Medium"
+msgstr ""
+
+#: customizer/arrays.php:78
+msgid "Large"
+msgstr ""
+
+#: customizer/arrays.php:84 customizer/arrays.php:158
+msgid "None"
+msgstr ""
+
+#: customizer/arrays.php:85
+msgid "Google Fonts"
+msgstr ""
+
+#: customizer/arrays.php:86
+msgid "Adobe Fonts"
+msgstr ""
+
+#: customizer/arrays.php:93
+msgid "100 - Thin"
+msgstr ""
+
+#: customizer/arrays.php:94
+msgid "200 - Extra Light"
+msgstr ""
+
+#: customizer/arrays.php:95
+msgid "300 - Light"
+msgstr ""
+
+#: customizer/arrays.php:96
+msgid "400 - Regular"
+msgstr ""
+
+#: customizer/arrays.php:97
+msgid "500 - Medium"
+msgstr ""
+
+#: customizer/arrays.php:98
+msgid "600 - Semi Bold"
+msgstr ""
+
+#: customizer/arrays.php:99
+msgid "700 - Bold"
+msgstr ""
+
+#: customizer/arrays.php:100
+msgid "800 - Extra Bold"
+msgstr ""
+
+#: customizer/arrays.php:101
+msgid "900 - Black"
+msgstr ""
+
+#: customizer/arrays.php:107
+msgid "Dark 1"
+msgstr ""
+
+#: customizer/arrays.php:108
+msgid "Dark 2"
+msgstr ""
+
+#: customizer/arrays.php:109
+msgid "Light 1"
+msgstr ""
+
+#: customizer/arrays.php:110
+msgid "Light 2"
+msgstr ""
+
+#: customizer/arrays.php:116 footer.php:80
+msgid "Top"
+msgstr ""
+
+#: customizer/arrays.php:117 customizer/arrays.php:150
+msgid "Bottom"
+msgstr ""
+
+#: customizer/arrays.php:125
+msgid "Hide Header"
+msgstr ""
+
+#: customizer/arrays.php:131 customizer/fonts.php:5112
+msgid "Light"
+msgstr ""
+
+#: customizer/arrays.php:132
+msgid "Dark"
+msgstr ""
+
+#: customizer/arrays.php:138
+msgid "Arrow"
+msgstr ""
+
+#: customizer/arrays.php:139
+msgid "Long Arrow"
+msgstr ""
+
+#: customizer/arrays.php:140
+msgid "Caret"
+msgstr ""
+
+#: customizer/arrays.php:141
+msgid "Chevron"
+msgstr ""
+
+#: customizer/arrays.php:142
+msgid "Angle"
+msgstr ""
+
+#: customizer/arrays.php:143
+msgid "Double Angle"
+msgstr ""
+
+#: customizer/arrays.php:144
+msgid "Hand Point"
+msgstr ""
+
+#: customizer/arrays.php:151 customizer/arrays.php:175
+msgid "Left"
+msgstr ""
+
+#: customizer/arrays.php:152 customizer/arrays.php:177
+msgid "Right"
+msgstr ""
+
+#: customizer/arrays.php:159
+msgid "Uppercase"
+msgstr ""
+
+#: customizer/arrays.php:160
+msgid "Lowercase"
+msgstr ""
+
+#: customizer/arrays.php:166
+msgid "Content Left - Sidebar Right"
+msgstr ""
+
+#: customizer/arrays.php:167
+msgid "Content Right - Sidebar Left"
+msgstr ""
+
+#: customizer/arrays.php:168
+msgid "No Sidebar"
+msgstr ""
+
+#: customizer/arrays.php:169
+msgid "100% Width - Full Screen"
+msgstr ""
+
+#: customizer/arrays.php:176
+msgid "Center"
+msgstr ""
+
+#: customizer/arrays.php:184
+msgid "Cover"
+msgstr ""
+
+#: customizer/arrays.php:185
+msgid "Stretched"
+msgstr ""
+
+#: customizer/arrays.php:186
+msgid "Repeat"
+msgstr ""
+
+#: customizer/arrays.php:187
+msgid "Fixed Top"
+msgstr ""
+
+#: customizer/arrays.php:188
+msgid "Fixed Center"
+msgstr ""
+
+#: customizer/arrays.php:189
+msgid "Fixed Bottom"
+msgstr ""
+
+#: customizer/arrays.php:190
+msgid "Repeat-x"
+msgstr ""
+
+#: customizer/arrays.php:191
+msgid "Repeat-y"
+msgstr ""
+
+#: customizer/arrays.php:192
+msgid "Inherit"
+msgstr ""
+
+#: customizer/controls.php:67
+#, php-format
+msgid ""
+"Section doesn't exist. Create section from Admin > Sections > %sAdd New%s"
+msgstr ""
+
+#: customizer/customizer.php:48
+msgid "Loading"
+msgstr ""
+
+#: customizer/customizer.php:48
+msgid "Customizer"
+msgstr ""
+
+#: customizer/fonts.php:5108
+msgid "Thin"
+msgstr ""
+
+#: customizer/fonts.php:5109
+msgid "Thin Italic"
+msgstr ""
+
+#: customizer/fonts.php:5110
+msgid "Extra Light"
+msgstr ""
+
+#: customizer/fonts.php:5111
+msgid "Extra Light Italic"
+msgstr ""
+
+#: customizer/fonts.php:5113
+msgid "Light Italic"
+msgstr ""
+
+#: customizer/fonts.php:5114
+msgid "Regular"
+msgstr ""
+
+#: customizer/fonts.php:5115
+msgid "Regular Italic"
+msgstr ""
+
+#: customizer/fonts.php:5117
+msgid "Medium Italic"
+msgstr ""
+
+#: customizer/fonts.php:5118
+msgid "Semi Bold"
+msgstr ""
+
+#: customizer/fonts.php:5119
+msgid "Semi Bold Italic"
+msgstr ""
+
+#: customizer/fonts.php:5120
+msgid "Bold"
+msgstr ""
+
+#: customizer/fonts.php:5121
+msgid "Bold Italic"
+msgstr ""
+
+#: customizer/fonts.php:5122
+msgid "Extra Bold"
+msgstr ""
+
+#: customizer/fonts.php:5123
+msgid "Extra Bold Italic"
+msgstr ""
+
+#: customizer/fonts.php:5124
+msgid "Black"
+msgstr ""
+
+#: customizer/fonts.php:5125
+msgid "Black Italic"
+msgstr ""
+
+#: customizer/theme-options.php:137
+#, php-format
+msgid "%sEdit Selected Page Header Section%s"
+msgstr ""
+
+#: customizer/theme-options.php:159
+#, php-format
+msgid "%sEdit Selected Title Bar Section%s"
+msgstr ""
+
+#: customizer/theme-options.php:186
+#, php-format
+msgid "%sEdit Selected Page Footer Section%s"
+msgstr ""
+
+#: customizer/theme-options.php:473
+msgid "Headings"
+msgstr ""
+
+#: customizer/theme-options.php:474 customizer/theme-options.php:500
+msgid "Header"
+msgstr ""
+
+#: customizer/theme-options.php:475 functions/helpers.php:45
+#: functions/helpers.php:58
+msgid "Blog"
+msgstr ""
+
+#: customizer/theme-options.php:476
+msgid "Shop"
+msgstr ""
+
+#: customizer/theme-options.php:488
+msgid "General"
+msgstr ""
+
+#: customizer/theme-options.php:489
+msgid "Layout"
+msgstr ""
+
+#: customizer/theme-options.php:490
+msgid "Colors"
+msgstr ""
+
+#: customizer/theme-options.php:491
+msgid "Fonts"
+msgstr ""
+
+#: customizer/theme-options.php:493
+msgid "Headings 1 (H1)"
+msgstr ""
+
+#: customizer/theme-options.php:494
+msgid "Headings 2 (H2)"
+msgstr ""
+
+#: customizer/theme-options.php:495
+msgid "Headings 3 (H3)"
+msgstr ""
+
+#: customizer/theme-options.php:496
+msgid "Headings 4 (H4)"
+msgstr ""
+
+#: customizer/theme-options.php:497
+msgid "Headings 5 (H5)"
+msgstr ""
+
+#: customizer/theme-options.php:498
+msgid "Headings 6 (H6)"
+msgstr ""
+
+#: customizer/theme-options.php:501
+msgid "Title Bar"
+msgstr ""
+
+#: customizer/theme-options.php:502 customizer/translations.php:61
+msgid "Footer"
+msgstr ""
+
+#: customizer/theme-options.php:503
+msgid "Blog List"
+msgstr ""
+
+#: customizer/theme-options.php:504
+msgid "Blog Single"
+msgstr ""
+
+#: customizer/theme-options.php:505
+msgid "Search Result Page"
+msgstr ""
+
+#: customizer/theme-options.php:506
+msgid "Shop List Page"
+msgstr ""
+
+#: customizer/theme-options.php:507
+msgid "Shop Signel Page"
+msgstr ""
+
+#: customizer/theme-options.php:508
+msgid "Cart Page"
+msgstr ""
+
+#: customizer/theme-options.php:544 functions/helpers.php:70
+#: functions/helpers.php:653
+#, php-format
+msgid "%s"
+msgstr ""
+
+#: customizer/theme-options.php:695
+msgid "Title Bar Custom Posts Support"
+msgstr ""
+
+#: customizer/theme-options.php:698
+msgid ""
+"Check post types to set page title, breadcrumbs, post meta etc. options for "
+"posts single page."
+msgstr ""
+
+#: customizer/translations.php:15
+msgid "Headings Font"
+msgstr ""
+
+#: customizer/translations.php:16
+msgid "Body Font"
+msgstr ""
+
+#: customizer/translations.php:19 customizer/translations.php:55
+msgid "Page Preloader"
+msgstr ""
+
+#: customizer/translations.php:20
+msgid "Smooth Scroll"
+msgstr ""
+
+#: customizer/translations.php:21
+msgid "Scroll To Top Button"
+msgstr ""
+
+#: customizer/translations.php:22
+msgid "Comments"
+msgstr ""
+
+#: customizer/translations.php:23
+msgid "Reading Progress Bar"
+msgstr ""
+
+#: customizer/translations.php:25
+msgid ""
+"Add a slightly darker color from the primary background color for "
+"application in tags hover, form fields, etc."
+msgstr ""
+
+#: customizer/translations.php:26
+msgid ""
+"Border color for form borders, link list separator borders, tags borders etc."
+msgstr ""
+
+#: customizer/translations.php:36
+msgid "Responsive 1366 Typography"
+msgstr ""
+
+#: customizer/translations.php:37
+msgid "Responsive 1024 Typography"
+msgstr ""
+
+#: customizer/translations.php:38
+msgid "Responsive 768 Typography"
+msgstr ""
+
+#: customizer/translations.php:40
+msgid "Page Content Padding"
+msgstr ""
+
+#: customizer/translations.php:42
+msgid "Page - Titlebar"
+msgstr ""
+
+#: customizer/translations.php:43
+msgid "Post Single - Titlebar"
+msgstr ""
+
+#: customizer/translations.php:45
+msgid "Logo"
+msgstr ""
+
+#: customizer/translations.php:46 customizer/translations.php:49
+msgid "Post Title"
+msgstr ""
+
+#: customizer/translations.php:47 customizer/translations.php:50
+msgid "Post Meta"
+msgstr ""
+
+#: customizer/translations.php:48
+msgid "Archives Pages Options"
+msgstr ""
+
+#: customizer/translations.php:51
+msgid "Post Sections"
+msgstr ""
+
+#: customizer/translations.php:52 parts/related-posts.php:16
+msgid "Related Posts"
+msgstr ""
+
+#: customizer/translations.php:53
+msgid "Sections Title"
+msgstr ""
+
+#: customizer/translations.php:56
+msgid "Button"
+msgstr ""
+
+#: customizer/translations.php:57
+msgid "Pagination"
+msgstr ""
+
+#: customizer/translations.php:58
+msgid "Sidebar"
+msgstr ""
+
+#: customizer/translations.php:59
+msgid "Title bar"
+msgstr ""
+
+#: customizer/translations.php:60
+msgid "Mobile Menu"
+msgstr ""
+
+#: customizer/translations.php:62
+msgid "Shop List"
+msgstr ""
+
+#: customizer/translations.php:63
+msgid "Shop Single"
+msgstr ""
+
+#: customizer/translations.php:64
+msgid "Cursor"
+msgstr ""
+
+#: customizer/translations.php:66
+msgid "Thumbnail Gallery"
+msgstr ""
+
+#: customizer/translations.php:68
+msgid ""
+"Retina Ready Image logo. It should be twice the size of the normal logo. For "
+"instance, a 200x100 logo will display at 100x50."
+msgstr ""
+
+#: customizer/translations.php:70
+msgid ""
+"Apply styles to section titles, such as the \"Leave a Comment\" form on the "
+"blog single page."
+msgstr ""
+
+#: customizer/translations.php:71
+msgid ""
+"If you are not using the excerpt box to display summary text, you can "
+"control the summary text from the <strong>content</strong> text. If you add "
+"summary text in the post excerpt section, it will display all excerpt "
+"content."
+msgstr ""
+
+#: customizer/translations.php:72
+msgid ""
+"Select your preferred sidebar for blog pages, such as archives, categories, "
+"author, and tags, etc."
+msgstr ""
+
+#: customizer/translations.php:73
+msgid ""
+"If the selected body font family offers the \"Light,\" \"Medium,\" \"Semi-"
+"Bold,\" and \"Bold\" options, you can enable or disable them using the "
+"corresponding on/off options for various styles in the site body text."
+msgstr ""
+
+#: customizer/translations.php:74
+msgid ""
+"Set the padding to be applied to page content in the specified format: top "
+"right bottom left (e.g. 10px 5px 10px 5px)"
+msgstr ""
+
+#: customizer/translations.php:75
+msgid "Color reference: Admin > Appearance > Customize > Color"
+msgstr ""
+
+#: customizer/translations.php:77
+#, php-format
+msgid "%1$s Date Format Reference %2$s"
+msgstr ""
+
+#: customizer/translations.php:79
+#, php-format
+msgid ""
+"Note: Enable or disable share post <strong>social icons</strong> through "
+"Admin > Theme Panel > %sAdvanced Settings%s > Social Icons"
+msgstr ""
+
+#: customizer/translations.php:81
+msgid "Custom colors for \"Default\" footer content"
+msgstr ""
+
+#: customizer/translations.php:82
+msgid "Custom colors for \"Default\" Titlebar"
+msgstr ""
+
+#: customizer/translations.php:83
+msgid ""
+"Enabling this option will display a percentage value mark instead of a sale "
+"label on products."
+msgstr ""
+
+#: functions/helpers.php:16 functions/helpers.php:19 functions/helpers.php:22
+#, php-format
+msgid "Archive: %s"
+msgstr ""
+
+#: functions/helpers.php:25
+msgid "Author Archives"
+msgstr ""
+
+#: functions/helpers.php:35
+msgid "Error Page"
+msgstr ""
+
+#: functions/helpers.php:55
+msgid "Search"
+msgstr ""
+
+#: functions/helpers.php:261
+msgid "0 Comments"
+msgstr ""
+
+#: functions/helpers.php:263
+msgid " Comments"
+msgstr ""
+
+#: functions/helpers.php:265
+msgid "1 Comment"
+msgstr ""
+
+#: functions/helpers.php:391 single.php:90
+msgid "Prev"
+msgstr ""
+
+#: functions/helpers.php:394 single.php:94
+msgid "Next"
+msgstr ""
+
+#: functions/helpers.php:453
+msgid "Next Page "
+msgstr ""
+
+#: functions/helpers.php:454
+msgid "Previous Page "
+msgstr ""
+
+#: functions/helpers.php:668
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: functions/helpers.php:675
+msgid " (Edit)"
+msgstr ""
+
+#: functions/helpers.php:701
+msgid "Pingback:"
+msgstr ""
+
+#: functions/helpers.php:701
+msgid "(Edit)"
+msgstr ""
+
+#: inc/breadcrumbs.php:17
+msgid "Home"
+msgstr ""
+
+#: inc/breadcrumbs.php:335
+msgid "g:i a"
+msgstr ""
+
+#: inc/breadcrumbs.php:337
+#, php-format
+msgid "Minute %1$s"
+msgstr ""
+
+#: inc/breadcrumbs.php:337
+msgid "i"
+msgstr ""
+
+#: inc/breadcrumbs.php:339
+msgid "g a"
+msgstr ""
+
+#: inc/breadcrumbs.php:352 inc/breadcrumbs.php:358 inc/breadcrumbs.php:363
+#: inc/breadcrumbs.php:368 inc/breadcrumbs.php:424
+msgid "Y"
+msgstr ""
+
+#: inc/breadcrumbs.php:353 inc/breadcrumbs.php:364 inc/breadcrumbs.php:428
+msgid "F"
+msgstr ""
+
+#: inc/breadcrumbs.php:354 inc/breadcrumbs.php:432
+msgid "d"
+msgstr ""
+
+#: inc/breadcrumbs.php:359
+#, php-format
+msgid "Week %1$s"
+msgstr ""
+
+#: inc/breadcrumbs.php:359
+msgid "W"
+msgstr ""
+
+#: inc/breadcrumbs.php:375
+#, php-format
+msgid "Search results for &quot;%1$s&quot;"
+msgstr ""
+
+#: inc/breadcrumbs.php:380
+msgid "404 Error"
+msgstr ""
+
+#: inc/breadcrumbs.php:428
+msgid "F Y"
+msgstr ""
+
+#: inc/breadcrumbs.php:432
+msgid "F j, Y"
+msgstr ""
+
+#: inc/filters.php:61
+msgid ""
+"This content is password protected. To view it please enter your password "
+"below:"
+msgstr ""
+
+#: inc/filters.php:62
+msgid "Password:"
+msgstr ""
+
+#: inc/filters.php:62
+msgid "Submit"
+msgstr ""
+
+#: inc/filters.php:149
+msgid "Your Comment *"
+msgstr ""
+
+#: inc/filters.php:156
+msgid "Your Name *"
+msgstr ""
+
+#: inc/filters.php:157
+msgid "Your Email *"
+msgstr ""
+
+#: inc/filters.php:158 parts/posts/post-author.php:36
+msgid "Website"
+msgstr ""
+
+#: inc/menus.php:7
+msgid "Main Navigation"
+msgstr ""
+
+#: inc/menus.php:8
+msgid "Footer Menu"
+msgstr ""
+
+#: inc/register-widgets.php:8
+msgid "Blog Sidebar"
+msgstr ""
+
+#: inc/register-widgets.php:10
+msgid "Sidebar for blog section"
+msgstr ""
+
+#: inc/register-widgets.php:18
+msgid "Page Sidebar"
+msgstr ""
+
+#: inc/register-widgets.php:27
+msgid "Search Page Sidebar"
+msgstr ""
+
+#: inc/register-widgets.php:29
+msgid "Sidebar for search pages"
+msgstr ""
+
+#: inc/register-widgets.php:37
+msgid "Footer Column 1"
+msgstr ""
+
+#: inc/register-widgets.php:48
+msgid "Footer Column 2"
+msgstr ""
+
+#: inc/register-widgets.php:62
+msgid "Footer Column 3"
+msgstr ""
+
+#: inc/register-widgets.php:77
+msgid "Footer Column 4"
+msgstr ""
+
+#: inc/register-widgets.php:89
+msgid "Shop Page Sidebar"
+msgstr ""
+
+#: parts/posts/post-list.php:42 parts/posts/post-single-title-meta.php:40
+msgid "by"
+msgstr ""
+
+#: plugins/contact-form-7/contact-form-7.php:40
+msgid "Send"
+msgstr ""
+
+#: plugins/one-click-demo-import/swm-one-click-demo-import.php:191
+msgid "One Click Demo Import"
+msgstr ""
+
+#: plugins/one-click-demo-import/swm-one-click-demo-import.php:192
+msgid "Import Demo Data"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:335
+msgid "Install Required Plugins"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:338
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:340
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:341
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:393
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:394
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:909
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2615
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:3662
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:395
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:3241
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:396
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:3034
+msgid "The following plugin was activated successfully:"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:398
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:400
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:402
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:403
+msgid "Dismiss this notice"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:404
+msgid ""
+"There are one or more required or recommended plugins to install, update or "
+"activate."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:405
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:598
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:599
+msgid "Update Required"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:716
+msgid "Set the parent_slug config variable instead."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:1016
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:1016
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:1019
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:1019
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2064
+#, php-format
+msgid "TGMPA v%s"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2355
+msgid "Required"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2358
+msgid "Recommended"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2374
+msgid "WordPress Repository"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2377
+msgid "External Source"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2380
+msgid "Pre-Packaged"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2397
+msgid "Not Installed"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2401
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2403
+msgid "Active"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2409
+msgid "Required Update not Available"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2412
+msgid "Requires Update"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2415
+msgid "Update recommended"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2424
+#, php-format
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2474
+#, php-format
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2478
+#, php-format
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2482
+#, php-format
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2564
+msgid "unknown"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2572
+msgid "Installed version:"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2580
+msgid "Minimum required version:"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2592
+msgid "Available version:"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2615
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2629
+msgid "Plugin"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2630
+msgid "Source"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2631
+msgid "Type"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2635
+msgid "Version"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2636
+msgid "Status"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2685
+#, php-format
+msgid "Install %2$s"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2690
+#, php-format
+msgid "Update %2$s"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2696
+#, php-format
+msgid "Activate %2$s"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2766
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2799
+msgid "Install"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2805
+msgid "Update"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2808
+msgid "Activate"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2839
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2841
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2882
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2884
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:2990
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:3016
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:3240
+msgid "Plugin activation failed."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:3580
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:3583
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:3585
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:3589
+msgid ""
+"The installation and activation process is starting. This process may take a "
+"while on some hosts, so please be patient."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:3591
+#, php-format
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:3591
+msgid "Show Details"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:3591
+msgid "Hide Details"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:3592
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:3594
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:3597
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:3599
+#, php-format
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:3600
+msgid "All installations have been completed."
+msgstr ""
+
+#: plugins/tgm-plugin-activation/class-tgm-plugin-activation.php:3602
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: search.php:25
+#, php-format
+msgid "Search: %1$s"
+msgstr ""
+
+#: search.php:29
+msgid "If you're not happy with the results, please do another search."
+msgstr ""
+
+#: search.php:90
+msgid " No posts were found for provided query parameters."
+msgstr ""
+
+#: woocommerce/shop-list.php:236
+msgid "Sale"
+msgstr ""
+
+#: woocommerce/shop-single.php:68 woocommerce/shop-single.php:69
+msgid "Name"
+msgstr ""
+
+#: woocommerce/shop-single.php:72 woocommerce/shop-single.php:73
+msgid "Email"
+msgstr ""
+
+#: woocommerce/shop-single.php:77
+msgid "Your rating"
+msgstr ""
+
+#: woocommerce/shop-single.php:78
+msgid "Rate&hellip;"
+msgstr ""
+
+#: woocommerce/shop-single.php:79
+msgid "Perfect"
+msgstr ""
+
+#: woocommerce/shop-single.php:80
+msgid "Good"
+msgstr ""
+
+#: woocommerce/shop-single.php:81
+msgid "Average"
+msgstr ""
+
+#: woocommerce/shop-single.php:82
+msgid "Not that bad"
+msgstr ""
+
+#: woocommerce/shop-single.php:83
+msgid "Very poor"
+msgstr ""
+
+#: woocommerce/shop-single.php:87
+msgid "Your review"
+msgstr ""
+
+#: woocommerce/templates/content-widget-reviews.php:41
+#, php-format
+msgid "by %s"
+msgstr ""
+
+#: woocommerce/templates/single-product/meta.php:31
+msgid "SKU:"
+msgstr ""
+
+#: woocommerce/templates/single-product/meta.php:32
+msgid "N/A"
+msgstr ""
+
+#: woocommerce/templates/single-product/meta.php:37
+msgid "Category:"
+msgstr ""
+
+#: woocommerce/templates/single-product/meta.php:39
+msgid "Tag:"
+msgstr ""

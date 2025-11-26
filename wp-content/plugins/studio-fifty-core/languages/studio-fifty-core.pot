@@ -1,0 +1,7148 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Studio Fifty Core\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-12-05 11:16+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Generator: Poedit 3.5\n"
+"X-Loco-Version: 2.2.0; wp-5.0.2\n"
+"X-Poedit-KeywordsList: __;_e;_x;_n;esc_html__;esc_attr__;_c;esc_attr_e;"
+"esc_html_e\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SearchPath-0: elements\n"
+"X-Poedit-SearchPath-1: functions\n"
+"X-Poedit-SearchPath-2: meta-box\n"
+"X-Poedit-SearchPath-3: options\n"
+"X-Poedit-SearchPath-4: post-types\n"
+"X-Poedit-SearchPath-5: sidebars\n"
+"X-Poedit-SearchPath-6: widgets\n"
+"X-Poedit-SearchPath-7: sections\n"
+"X-Poedit-SearchPath-8: studio-fifty-core.php\n"
+"X-Poedit-SearchPathExcluded-0: assets\n"
+
+#: elements/allelements/accordion.php:7 elements/allelements/accordion.php:164
+msgid "Accordion"
+msgstr ""
+
+#: elements/allelements/accordion.php:18 elements/allelements/video.php:634
+msgid "Select"
+msgstr ""
+
+#: elements/allelements/accordion.php:25
+msgid "No saved templates found!"
+msgstr ""
+
+#: elements/allelements/accordion.php:38
+#: elements/allelements/services-accordion.php:21
+msgid "Unique Tab Id"
+msgstr ""
+
+#: elements/allelements/accordion.php:44
+#: elements/allelements/animated-title.php:19
+#: elements/allelements/animated-title.php:343
+#: elements/allelements/awards.php:24
+#: elements/allelements/background-switcher.php:21
+#: elements/allelements/background-switcher.php:24
+#: elements/allelements/background-switcher.php:141
+#: elements/allelements/basic-slider.php:21
+#: elements/allelements/carousel-slider.php:22
+#: elements/allelements/carousel-slider.php:25
+#: elements/allelements/counter.php:19
+#: elements/allelements/interactive-showcase.php:24
+#: elements/allelements/portfolio-accordion.php:24
+#: elements/allelements/portfolio-slider.php:22
+#: elements/allelements/pricing-table.php:18
+#: elements/allelements/pricing-table.php:199
+#: elements/allelements/service-box.php:18
+#: elements/allelements/service-list.php:20
+#: elements/allelements/service-list.php:107
+#: elements/allelements/services-accordion.php:27
+#: elements/allelements/services-slider.php:22
+#: elements/allelements/tabs-slider.php:22
+#: elements/allelements/tabs-slider.php:25 elements/allelements/team.php:200
+#: elements/allelements/thumbnail-slider.php:96
+#: elements/allelements/title.php:7 elements/allelements/title.php:19
+#: elements/allelements/video-icon.php:81 elements/arrays.php:104
+#: post-types/portfolio.php:86
+msgid "Title"
+msgstr ""
+
+#: elements/allelements/accordion.php:46
+msgid "Title Text"
+msgstr ""
+
+#: elements/allelements/accordion.php:50
+#: elements/allelements/service-list.php:30 elements/allelements/title.php:27
+msgid "Title Prefix Text"
+msgstr ""
+
+#: elements/allelements/accordion.php:55 elements/allelements/button.php:32
+#: elements/allelements/cart.php:30 elements/allelements/circle-text.php:87
+#: elements/allelements/icon-button.php:179
+#: elements/allelements/icon-list.php:48 elements/allelements/icon-list.php:65
+#: elements/allelements/pricing-table.php:119
+#: elements/allelements/service-list-alt.php:41
+#: elements/allelements/service-list-alt.php:48
+#: elements/allelements/service-list.php:58
+#: elements/allelements/service-list.php:74
+#: elements/allelements/video-icon.php:34 elements/allelements/video.php:382
+#: elements/allelements/video.php:407 elements/arrays.php:147
+#: elements/arrays.php:193 options/includes/class-theme-settings.php:58
+msgid "Icon"
+msgstr ""
+
+#: elements/allelements/accordion.php:61
+msgid "Content Type"
+msgstr ""
+
+#: elements/allelements/accordion.php:67
+#: elements/allelements/animated-title.php:16 elements/arrays.php:229
+msgid "Content"
+msgstr ""
+
+#: elements/allelements/accordion.php:75 elements/allelements/awards.php:51
+#: elements/allelements/background-switcher.php:41
+#: elements/allelements/icon-list.php:49 elements/allelements/icon-list.php:72
+#: elements/allelements/image.php:7 elements/allelements/image.php:19
+#: elements/allelements/image.php:405 elements/allelements/media-reveal.php:28
+#: elements/allelements/moving-gallery.php:22
+#: elements/allelements/portfolio-accordion.php:66
+#: elements/allelements/portfolio-slider.php:44
+#: elements/allelements/service-box.php:50
+#: elements/allelements/service-list-alt.php:42
+#: elements/allelements/service-list-alt.php:55
+#: elements/allelements/service-list.php:62
+#: elements/allelements/service-list.php:86
+#: elements/allelements/services-accordion.php:50
+#: elements/allelements/services-slider.php:50
+#: elements/allelements/testimonial.php:41
+#: elements/allelements/testimonial.php:184
+#: elements/allelements/video-icon.php:38
+#: elements/allelements/video-icon.php:58 elements/allelements/video.php:378
+#: elements/arrays.php:148 elements/arrays.php:192 elements/arrays.php:230
+#: post-types/portfolio.php:87
+msgid "Image"
+msgstr ""
+
+#: elements/allelements/accordion.php:82 elements/allelements/awards.php:184
+#: elements/allelements/background-switcher.php:97
+#: elements/allelements/filterable-gallery.php:113
+#: elements/allelements/filterable-gallery.php:125
+#: elements/allelements/icon-list.php:100 elements/allelements/image.php:30
+#: elements/allelements/interactive-showcase.php:259
+#: elements/allelements/media-reveal.php:42
+#: elements/allelements/moving-gallery.php:53
+#: elements/allelements/portfolio-accordion.php:162
+#: elements/allelements/portfolio-modern.php:166
+#: elements/allelements/portfolio-modern.php:173
+#: elements/allelements/portfolio-tooltip.php:165
+#: elements/allelements/portfolio-tooltip.php:172
+#: elements/allelements/service-box.php:60
+#: elements/allelements/service-list-alt.php:146
+#: elements/allelements/service-list.php:207
+#: elements/allelements/services-accordion.php:275
+#: elements/allelements/team.php:369 elements/allelements/testimonial.php:47
+#: elements/allelements/thumbnail-slider.php:183
+#: elements/allelements/thumbnail-slider.php:266
+#: elements/allelements/video-icon.php:99
+msgid "Image Size"
+msgstr ""
+
+#: elements/allelements/accordion.php:89
+msgid "Choose Widget"
+msgstr ""
+
+#: elements/allelements/accordion.php:97
+msgid "Choose Section"
+msgstr ""
+
+#: elements/allelements/accordion.php:105
+msgid "Choose Template"
+msgstr ""
+
+#: elements/allelements/accordion.php:113
+#: elements/allelements/services-accordion.php:55
+msgid "Active as Default"
+msgstr ""
+
+#: elements/allelements/accordion.php:134
+msgid "Toggle Icon"
+msgstr ""
+
+#: elements/allelements/accordion.php:141
+msgid "Normal Icon"
+msgstr ""
+
+#: elements/allelements/accordion.php:148
+msgid "Active Icon"
+msgstr ""
+
+#: elements/allelements/accordion.php:159
+msgid "Accordion Type"
+msgstr ""
+
+#: elements/allelements/accordion.php:165
+msgid "Toggle"
+msgstr ""
+
+#: elements/allelements/accordion.php:171
+msgid "Toggle Speed (ms)"
+msgstr ""
+
+#: elements/allelements/accordion.php:185
+#: elements/allelements/accordion.php:250
+#: elements/allelements/animated-title.php:374
+#: elements/allelements/animated-title.php:485
+#: elements/allelements/button.php:110
+#: elements/allelements/circle-button.php:64
+#: elements/allelements/circle-text.php:142
+#: elements/allelements/circle-text.php:244
+#: elements/allelements/contact-form-styler.php:595
+#: elements/allelements/filterable-gallery.php:382
+#: elements/allelements/icon-button.php:108
+#: elements/allelements/icon-button.php:263
+#: elements/allelements/icon-list.php:313 elements/allelements/image.php:99
+#: elements/allelements/interactive-showcase.php:158
+#: elements/allelements/interactive-showcase.php:352
+#: elements/allelements/pricing-table.php:838
+#: elements/allelements/search-form.php:130
+#: elements/allelements/service-list.php:517
+#: elements/allelements/service-list.php:775
+#: elements/allelements/services-accordion.php:207
+#: elements/allelements/services-slider.php:119
+#: elements/allelements/testimonials-slider.php:154
+#: elements/allelements/thumbnail-slider.php:289
+#: elements/allelements/video-icon.php:238 elements/allelements/video.php:468
+msgid "Normal"
+msgstr ""
+
+#: elements/allelements/accordion.php:189
+#: elements/allelements/accordion.php:279
+#: elements/allelements/blog-posts.php:138 elements/allelements/button.php:133
+#: elements/allelements/carousel-slider.php:210
+#: elements/allelements/circle-button.php:86
+#: elements/allelements/circle-text.php:126
+#: elements/allelements/circle-text.php:238
+#: elements/allelements/contact-form-styler.php:632
+#: elements/allelements/contact-form-styler.php:1110
+#: elements/allelements/countdown.php:293 elements/allelements/counter.php:116
+#: elements/allelements/filterable-gallery.php:402
+#: elements/allelements/filterable-gallery.php:537
+#: elements/allelements/horizontal-menu.php:285
+#: elements/allelements/horizontal-menu.php:316
+#: elements/allelements/icon-button.php:102
+#: elements/allelements/icon-list.php:377 elements/allelements/image.php:81
+#: elements/allelements/interactive-showcase.php:101
+#: elements/allelements/off-canvas.php:213
+#: elements/allelements/portfolio-accordion.php:120
+#: elements/allelements/portfolio-tooltip.php:218
+#: elements/allelements/search-form.php:211
+#: elements/allelements/search-form.php:277
+#: elements/allelements/service-list.php:799
+#: elements/allelements/services-slider.php:93
+#: elements/allelements/text-marquee.php:184
+#: elements/allelements/thumbnail-slider.php:293
+#: elements/allelements/thumbnail-slider.php:444
+#: elements/allelements/vertical-menu.php:202
+#: elements/allelements/video-icon.php:266 elements/helpers.php:719
+msgid "Border"
+msgstr ""
+
+#: elements/allelements/accordion.php:195
+#: elements/allelements/accordion.php:352
+msgid "Active"
+msgstr ""
+
+#: elements/allelements/accordion.php:198
+#: elements/allelements/accordion.php:341
+#: elements/allelements/accordion.php:374
+#: elements/allelements/circle-text.php:183
+#: elements/allelements/circle-text.php:285
+#: elements/allelements/contact-form-styler.php:242
+#: elements/allelements/contact-form-styler.php:288
+#: elements/allelements/contact-form-styler.php:431
+#: elements/allelements/filterable-gallery.php:427
+#: elements/allelements/icon-list.php:471
+#: elements/allelements/page-titlebar.php:104
+#: elements/allelements/portfolio-modern.php:103
+#: elements/allelements/portfolio-modern.php:404
+#: elements/allelements/portfolio-slider.php:243
+#: elements/allelements/pricing-table.php:411
+#: elements/allelements/pricing-table.php:851
+#: elements/allelements/pricing-table.php:884
+#: elements/allelements/service-list-alt.php:93
+#: elements/allelements/service-list-simple.php:60
+#: elements/allelements/service-list.php:876
+#: elements/allelements/services-accordion.php:219
+#: elements/allelements/services-accordion.php:249
+#: elements/allelements/testimonials-slider.php:169
+#: elements/allelements/testimonials-slider.php:206
+#: elements/allelements/thumbnail-slider.php:340
+#: elements/allelements/vertical-menu.php:25 elements/helpers.php:758
+msgid "Border Color"
+msgstr ""
+
+#: elements/allelements/accordion.php:211
+#: elements/allelements/accordion.php:403
+#: elements/allelements/accordion.php:577
+#: elements/allelements/contact-form-styler.php:558
+#: elements/allelements/icon-list.php:350
+#: elements/allelements/icon-list.php:363
+#: elements/allelements/portfolio-accordion.php:137
+#: elements/allelements/pricing-table.php:605
+#: elements/allelements/pricing-table.php:623
+#: elements/allelements/service-list.php:437
+#: elements/allelements/service-list.php:463
+#: elements/allelements/service-list.php:644
+#: elements/allelements/service-list.php:704
+#: elements/allelements/service-list.php:722
+#: elements/allelements/services-accordion.php:313
+#: elements/allelements/tabs-slider.php:277 elements/allelements/video.php:818
+#: elements/allelements/video.php:845
+msgid "Spacing"
+msgstr ""
+
+#: elements/allelements/accordion.php:221
+#: elements/allelements/accordion.php:284
+#: elements/allelements/accordion.php:487
+#: elements/allelements/background-switcher.php:301
+#: elements/allelements/blog-posts-slider.php:212
+#: elements/allelements/button.php:138 elements/allelements/button.php:276
+#: elements/allelements/carousel-slider.php:185
+#: elements/allelements/carousel-slider.php:215
+#: elements/allelements/circle-button.php:91
+#: elements/allelements/contact-form-styler.php:319
+#: elements/allelements/contact-form-styler.php:641
+#: elements/allelements/contact-form-styler.php:931
+#: elements/allelements/icon-button.php:92
+#: elements/allelements/icon-list.php:384
+#: elements/allelements/image-accordion.php:119
+#: elements/allelements/image.php:86
+#: elements/allelements/interactive-showcase.php:294
+#: elements/allelements/moving-gallery.php:87
+#: elements/allelements/off-canvas.php:202
+#: elements/allelements/portfolio-accordion.php:189
+#: elements/allelements/portfolio-modern.php:181
+#: elements/allelements/portfolio-modern.php:266
+#: elements/allelements/portfolio-slider.php:84
+#: elements/allelements/portfolio-slider.php:180
+#: elements/allelements/portfolio-tooltip.php:195
+#: elements/allelements/portfolio-tooltip.php:223
+#: elements/allelements/pricing-table.php:358
+#: elements/allelements/search-form.php:189
+#: elements/allelements/service-box.php:100
+#: elements/allelements/service-list.php:806
+#: elements/allelements/services-accordion.php:82
+#: elements/allelements/services-accordion.php:304
+#: elements/allelements/services-slider.php:215
+#: elements/allelements/simple-button.php:64
+#: elements/allelements/tabs-slider.php:206
+#: elements/allelements/tabs-slider.php:289 elements/allelements/team.php:176
+#: elements/allelements/team.php:404
+#: elements/allelements/thumbnail-slider.php:196
+#: elements/allelements/thumbnail-slider.php:298
+#: elements/allelements/thumbnail-slider.php:449
+#: elements/allelements/vertical-menu.php:192
+#: elements/allelements/video-icon.php:105
+#: elements/allelements/video-icon.php:198 elements/helpers.php:725
+msgid "Border Radius"
+msgstr ""
+
+#: elements/allelements/accordion.php:230
+#: elements/allelements/accordion.php:293
+#: elements/allelements/accordion.php:496
+#: elements/allelements/animated-content.php:132
+#: elements/allelements/background-switcher.php:284
+#: elements/allelements/blog-posts-slider.php:137
+#: elements/allelements/blog-posts.php:128 elements/allelements/button.php:61
+#: elements/allelements/carousel-slider.php:224
+#: elements/allelements/cart.php:98
+#: elements/allelements/contact-form-styler.php:508
+#: elements/allelements/contact-form-styler.php:953
+#: elements/allelements/countdown.php:365
+#: elements/allelements/filterable-gallery.php:256
+#: elements/allelements/filterable-gallery.php:560
+#: elements/allelements/google-map.php:406
+#: elements/allelements/horizontal-menu.php:38
+#: elements/allelements/horizontal-menu.php:196
+#: elements/allelements/horizontal-menu.php:275
+#: elements/allelements/icon-button.php:81
+#: elements/allelements/icon-list.php:151
+#: elements/allelements/icon-list.php:393 elements/allelements/image.php:509
+#: elements/allelements/interactive-showcase.php:82
+#: elements/allelements/interactive-showcase.php:244
+#: elements/allelements/off-canvas.php:69
+#: elements/allelements/off-canvas.php:184
+#: elements/allelements/page-titlebar.php:86
+#: elements/allelements/page-titlebar.php:268
+#: elements/allelements/portfolio-accordion.php:110
+#: elements/allelements/portfolio-modern.php:93
+#: elements/allelements/portfolio-modern.php:227
+#: elements/allelements/portfolio-slider.php:73
+#: elements/allelements/pricing-table.php:378
+#: elements/allelements/pricing-table.php:538
+#: elements/allelements/pricing-table.php:563
+#: elements/allelements/pricing-table.php:651
+#: elements/allelements/pricing-table.php:824
+#: elements/allelements/service-box.php:92
+#: elements/allelements/service-box.php:203
+#: elements/allelements/service-list-alt.php:85
+#: elements/allelements/service-list-simple.php:52
+#: elements/allelements/service-list.php:820
+#: elements/allelements/services-accordion.php:110
+#: elements/allelements/services-slider.php:83
+#: elements/allelements/simple-button.php:55 elements/allelements/team.php:187
+#: elements/allelements/testimonials-slider.php:80
+#: elements/allelements/thumbnail-slider.php:233
+#: elements/allelements/thumbnail-slider.php:280
+#: elements/allelements/thumbnail-slider.php:459
+#: elements/allelements/vertical-menu.php:38
+#: elements/allelements/vertical-menu.php:165
+#: elements/allelements/video.php:778 elements/helpers.php:708
+msgid "Padding"
+msgstr ""
+
+#: elements/allelements/accordion.php:254
+#: elements/allelements/accordion.php:323
+#: elements/allelements/accordion.php:356
+#: elements/allelements/accordion.php:394
+#: elements/allelements/accordion.php:518
+#: elements/allelements/animated-title.php:452
+#: elements/allelements/awards.php:108 elements/allelements/awards.php:154
+#: elements/allelements/background-switcher.php:176
+#: elements/allelements/background-switcher.php:213
+#: elements/allelements/background-switcher.php:276
+#: elements/allelements/background-switcher.php:322
+#: elements/allelements/basic-slider.php:200
+#: elements/allelements/basic-slider.php:285
+#: elements/allelements/blog-posts-slider.php:227
+#: elements/allelements/blog-posts-slider.php:261
+#: elements/allelements/blog-posts.php:266
+#: elements/allelements/blog-posts.php:305
+#: elements/allelements/blog-posts.php:383
+#: elements/allelements/blog-posts.php:434
+#: elements/allelements/blog-posts.php:480 elements/allelements/button.php:270
+#: elements/allelements/carousel-slider.php:130
+#: elements/allelements/carousel-slider.php:153
+#: elements/allelements/carousel-slider.php:271
+#: elements/allelements/carousel-slider.php:305
+#: elements/allelements/cart.php:74 elements/allelements/cart.php:326
+#: elements/allelements/counter.php:136
+#: elements/allelements/filterable-gallery.php:222
+#: elements/allelements/filterable-gallery.php:386
+#: elements/allelements/filterable-gallery.php:413
+#: elements/allelements/full-screen-menu.php:43
+#: elements/allelements/full-screen-menu.php:81
+#: elements/allelements/full-screen-menu.php:135
+#: elements/allelements/full-screen-menu.php:176
+#: elements/allelements/google-map.php:444
+#: elements/allelements/google-map.php:465
+#: elements/allelements/icon-list.php:224
+#: elements/allelements/icon-list.php:269
+#: elements/allelements/icon-list.php:317
+#: elements/allelements/icon-list.php:452
+#: elements/allelements/icon-list.php:493 elements/allelements/image.php:262
+#: elements/allelements/interactive-showcase.php:162
+#: elements/allelements/interactive-showcase.php:185
+#: elements/allelements/interactive-showcase.php:356
+#: elements/allelements/interactive-showcase.php:379
+#: elements/allelements/off-canvas.php:133
+#: elements/allelements/page-titlebar.php:168
+#: elements/allelements/page-titlebar.php:230 elements/allelements/popup.php:75
+#: elements/allelements/portfolio-accordion.php:227
+#: elements/allelements/portfolio-accordion.php:255
+#: elements/allelements/portfolio-accordion.php:299
+#: elements/allelements/portfolio-accordion.php:362
+#: elements/allelements/portfolio-accordion.php:389
+#: elements/allelements/portfolio-accordion.php:426
+#: elements/allelements/portfolio-modern.php:293
+#: elements/allelements/portfolio-modern.php:352
+#: elements/allelements/portfolio-modern.php:377
+#: elements/allelements/portfolio-slider.php:124
+#: elements/allelements/portfolio-slider.php:147
+#: elements/allelements/portfolio-slider.php:194
+#: elements/allelements/portfolio-slider.php:225
+#: elements/allelements/portfolio-tooltip.php:247
+#: elements/allelements/portfolio-tooltip.php:298
+#: elements/allelements/post-single-pagination.php:85
+#: elements/allelements/post-single-pagination.php:132
+#: elements/allelements/pricing-table.php:393
+#: elements/allelements/pricing-table.php:473
+#: elements/allelements/pricing-table.php:525
+#: elements/allelements/pricing-table.php:579
+#: elements/allelements/pricing-table.php:799
+#: elements/allelements/pricing-table.php:933
+#: elements/allelements/service-box.php:136
+#: elements/allelements/service-box.php:170
+#: elements/allelements/service-box.php:195
+#: elements/allelements/service-list-alt.php:126
+#: elements/allelements/service-list-alt.php:179
+#: elements/allelements/service-list-alt.php:212
+#: elements/allelements/service-list-alt.php:249
+#: elements/allelements/service-list-simple.php:108
+#: elements/allelements/service-list-simple.php:182
+#: elements/allelements/service-list.php:293
+#: elements/allelements/service-list.php:626
+#: elements/allelements/service-list.php:693
+#: elements/allelements/service-list.php:742
+#: elements/allelements/services-accordion.php:138
+#: elements/allelements/services-accordion.php:164
+#: elements/allelements/services-slider.php:234
+#: elements/allelements/services-slider.php:257
+#: elements/allelements/simple-button.php:32
+#: elements/allelements/tabs-slider.php:361
+#: elements/allelements/tabs-slider.php:389
+#: elements/allelements/tabs-slider.php:442 elements/allelements/team.php:326
+#: elements/allelements/testimonial.php:74
+#: elements/allelements/testimonial.php:96
+#: elements/allelements/testimonial.php:111
+#: elements/allelements/testimonial.php:129
+#: elements/allelements/testimonial.php:151
+#: elements/allelements/testimonials-slider.php:91
+#: elements/allelements/testimonials-slider.php:106
+#: elements/allelements/testimonials-slider.php:122
+#: elements/allelements/testimonials-slider.php:140
+#: elements/allelements/text-marquee.php:43
+#: elements/allelements/text-marquee.php:160
+#: elements/allelements/thumbnail-slider.php:125
+#: elements/allelements/thumbnail-slider.php:148
+#: elements/allelements/video.php:479 elements/allelements/video.php:520
+#: elements/helpers.php:615 elements/helpers.php:735
+msgid "Color"
+msgstr ""
+
+#: elements/allelements/accordion.php:267
+#: elements/allelements/accordion.php:335
+#: elements/allelements/accordion.php:368
+#: elements/allelements/accordion.php:468
+#: elements/allelements/background-switcher.php:293
+#: elements/allelements/background-switcher.php:348
+#: elements/allelements/blog-posts.php:152
+#: elements/allelements/blog-posts.php:275 elements/allelements/button.php:124
+#: elements/allelements/button.php:167
+#: elements/allelements/carousel-slider.php:110
+#: elements/allelements/carousel-slider.php:244
+#: elements/allelements/cart.php:267 elements/allelements/circle-button.php:77
+#: elements/allelements/circle-button.php:119
+#: elements/allelements/circle-text.php:177
+#: elements/allelements/contact-form-styler.php:378
+#: elements/allelements/contact-form-styler.php:616
+#: elements/allelements/contact-form-styler.php:695
+#: elements/allelements/counter.php:106
+#: elements/allelements/horizontal-menu.php:266
+#: elements/allelements/icon-list.php:326
+#: elements/allelements/icon-list.php:462
+#: elements/allelements/portfolio-accordion.php:102
+#: elements/allelements/portfolio-modern.php:395
+#: elements/allelements/pricing-table.php:145
+#: elements/allelements/pricing-table.php:401
+#: elements/allelements/pricing-table.php:672
+#: elements/allelements/pricing-table.php:705
+#: elements/allelements/pricing-table.php:756
+#: elements/allelements/pricing-table.php:780
+#: elements/allelements/pricing-table.php:842
+#: elements/allelements/pricing-table.php:875
+#: elements/allelements/search-form.php:158
+#: elements/allelements/search-form.php:246 elements/allelements/search.php:102
+#: elements/allelements/service-list.php:779
+#: elements/allelements/service-list.php:857
+#: elements/allelements/services-accordion.php:227
+#: elements/allelements/services-accordion.php:257
+#: elements/allelements/services-slider.php:149
+#: elements/allelements/services-slider.php:189
+#: elements/allelements/tabs-slider.php:244 elements/allelements/team.php:160
+#: elements/allelements/testimonials-slider.php:179
+#: elements/allelements/testimonials-slider.php:216
+#: elements/allelements/thumbnail-slider.php:105
+#: elements/allelements/thumbnail-slider.php:488
+#: elements/allelements/video.php:573 elements/allelements/video.php:751
+#: elements/helpers.php:748
+msgid "Background Color"
+msgstr ""
+
+#: elements/allelements/accordion.php:302
+#: elements/allelements/animated-content.php:36
+#: elements/allelements/service-list.php:661 elements/allelements/title.php:179
+#: elements/allelements/title.php:423 elements/allelements/title.php:496
+#: elements/allelements/video-icon.php:373
+msgid "Select Tag"
+msgstr ""
+
+#: elements/allelements/accordion.php:319 elements/allelements/button.php:154
+#: elements/allelements/circle-button.php:107
+#: elements/allelements/circle-text.php:163
+#: elements/allelements/circle-text.php:265
+#: elements/allelements/contact-form-styler.php:663
+#: elements/allelements/filterable-gallery.php:409
+#: elements/allelements/icon-button.php:136
+#: elements/allelements/icon-button.php:293
+#: elements/allelements/icon-list.php:448 elements/allelements/image.php:143
+#: elements/allelements/interactive-showcase.php:181
+#: elements/allelements/interactive-showcase.php:375
+#: elements/allelements/pricing-table.php:871
+#: elements/allelements/search-form.php:218
+#: elements/allelements/service-list.php:566
+#: elements/allelements/service-list.php:853
+#: elements/allelements/services-accordion.php:237
+#: elements/allelements/services-slider.php:159
+#: elements/allelements/testimonials-slider.php:191
+#: elements/allelements/video-icon.php:298 elements/allelements/video.php:509
+msgid "Hover"
+msgstr ""
+
+#: elements/allelements/accordion.php:418 elements/allelements/button.php:82
+#: elements/allelements/circle-text.php:210
+#: elements/allelements/contact-form-styler.php:543
+#: elements/allelements/filterable-gallery.php:450
+#: elements/allelements/horizontal-menu.php:81
+#: elements/allelements/icon-button.php:198
+#: elements/allelements/pricing-table.php:954
+#: elements/allelements/search-form.php:66 elements/allelements/team.php:293
+#: elements/allelements/team.php:343 elements/allelements/text-marquee.php:113
+#: elements/allelements/text-marquee.php:263
+#: elements/allelements/video-icon.php:130
+msgid "Icon Size"
+msgstr ""
+
+#: elements/allelements/accordion.php:433 elements/allelements/button.php:70
+#: elements/allelements/horizontal-menu.php:96
+msgid "Icon Spacing"
+msgstr ""
+
+#: elements/allelements/accordion.php:457
+#: elements/allelements/basic-slider.php:174
+#: elements/allelements/counter.php:326
+#: elements/allelements/portfolio-accordion.php:406
+#: elements/allelements/service-box.php:113
+#: elements/allelements/testimonials-slider.php:70
+#: elements/allelements/title.php:167 elements/allelements/title.php:483
+msgid "Max Width"
+msgstr ""
+
+#: elements/allelements/accordion.php:474
+#: elements/allelements/animated-content.php:119
+#: elements/allelements/animated-title.php:348
+#: elements/allelements/button.php:114 elements/allelements/button.php:158
+#: elements/allelements/circle-button.php:68
+#: elements/allelements/circle-button.php:111
+#: elements/allelements/circle-text.php:146
+#: elements/allelements/circle-text.php:167
+#: elements/allelements/contact-form-styler.php:602
+#: elements/allelements/contact-form-styler.php:670
+#: elements/allelements/contact-form-styler.php:1092
+#: elements/allelements/countdown.php:406
+#: elements/allelements/countdown.php:451
+#: elements/allelements/countdown.php:496 elements/allelements/counter.php:210
+#: elements/allelements/counter.php:262 elements/allelements/counter.php:340
+#: elements/allelements/filterable-gallery.php:504
+#: elements/allelements/icon-button.php:112
+#: elements/allelements/pricing-table.php:136
+#: elements/allelements/pricing-table.php:555
+#: elements/allelements/pricing-table.php:684
+#: elements/allelements/pricing-table.php:717
+#: elements/allelements/pricing-table.php:747
+#: elements/allelements/service-list.php:788
+#: elements/allelements/service-list.php:866 elements/allelements/title.php:99
+#: elements/allelements/title.php:390 elements/allelements/title.php:465
+#: elements/allelements/video-icon.php:391 elements/allelements/video.php:736
+msgid "Text Color"
+msgstr ""
+
+#: elements/allelements/accordion.php:505
+#: elements/allelements/animated-title.php:557
+#: elements/allelements/awards.php:125 elements/allelements/blog-posts.php:399
+#: elements/allelements/carousel-slider.php:234
+#: elements/allelements/carousel-slider.php:287
+#: elements/allelements/carousel-slider.php:313
+#: elements/allelements/cart.php:110
+#: elements/allelements/contact-form-styler.php:519
+#: elements/allelements/contact-form-styler.php:806
+#: elements/allelements/contact-form-styler.php:965
+#: elements/allelements/contact-form-styler.php:1124
+#: elements/allelements/countdown.php:383 elements/allelements/counter.php:164
+#: elements/allelements/counter.php:237 elements/allelements/counter.php:289
+#: elements/allelements/filterable-gallery.php:265
+#: elements/allelements/filterable-gallery.php:551
+#: elements/allelements/full-screen-menu.php:125
+#: elements/allelements/full-screen-menu.php:166
+#: elements/allelements/horizontal-menu.php:29
+#: elements/allelements/horizontal-menu.php:180
+#: elements/allelements/image.php:530
+#: elements/allelements/interactive-showcase.php:91
+#: elements/allelements/interactive-showcase.php:116
+#: elements/allelements/interactive-showcase.php:235
+#: elements/allelements/interactive-showcase.php:320
+#: elements/allelements/moving-gallery.php:96
+#: elements/allelements/off-canvas.php:193
+#: elements/allelements/page-titlebar.php:95
+#: elements/allelements/page-titlebar.php:157
+#: elements/allelements/page-titlebar.php:278 elements/allelements/popup.php:83
+#: elements/allelements/portfolio-accordion.php:147
+#: elements/allelements/portfolio-accordion.php:271
+#: elements/allelements/portfolio-accordion.php:370
+#: elements/allelements/portfolio-accordion.php:397
+#: elements/allelements/portfolio-accordion.php:453
+#: elements/allelements/portfolio-tooltip.php:255
+#: elements/allelements/portfolio-tooltip.php:308
+#: elements/allelements/pricing-table.php:482
+#: elements/allelements/pricing-table.php:514
+#: elements/allelements/pricing-table.php:815
+#: elements/allelements/service-box.php:153
+#: elements/allelements/service-box.php:178
+#: elements/allelements/service-list-alt.php:151
+#: elements/allelements/service-list-alt.php:195
+#: elements/allelements/service-list-alt.php:221
+#: elements/allelements/service-list-alt.php:269
+#: elements/allelements/service-list-simple.php:124
+#: elements/allelements/service-list-simple.php:200
+#: elements/allelements/service-list.php:836
+#: elements/allelements/services-accordion.php:101
+#: elements/allelements/services-accordion.php:146
+#: elements/allelements/services-accordion.php:172
+#: elements/allelements/tabs-slider.php:377 elements/allelements/team.php:227
+#: elements/allelements/team.php:264 elements/allelements/team.php:303
+#: elements/allelements/text-marquee.php:301
+#: elements/allelements/thumbnail-slider.php:469
+#: elements/allelements/title.php:511
+#: elements/allelements/vertical-menu.php:156
+#: elements/extenders/parallax-animation.php:233 elements/helpers.php:666
+#: elements/helpers.php:821
+msgid "Margin"
+msgstr ""
+
+#: elements/allelements/accordion.php:530
+#: elements/allelements/basic-slider.php:209
+#: elements/allelements/blog-posts.php:391
+#: elements/allelements/carousel-slider.php:279
+#: elements/allelements/cart.php:86
+#: elements/allelements/portfolio-accordion.php:435
+#: elements/allelements/portfolio-modern.php:301
+#: elements/allelements/portfolio-modern.php:386
+#: elements/allelements/portfolio-slider.php:132
+#: elements/allelements/portfolio-slider.php:155
+#: elements/allelements/post-single-pagination.php:94
+#: elements/allelements/pricing-table.php:807
+#: elements/allelements/service-box.php:145
+#: elements/allelements/service-list-alt.php:187
+#: elements/allelements/service-list-alt.php:259
+#: elements/allelements/service-list-simple.php:116
+#: elements/allelements/service-list-simple.php:191
+#: elements/allelements/service-list.php:635
+#: elements/allelements/tabs-slider.php:369 elements/allelements/team.php:334
+#: elements/helpers.php:767
+msgid "Hover Color"
+msgstr ""
+
+#: elements/allelements/accordion.php:543 elements/allelements/awards.php:162
+#: elements/allelements/background-switcher.php:184
+#: elements/allelements/background-switcher.php:221
+#: elements/allelements/portfolio-accordion.php:263
+#: elements/allelements/portfolio-accordion.php:307 elements/helpers.php:624
+#: elements/helpers.php:783
+msgid "Active Color"
+msgstr ""
+
+#: elements/allelements/accordion.php:558 elements/allelements/button.php:293
+#: elements/allelements/cart.php:51 elements/allelements/circle-button.php:36
+#: elements/allelements/contact-form-styler.php:345
+#: elements/allelements/countdown.php:545
+#: elements/allelements/full-screen-menu.php:116
+#: elements/allelements/full-screen-menu.php:157
+#: elements/allelements/icon-list.php:335
+#: elements/allelements/off-canvas.php:170 elements/allelements/popup.php:63
+#: elements/allelements/pricing-table.php:211
+#: elements/allelements/pricing-table.php:588
+#: elements/allelements/service-list-alt.php:134
+#: elements/allelements/service-list-alt.php:239
+#: elements/allelements/service-list-simple.php:172
+#: elements/allelements/service-list.php:395
+#: elements/allelements/service-list.php:760 elements/allelements/video.php:422
+msgid "Size"
+msgstr ""
+
+#: elements/allelements/animated-content.php:7
+msgid "Animated Content"
+msgstr ""
+
+#: elements/allelements/animated-content.php:19
+#: elements/allelements/background-switcher.php:35
+#: elements/allelements/button.php:17 elements/allelements/circle-button.php:17
+#: elements/allelements/countdown.php:78 elements/allelements/icon-list.php:33
+#: elements/allelements/icon-list.php:56
+#: elements/allelements/portfolio-accordion.php:45
+#: elements/allelements/pricing-table.php:103
+#: elements/allelements/pricing-table.php:330
+#: elements/allelements/service-list.php:66
+#: elements/allelements/simple-button.php:17
+#: elements/allelements/text-marquee.php:21
+#: options/includes/class-theme-settings.php:59
+msgid "Text"
+msgstr ""
+
+#: elements/allelements/animated-content.php:26
+#: elements/allelements/animated-title.php:50
+#: elements/allelements/countdown.php:67 elements/allelements/icon-list.php:160
+#: elements/allelements/image.php:58 elements/allelements/service-list.php:614
+#: elements/allelements/tabs-slider.php:313 elements/allelements/title.php:74
+#: elements/allelements/video-icon.php:434 elements/helpers.php:600
+msgid "Alignment"
+msgstr ""
+
+#: elements/allelements/animated-content.php:54
+msgid "Split Title"
+msgstr ""
+
+#: elements/allelements/animated-content.php:57
+#: elements/allelements/basic-slider.php:80
+#: elements/allelements/basic-slider.php:233
+#: elements/allelements/contact-form-styler.php:202
+#: elements/allelements/counter.php:49
+#: elements/allelements/filterable-gallery.php:164
+#: elements/allelements/google-map.php:96
+#: elements/allelements/google-map.php:261
+#: elements/allelements/icon-button.php:326
+#: elements/allelements/icon-list.php:47
+#: elements/allelements/pricing-table.php:33
+#: elements/allelements/service-list-alt.php:40
+#: elements/allelements/service-list.php:54
+#: elements/allelements/service-list.php:105
+#: elements/allelements/service-list.php:278
+#: elements/allelements/thumbnail-slider.php:94
+#: elements/allelements/thumbnail-slider.php:415
+#: elements/allelements/video.php:451 elements/allelements/video.php:553
+#: elements/allelements/video.php:605 elements/allelements/video.php:799
+#: elements/arrays.php:128 elements/arrays.php:146 elements/arrays.php:176
+#: elements/arrays.php:199 elements/extenders/parallax-animation.php:103
+#: elements/extenders/parallax-animation.php:125
+#: elements/extenders/parallax-animation.php:152
+#: elements/extenders/parallax-animation.php:174
+#: elements/extenders/pin-element.php:155
+#: elements/extenders/scroll-animation.php:42 widgets/recent-posts.php:141
+msgid "None"
+msgstr ""
+
+#: elements/allelements/animated-content.php:58
+msgid "By Word"
+msgstr ""
+
+#: elements/allelements/animated-content.php:59
+msgid "By Letter"
+msgstr ""
+
+#: elements/allelements/animated-content.php:64
+#: elements/allelements/page-titlebar.php:45 elements/allelements/title.php:68
+msgid "Appear Animation"
+msgstr ""
+
+#: elements/allelements/animated-content.php:78
+#: elements/allelements/blog-posts.php:183
+#: elements/allelements/portfolio-tooltip.php:143
+msgid "Appear Delay"
+msgstr ""
+
+#: elements/allelements/animated-content.php:81
+#: elements/allelements/blog-posts.php:186
+#: elements/allelements/circle-text.php:57
+#: elements/allelements/contact-form-styler.php:729
+#: elements/allelements/google-map.php:131
+#: elements/allelements/google-map.php:220
+#: elements/allelements/icon-list.php:22 elements/allelements/icon-list.php:408
+#: elements/allelements/off-canvas.php:111
+#: elements/allelements/portfolio-tooltip.php:146
+#: elements/allelements/pricing-table.php:189
+#: elements/allelements/video.php:374
+#: elements/extenders/cursor-move-effect.php:39
+#: elements/extenders/parallax-animation.php:56
+#: elements/extenders/pin-element.php:49 meta-box/page-meta-boxes.php:16
+#: meta-box/page-meta-boxes.php:153 meta-box/page-meta-boxes.php:202
+#: meta-box/post-meta-boxes.php:21 post-types/portfolio-metabox.php:14
+msgid "Default"
+msgstr ""
+
+#: elements/allelements/animated-content.php:82
+#: elements/allelements/blog-posts.php:187
+#: elements/allelements/portfolio-tooltip.php:147 elements/arrays.php:105
+msgid "Random"
+msgstr ""
+
+#: elements/allelements/animated-content.php:83
+#: elements/allelements/blog-posts.php:188
+#: elements/allelements/portfolio-tooltip.php:148
+msgid "Set ms"
+msgstr ""
+
+#: elements/allelements/animated-content.php:89
+#: elements/allelements/blog-posts.php:194
+#: elements/allelements/portfolio-tooltip.php:154
+msgid "Set Appear Delay"
+msgstr ""
+
+#: elements/allelements/animated-content.php:103
+msgid "Select Tag for Inner Text"
+msgstr ""
+
+#: elements/allelements/animated-title.php:8
+msgid "Animated Title"
+msgstr ""
+
+#: elements/allelements/animated-title.php:27
+msgid "Enter your title"
+msgstr ""
+
+#: elements/allelements/animated-title.php:28
+msgid "Add Your Heading [Text] Here"
+msgstr ""
+
+#: elements/allelements/animated-title.php:33
+msgid "HTML Tag"
+msgstr ""
+
+#: elements/allelements/animated-title.php:54
+#: elements/allelements/icon-button.php:191 elements/allelements/image.php:434
+#: elements/allelements/service-list.php:257
+#: elements/allelements/tabs-slider.php:326 elements/arrays.php:34
+#: elements/arrays.php:42 elements/arrays.php:57 elements/arrays.php:65
+#: elements/arrays.php:74 elements/arrays.php:82
+#: elements/extenders/animation-effects.php:106
+#: elements/extenders/clips-animation.php:230
+#: elements/extenders/parallax-animation.php:214
+#: elements/extenders/parallax-animation.php:294 widgets/about-author.php:166
+msgid "Left"
+msgstr ""
+
+#: elements/allelements/animated-title.php:58
+#: elements/allelements/carousel-slider.php:203
+#: elements/allelements/counter.php:250 elements/allelements/counter.php:302
+#: elements/allelements/google-map.php:351
+#: elements/allelements/moving-gallery.php:77
+#: elements/allelements/tabs-slider.php:330 elements/arrays.php:27
+#: elements/arrays.php:35 elements/arrays.php:50 elements/arrays.php:58
+#: elements/arrays.php:66 elements/arrays.php:75 elements/arrays.php:158
+#: elements/helpers.php:491 widgets/about-author.php:167
+msgid "Center"
+msgstr ""
+
+#: elements/allelements/animated-title.php:62
+#: elements/allelements/icon-button.php:192 elements/allelements/image.php:442
+#: elements/allelements/service-list.php:265
+#: elements/allelements/tabs-slider.php:334 elements/arrays.php:36
+#: elements/arrays.php:43 elements/arrays.php:59 elements/arrays.php:67
+#: elements/arrays.php:76 elements/arrays.php:83
+#: elements/extenders/animation-effects.php:107
+#: elements/extenders/parallax-animation.php:215 widgets/about-author.php:168
+msgid "Right"
+msgstr ""
+
+#: elements/allelements/animated-title.php:66
+msgid "Justified"
+msgstr ""
+
+#: elements/allelements/animated-title.php:79
+#: elements/allelements/basic-slider.php:228
+#: elements/allelements/icon-list.php:480
+#: elements/allelements/service-list.php:885
+#: elements/extenders/animation-effects.php:42
+msgid "Animation"
+msgstr ""
+
+#: elements/allelements/animated-title.php:84
+#: elements/extenders/animation-effects.php:47
+msgid "none"
+msgstr ""
+
+#: elements/allelements/animated-title.php:85
+msgid "Character"
+msgstr ""
+
+#: elements/allelements/animated-title.php:86
+msgid "Word"
+msgstr ""
+
+#: elements/allelements/animated-title.php:87
+msgid "Text Move"
+msgstr ""
+
+#: elements/allelements/animated-title.php:88
+msgid "Text Reveal"
+msgstr ""
+
+#: elements/allelements/animated-title.php:89
+msgid "Text Invert"
+msgstr ""
+
+#: elements/allelements/animated-title.php:90
+msgid "3D Spin"
+msgstr ""
+
+#: elements/allelements/animated-title.php:98
+#: elements/extenders/animation-effects.php:56
+msgid "Enable On Editor"
+msgstr ""
+
+#: elements/allelements/animated-title.php:99
+#: elements/extenders/animation-effects.php:57
+msgid "For better performance in editor mode, keep the setting turned off."
+msgstr ""
+
+#: elements/allelements/animated-title.php:109
+#: elements/extenders/animation-effects.php:65
+msgid "Play Animation"
+msgstr ""
+
+#: elements/allelements/animated-title.php:113
+#: elements/extenders/animation-effects.php:69
+msgid "Play"
+msgstr ""
+
+#: elements/allelements/animated-title.php:122
+#: elements/allelements/tabs-slider.php:147
+#: elements/allelements/thumbnail-slider.php:73
+#: elements/extenders/animation-effects.php:75
+#: elements/extenders/clips-animation.php:153
+#: elements/extenders/colors-animation.php:73 elements/helpers.php:51
+msgid "Delay"
+msgstr ""
+
+#: elements/allelements/animated-title.php:136
+#: elements/allelements/pricing-table.php:90
+#: elements/extenders/animation-effects.php:115
+#: elements/extenders/clips-animation.php:143
+#: elements/extenders/colors-animation.php:59
+#: elements/extenders/cursor-move-effect.php:80
+msgid "Duration"
+msgstr ""
+
+#: elements/allelements/animated-title.php:150
+msgid "Stagger"
+msgstr ""
+
+#: elements/allelements/animated-title.php:164
+#: elements/extenders/animation-effects.php:87
+msgid "Animation on scroll"
+msgstr ""
+
+#: elements/allelements/animated-title.php:166
+#: elements/allelements/full-screen-menu.php:106
+#: elements/allelements/team.php:65 elements/extenders/animation-effects.php:89
+#: elements/extenders/animation-effects.php:197
+#: elements/extenders/infinite-animation.php:24
+#: elements/extenders/scroll-animation.php:30
+#: elements/extenders/sticky-section.php:25
+msgid "Yes"
+msgstr ""
+
+#: elements/allelements/animated-title.php:167
+#: elements/allelements/full-screen-menu.php:107
+#: elements/allelements/team.php:66 elements/arrays.php:10
+#: elements/extenders/animation-effects.php:90
+#: elements/extenders/animation-effects.php:198
+#: elements/extenders/infinite-animation.php:25
+#: elements/extenders/scroll-animation.php:31
+#: elements/extenders/sticky-section.php:26
+msgid "No"
+msgstr ""
+
+#: elements/allelements/animated-title.php:178
+msgid "Transform-X"
+msgstr ""
+
+#: elements/allelements/animated-title.php:189
+msgid "Transform-Y"
+msgstr ""
+
+#: elements/allelements/animated-title.php:200
+msgid "Rotation Direction"
+msgstr ""
+
+#: elements/allelements/animated-title.php:205
+msgid "X"
+msgstr ""
+
+#: elements/allelements/animated-title.php:206 functions/breadcrumbs.php:352
+#: functions/breadcrumbs.php:358 functions/breadcrumbs.php:363
+#: functions/breadcrumbs.php:368 functions/breadcrumbs.php:424
+msgid "Y"
+msgstr ""
+
+#: elements/allelements/animated-title.php:216
+msgid "Rotation Value"
+msgstr ""
+
+#: elements/allelements/animated-title.php:227
+msgid "transformOrigin"
+msgstr ""
+
+#: elements/allelements/animated-title.php:230
+msgid "top center -50"
+msgstr ""
+
+#: elements/allelements/animated-title.php:231
+#: elements/allelements/animated-title.php:255
+msgid "top center"
+msgstr ""
+
+#: elements/allelements/animated-title.php:240
+msgid "Spin Text Color"
+msgstr ""
+
+#: elements/allelements/animated-title.php:251
+#: elements/extenders/pin-element.php:83
+msgid "Start"
+msgstr ""
+
+#: elements/allelements/animated-title.php:254
+msgid "top 50%"
+msgstr ""
+
+#: elements/allelements/animated-title.php:263
+#: elements/extenders/pin-element.php:120
+msgid "End"
+msgstr ""
+
+#: elements/allelements/animated-title.php:266
+#: elements/allelements/animated-title.php:267
+msgid "bottom 30%"
+msgstr ""
+
+#: elements/allelements/animated-title.php:275
+msgid "Scrub"
+msgstr ""
+
+#: elements/allelements/animated-title.php:285
+msgid "toggleActions"
+msgstr ""
+
+#: elements/allelements/animated-title.php:288
+#: elements/allelements/animated-title.php:289
+msgid "play none none reverse"
+msgstr ""
+
+#: elements/allelements/animated-title.php:298
+#: elements/extenders/animation-effects.php:152 post-types/portfolio.php:56
+msgid "All"
+msgstr ""
+
+#: elements/allelements/animated-title.php:305
+#: elements/extenders/animation-effects.php:159
+#, php-format
+msgid "%1$s (%2$dpx)"
+msgstr ""
+
+#: elements/allelements/animated-title.php:312
+#: elements/extenders/animation-effects.php:166
+#: elements/extenders/pin-element.php:174
+msgid "Breakpoint"
+msgstr ""
+
+#: elements/allelements/animated-title.php:314
+#: elements/extenders/animation-effects.php:168
+msgid "Note: Choose at which breakpoint animation will work."
+msgstr ""
+
+#: elements/allelements/animated-title.php:325
+#: elements/extenders/animation-effects.php:177
+msgid "Breakpoint Min/Max"
+msgstr ""
+
+#: elements/allelements/animated-title.php:329
+#: elements/extenders/animation-effects.php:182
+msgid "Min(>)"
+msgstr ""
+
+#: elements/allelements/animated-title.php:330
+#: elements/extenders/animation-effects.php:183
+msgid "Max(<)"
+msgstr ""
+
+#: elements/allelements/animated-title.php:371
+#: elements/allelements/animated-title.php:482
+msgid "Blend Mode"
+msgstr ""
+
+#: elements/allelements/animated-title.php:395
+#: elements/allelements/animated-title.php:506
+#: elements/allelements/text-marquee.php:79
+#: elements/allelements/text-marquee.php:217
+msgid "Outline Effect"
+msgstr ""
+
+#: elements/allelements/animated-title.php:403
+#: elements/allelements/animated-title.php:514
+#: elements/allelements/text-marquee.php:86
+#: elements/allelements/text-marquee.php:224
+msgid "Outline Color"
+msgstr ""
+
+#: elements/allelements/animated-title.php:416
+#: elements/allelements/animated-title.php:527
+#: elements/allelements/text-marquee.php:96
+#: elements/allelements/text-marquee.php:234
+msgid "Outline Width"
+msgstr ""
+
+#: elements/allelements/animated-title.php:431
+#: elements/allelements/animated-title.php:542
+msgid "Text Spacing"
+msgstr ""
+
+#: elements/allelements/animated-title.php:446
+msgid "Highlight"
+msgstr ""
+
+#: elements/allelements/awards.php:7
+msgid "Awards"
+msgstr ""
+
+#: elements/allelements/awards.php:17
+#: elements/allelements/interactive-showcase.php:17
+#: elements/allelements/portfolio-accordion.php:17
+#: elements/allelements/team.php:16
+#: options/includes/class-theme-settings.php:23
+msgid "General"
+msgstr ""
+
+#: elements/allelements/awards.php:27
+msgid "digital infinity awards"
+msgstr ""
+
+#: elements/allelements/awards.php:31
+#: elements/allelements/carousel-slider.php:29
+#: elements/allelements/portfolio-accordion.php:38
+#: elements/allelements/title.php:39
+msgid "Sub Title"
+msgstr ""
+
+#: elements/allelements/awards.php:34
+msgid "best animation"
+msgstr ""
+
+#: elements/allelements/awards.php:38
+#: elements/allelements/background-switcher.php:51
+#: elements/allelements/basic-slider.php:28 elements/allelements/button.php:23
+#: elements/allelements/carousel-slider.php:41
+#: elements/allelements/circle-button.php:23
+#: elements/allelements/circle-text.php:73
+#: elements/allelements/filterable-gallery.php:42
+#: elements/allelements/icon-list.php:78
+#: elements/allelements/image-accordion.php:39
+#: elements/allelements/interactive-showcase.php:39
+#: elements/allelements/moving-gallery.php:27
+#: elements/allelements/portfolio-accordion.php:59
+#: elements/allelements/portfolio-slider.php:36
+#: elements/allelements/pricing-table.php:305
+#: elements/allelements/service-box.php:41
+#: elements/allelements/service-list-alt.php:61
+#: elements/allelements/service-list-simple.php:28
+#: elements/allelements/service-list.php:152
+#: elements/allelements/services-accordion.php:41
+#: elements/allelements/services-slider.php:42
+#: elements/allelements/simple-button.php:23
+#: elements/allelements/tabs-slider.php:47 elements/allelements/team.php:44
+#: elements/allelements/testimonial.php:83 elements/allelements/title.php:56
+#: elements/allelements/video.php:44 elements/allelements/video.php:76
+msgid "Link"
+msgstr ""
+
+#: elements/allelements/awards.php:41
+#: elements/allelements/background-switcher.php:55
+#: elements/allelements/basic-slider.php:31
+#: elements/allelements/carousel-slider.php:44
+#: elements/allelements/icon-list.php:84
+#: elements/allelements/interactive-showcase.php:42
+#: elements/allelements/moving-gallery.php:31
+#: elements/allelements/portfolio-accordion.php:62
+#: elements/allelements/portfolio-slider.php:40
+#: elements/allelements/post-single-pagination.php:68
+#: elements/allelements/service-box.php:45
+#: elements/allelements/service-list-alt.php:65
+#: elements/allelements/service-list-simple.php:32
+#: elements/allelements/service-list.php:158
+#: elements/allelements/services-slider.php:46
+#: elements/allelements/tabs-slider.php:55 elements/allelements/team.php:47
+#: elements/allelements/team.php:83 elements/allelements/team.php:101
+#: elements/allelements/team.php:119 elements/allelements/team.php:137
+msgid "http://your-link.com"
+msgstr ""
+
+#: elements/allelements/awards.php:45
+#: elements/allelements/background-switcher.php:59
+msgid "Set Active Item"
+msgstr ""
+
+#: elements/allelements/awards.php:60
+#: elements/allelements/background-switcher.php:65
+#: elements/allelements/icon-list.php:88
+#: elements/allelements/interactive-showcase.php:64
+#: elements/allelements/portfolio-accordion.php:75
+#: elements/allelements/team.php:143
+msgid "List Items"
+msgstr ""
+
+#: elements/allelements/awards.php:78
+#: elements/allelements/pricing-table.php:964
+#: elements/allelements/text-marquee.php:273
+msgid "Space Between Items"
+msgstr ""
+
+#: elements/allelements/awards.php:88 elements/allelements/cart.php:157
+msgid "Left Margin"
+msgstr ""
+
+#: elements/allelements/awards.php:103
+#: elements/allelements/background-switcher.php:160
+#: elements/allelements/background-switcher.php:207
+#: elements/allelements/background-switcher.php:271
+#: elements/allelements/contact-form-styler.php:1187
+#: elements/allelements/full-screen-menu.php:27
+#: elements/allelements/full-screen-menu.php:66
+#: elements/allelements/icon-list.php:503 elements/allelements/image.php:482
+#: elements/allelements/interactive-showcase.php:111
+#: elements/allelements/interactive-showcase.php:210
+#: elements/allelements/interactive-showcase.php:315
+#: elements/allelements/portfolio-accordion.php:203
+#: elements/allelements/portfolio-accordion.php:250
+#: elements/allelements/portfolio-accordion.php:293
+#: elements/allelements/portfolio-accordion.php:345
+#: elements/allelements/portfolio-accordion.php:357
+#: elements/allelements/portfolio-accordion.php:384
+#: elements/allelements/portfolio-accordion.php:421
+#: elements/allelements/pricing-table.php:467
+#: elements/allelements/pricing-table.php:794
+#: elements/allelements/search-form.php:90 elements/allelements/search.php:54
+#: elements/allelements/service-list.php:676 elements/allelements/team.php:222
+#: elements/allelements/team.php:259 elements/allelements/team.php:321
+msgid "Typography"
+msgstr ""
+
+#: elements/allelements/awards.php:116
+#: elements/allelements/portfolio-accordion.php:236
+msgid "Active Title Color"
+msgstr ""
+
+#: elements/allelements/awards.php:135
+#: elements/allelements/background-switcher.php:167
+#: elements/allelements/basic-slider.php:191
+#: elements/allelements/carousel-slider.php:262
+#: elements/allelements/counter.php:362
+#: elements/allelements/interactive-showcase.php:126
+#: elements/allelements/portfolio-accordion.php:218
+#: elements/allelements/pricing-table.php:424
+#: elements/allelements/service-box.php:130
+#: elements/allelements/service-list-alt.php:170
+#: elements/allelements/service-list-simple.php:99
+#: elements/allelements/services-accordion.php:129
+#: elements/allelements/tabs-slider.php:352 elements/allelements/team.php:237
+msgid "Title HTML Tag"
+msgstr ""
+
+#: elements/allelements/awards.php:149
+msgid "Subtitle Typography"
+msgstr ""
+
+#: elements/allelements/awards.php:170
+msgid "Subtitle Margin"
+msgstr ""
+
+#: elements/allelements/awards.php:189
+#: elements/allelements/background-switcher.php:106
+#: elements/allelements/countdown.php:307
+#: elements/allelements/filterable-gallery.php:461
+#: elements/allelements/horizontal-menu.php:232
+#: elements/allelements/interactive-showcase.php:264
+#: elements/allelements/portfolio-tooltip.php:208
+#: elements/allelements/search-form.php:19
+#: elements/allelements/service-list.php:329
+#: elements/allelements/tabs-slider.php:257 elements/allelements/team.php:374
+#: elements/extenders/clips-animation.php:206
+#: elements/extenders/parallax-animation.php:186
+#: elements/extenders/parallax-animation.php:270 sections/megamenu.php:170
+msgid "Width"
+msgstr ""
+
+#: elements/allelements/awards.php:203
+#: elements/allelements/background-switcher.php:236
+#: elements/allelements/countdown.php:327
+#: elements/allelements/filterable-gallery.php:472
+#: elements/allelements/google-map.php:288
+#: elements/allelements/image-accordion.php:100
+#: elements/allelements/search-form.php:42
+#: elements/allelements/tabs-slider.php:185
+#: elements/allelements/tabs-slider.php:267
+#: elements/allelements/thumbnail-slider.php:211
+msgid "Height"
+msgstr ""
+
+#: elements/allelements/awards.php:217
+msgid "Right Margin"
+msgstr ""
+
+#: elements/allelements/background-switcher.php:7
+msgid "Background Switcher"
+msgstr ""
+
+#: elements/allelements/background-switcher.php:28
+#: elements/allelements/background-switcher.php:199
+#: elements/allelements/blog-posts.php:329
+#: elements/allelements/filterable-gallery.php:29
+#: elements/allelements/interactive-showcase.php:32
+#: elements/allelements/portfolio-slider.php:29
+#: elements/allelements/services-accordion.php:34 elements/arrays.php:12
+#: post-types/portfolio.php:88
+msgid "Category"
+msgstr ""
+
+#: elements/allelements/background-switcher.php:31
+msgid "Photography"
+msgstr ""
+
+#: elements/allelements/background-switcher.php:83
+msgid "Background Section Height"
+msgstr ""
+
+#: elements/allelements/background-switcher.php:117
+msgid "Left and Right Space"
+msgstr ""
+
+#: elements/allelements/background-switcher.php:127
+msgid "Bottom Space"
+msgstr ""
+
+#: elements/allelements/background-switcher.php:147
+msgid "Tab Title Max Width"
+msgstr ""
+
+#: elements/allelements/background-switcher.php:240
+#: elements/extenders/clips-animation.php:209
+#: elements/extenders/parallax-animation.php:189
+#: elements/extenders/parallax-animation.php:273
+msgid "Auto"
+msgstr ""
+
+#: elements/allelements/background-switcher.php:241
+#: elements/allelements/google-map.php:132
+#: elements/allelements/google-map.php:230
+#: elements/allelements/off-canvas.php:112
+#: elements/allelements/portfolio-modern.php:201
+#: elements/allelements/post-single-pagination.php:31
+#: elements/allelements/pricing-table.php:51
+#: elements/extenders/clips-animation.php:210
+#: elements/extenders/cursor-move-effect.php:40
+#: elements/extenders/parallax-animation.php:190
+#: elements/extenders/parallax-animation.php:274
+#: elements/extenders/pin-element.php:50 elements/extenders/pin-element.php:107
+#: elements/extenders/pin-element.php:143 sections/sections-metabox.php:20
+msgid "Custom"
+msgstr ""
+
+#: elements/allelements/background-switcher.php:246
+msgid "Custom Height"
+msgstr ""
+
+#: elements/allelements/background-switcher.php:258
+#: elements/allelements/portfolio-modern.php:206 sections/megamenu.php:184
+msgid "Custom Width"
+msgstr ""
+
+#: elements/allelements/background-switcher.php:316
+#: elements/allelements/portfolio-slider.php:219
+msgid "Show Counter"
+msgstr ""
+
+#: elements/allelements/background-switcher.php:335
+msgid "Active Item - Color"
+msgstr ""
+
+#: elements/allelements/background-switcher.php:362
+msgid "Hide Title At"
+msgstr ""
+
+#: elements/allelements/background-switcher.php:369
+msgid "Hide Counter At"
+msgstr ""
+
+#: elements/allelements/background-switcher.php:376
+msgid "Hide Text At"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:7
+msgid "Basic Slider"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:24
+msgid "Bringing Life Into Focus"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:35
+#: elements/allelements/carousel-slider.php:36
+#: elements/allelements/interactive-showcase.php:46
+#: elements/allelements/tabs-slider.php:29
+msgid "Background Image"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:40
+#: elements/allelements/interactive-showcase.php:55
+msgid "Icon Image"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:45
+#: elements/allelements/basic-slider.php:251
+msgid "Icon Image Horizontal Offset"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:55
+#: elements/allelements/basic-slider.php:261
+msgid "Icon Image Vertical Offset"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:65
+#: elements/allelements/basic-slider.php:271
+msgid "Icon Image Width"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:75
+msgid "Icon Animation"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:81
+msgid "Hang"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:82
+msgid "Pulse"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:83
+#: elements/allelements/icon-button.php:327 elements/allelements/image.php:115
+#: elements/allelements/image.php:159
+#: elements/allelements/thumbnail-slider.php:307
+#: elements/allelements/thumbnail-slider.php:351
+#: elements/extenders/infinite-animation.php:42
+msgid "Scale"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:84
+#: elements/extenders/infinite-animation.php:37
+msgid "Swing 1"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:85
+#: elements/extenders/infinite-animation.php:38
+msgid "Swing 2"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:86
+msgid "Spin - Fast"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:87
+msgid "Spin - Slow"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:88
+msgid "Spin - Alternate"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:89
+#: elements/extenders/infinite-animation.php:39
+#: meta-box/page-meta-boxes.php:179
+msgid "Wave"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:90
+#: elements/extenders/infinite-animation.php:40
+msgid "Tilt"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:91
+#: elements/extenders/animation-effects.php:130
+#: elements/extenders/infinite-animation.php:41
+msgid "Bounce"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:92
+#: elements/allelements/icon-button.php:331
+msgid "Wiggle"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:93
+msgid "Shake"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:100
+#: elements/allelements/carousel-slider.php:48
+#: elements/allelements/tabs-slider.php:59
+msgid "Video Slide"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:107
+#: elements/allelements/media-reveal.php:34
+msgid "MP4 File URL"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:114
+#: elements/allelements/carousel-slider.php:61
+#: elements/allelements/tabs-slider.php:72
+msgid "WebM File URL"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:121
+#: elements/allelements/carousel-slider.php:68
+#: elements/allelements/portfolio-slider.php:49
+#: elements/allelements/services-slider.php:55
+#: elements/allelements/tabs-slider.php:79
+msgid "Slider Items"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:135
+#: elements/allelements/carousel-slider.php:91
+#: elements/allelements/thumbnail-slider.php:171
+msgid "Slider Height"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:148
+#: elements/allelements/tabs-slider.php:131
+#: elements/allelements/thumbnail-slider.php:27
+msgid "Effect"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:151
+#: elements/allelements/filterable-gallery.php:172
+#: elements/allelements/tabs-slider.php:134
+#: elements/allelements/thumbnail-slider.php:30
+#: elements/allelements/thumbnail-slider.php:416
+#: elements/extenders/clips-animation.php:133
+#: elements/extenders/colors-animation.php:48
+#: elements/extenders/parallax-animation.php:169
+#: meta-box/page-meta-boxes.php:166
+msgid "Fade"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:152
+#: elements/allelements/tabs-slider.php:135
+#: elements/allelements/thumbnail-slider.php:31
+msgid "Slide"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:157
+#: elements/allelements/tabs-slider.php:140
+msgid "Parallax Effects"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:164
+msgid "Hover Drag Icon"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:223
+#: elements/allelements/blog-posts-slider.php:207
+#: elements/allelements/carousel-slider.php:180
+#: elements/allelements/portfolio-slider.php:175
+#: elements/allelements/services-slider.php:225
+#: elements/allelements/tabs-slider.php:220
+msgid "Background Image Size"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:234
+#: elements/extenders/parallax-animation.php:123
+msgid "Zoom In"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:235
+msgid "Zoom Out - Style 1"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:236
+msgid "Zoom Out - Style 2"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:246
+#: elements/allelements/video-icon.php:67
+msgid "Icon Image Size"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:297
+#: elements/allelements/tabs-slider.php:399
+msgid "Horizontal Spacing"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:307
+msgid "Vertical Spacing"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:317
+msgid "Next Text"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:324
+msgid "Prev Text"
+msgstr ""
+
+#: elements/allelements/basic-slider.php:336
+#: elements/allelements/blog-posts.php:488
+#: elements/allelements/portfolio-accordion.php:443
+#: elements/allelements/post-single-pagination.php:103
+#: elements/allelements/services-accordion.php:195
+#: elements/allelements/simple-button.php:46
+#: elements/allelements/tabs-slider.php:425
+msgid "Arrow Size"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:7
+msgid "Blog Posts Slider"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:26
+#: elements/allelements/thumbnail-slider.php:254 elements/helpers.php:86
+msgid "Slides Per View"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:37 elements/helpers.php:171
+msgid "Slide Space"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:48
+msgid "Query"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:53
+msgid "Number of Posts"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:59
+#: elements/allelements/blog-posts.php:63
+#: elements/allelements/portfolio-modern.php:125
+#: elements/allelements/portfolio-tooltip.php:89
+msgid "Order by"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:66
+#: elements/allelements/blog-posts.php:70
+#: elements/allelements/portfolio-modern.php:132
+#: elements/allelements/portfolio-tooltip.php:97
+msgid "Order"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:73
+#: elements/allelements/blog-posts.php:77
+msgid "Include Categories"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:80
+#: elements/allelements/blog-posts.php:84
+msgid "Exclude Categories"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:91
+#: elements/allelements/blog-posts.php:242
+msgid "Show Meta Section"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:97
+msgid "Show Category"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:104
+#: elements/allelements/blog-posts.php:286
+msgid "Show Author Name"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:111
+#: elements/allelements/blog-posts.php:293
+msgid "Show Comment Count"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:118
+#: elements/allelements/blog-posts.php:259
+msgid "Show Date"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:125
+msgid "Date Style"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:147
+#: elements/allelements/portfolio-slider.php:119
+#: elements/allelements/services-slider.php:100
+msgid "Title Typography"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:152
+#: elements/allelements/services-slider.php:123
+#: elements/allelements/services-slider.php:163
+#: elements/allelements/team.php:203
+msgid "Title Color"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:162
+msgid "Metas Typography"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:167
+msgid "Metas Color"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:177
+msgid "Datebox Color"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:186
+msgid "Datebox Hover Text Color"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:199
+#: elements/allelements/blog-posts.php:175
+#: elements/allelements/portfolio-slider.php:167
+#: elements/allelements/portfolio-tooltip.php:180
+msgid "Hover Image Zoom Effect"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:235
+#: elements/allelements/carousel-slider.php:138
+#: elements/allelements/services-slider.php:242
+#: elements/allelements/testimonials-slider.php:240
+#: elements/allelements/thumbnail-slider.php:133
+msgid "Horizontal Offset"
+msgstr ""
+
+#: elements/allelements/blog-posts-slider.php:246
+#: elements/allelements/blog-posts-slider.php:270
+#: elements/allelements/carousel-slider.php:164
+#: elements/allelements/countdown.php:556
+#: elements/allelements/services-slider.php:266
+#: elements/allelements/testimonials-slider.php:229
+#: elements/allelements/thumbnail-slider.php:157
+msgid "Vertical Offset"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:7
+msgid "Blog Posts"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:20 elements/allelements/counter.php:173
+#: elements/allelements/interactive-showcase.php:135
+#: elements/allelements/interactive-showcase.php:329
+#: elements/allelements/page-titlebar.php:145 elements/allelements/title.php:89
+#: options/includes/class-theme-settings.php:54
+msgid "Display Style"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:23
+msgid "Style 1"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:24
+msgid "Style 2"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:30
+#: elements/allelements/filterable-gallery.php:83
+#: elements/allelements/portfolio-modern.php:32
+#: elements/allelements/portfolio-tooltip.php:20
+msgid "Columns"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:41
+#: elements/allelements/filterable-gallery.php:107
+#: elements/allelements/portfolio-modern.php:43
+#: elements/allelements/portfolio-tooltip.php:31 elements/arrays.php:186
+msgid "Masonry"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:48
+#: elements/allelements/filterable-gallery.php:333
+#: elements/allelements/image.php:386
+#: elements/allelements/portfolio-tooltip.php:49
+msgid "Parallax Scroll Effect"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:54
+#: elements/allelements/portfolio-modern.php:116
+#: elements/allelements/portfolio-tooltip.php:80
+msgid "Posts Per Page"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:95
+#: elements/allelements/filterable-gallery.php:284
+#: elements/allelements/portfolio-modern.php:61
+#: elements/allelements/portfolio-tooltip.php:55
+msgid "Columns Gap"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:111
+#: elements/allelements/filterable-gallery.php:302
+#: elements/allelements/portfolio-modern.php:74
+#: elements/allelements/portfolio-tooltip.php:66
+msgid "Rows Gap"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:143
+#: elements/allelements/blog-posts.php:204
+#: elements/allelements/countdown.php:346 elements/allelements/counter.php:122
+#: elements/allelements/filterable-gallery.php:319
+#: elements/allelements/filterable-gallery.php:483
+#: elements/allelements/filterable-gallery.php:542
+msgid "Radius"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:169
+msgid "Show Post Image"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:224
+#: elements/allelements/blog-posts.php:315
+#: elements/allelements/blog-posts.php:449
+#: elements/allelements/full-screen-menu.php:71
+#: elements/allelements/portfolio-modern.php:309
+msgid "Space"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:248
+msgid "Meta Position"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:251
+msgid "Above Title"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:252
+msgid "Below Title"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:334
+msgid "Over Image"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:335
+msgid "With Meta Content"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:336
+msgid "Hide"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:343
+msgid "Category Text Color"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:352
+msgid "Category Background Color"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:367
+#: elements/allelements/portfolio-modern.php:281
+msgid "Title Tag"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:374
+#: elements/allelements/portfolio-modern.php:287
+#: elements/allelements/portfolio-tooltip.php:236
+msgid "Title Text Length"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:417
+msgid "Show Excerpt"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:423
+#: elements/allelements/portfolio-modern.php:345
+#: elements/allelements/portfolio-tooltip.php:285
+msgid "Excerpt Text Length"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:468
+#: elements/allelements/icon-button.php:39
+#: elements/allelements/portfolio-accordion.php:52
+#: elements/allelements/pricing-table.php:296
+#: elements/allelements/service-list.php:114 elements/allelements/team.php:37
+#: elements/helpers.php:695
+msgid "Button Text"
+msgstr ""
+
+#: elements/allelements/blog-posts.php:470
+msgid "Read More"
+msgstr ""
+
+#: elements/allelements/button.php:6 elements/allelements/service-list.php:108
+msgid "Button"
+msgstr ""
+
+#: elements/allelements/button.php:19 elements/allelements/simple-button.php:19
+msgid "Click Me"
+msgstr ""
+
+#: elements/allelements/button.php:41 elements/allelements/icon-button.php:188
+#: elements/allelements/service-list.php:138
+msgid "Icon Position"
+msgstr ""
+
+#: elements/allelements/button.php:46 elements/allelements/service-list.php:143
+msgid "Before"
+msgstr ""
+
+#: elements/allelements/button.php:47 elements/allelements/service-list.php:142
+msgid "After"
+msgstr ""
+
+#: elements/allelements/button.php:95 elements/allelements/circle-text.php:224
+#: elements/allelements/contact-form-styler.php:580
+msgid "Rotate Icon"
+msgstr ""
+
+#: elements/allelements/button.php:175
+#: elements/allelements/circle-button.php:127
+#: elements/allelements/contact-form-styler.php:683
+msgid "Border Hover Color"
+msgstr ""
+
+#: elements/allelements/button.php:195
+msgid "Corners Curve"
+msgstr ""
+
+#: elements/allelements/button.php:202
+msgid "Curve Corner"
+msgstr ""
+
+#: elements/allelements/button.php:208
+msgid "Left Corner Top, Right Corner Bottom"
+msgstr ""
+
+#: elements/allelements/button.php:209
+msgid "Left Corner Bottom, Right Corner Top"
+msgstr ""
+
+#: elements/allelements/button.php:214
+msgid "Left Curver Horizontal Alignment"
+msgstr ""
+
+#: elements/allelements/button.php:228
+msgid "Left Curver Vertical Alignment"
+msgstr ""
+
+#: elements/allelements/button.php:242
+msgid "Right Curver Horizontal Alignment"
+msgstr ""
+
+#: elements/allelements/button.php:256
+msgid "Right Curver Vertical Alignment"
+msgstr ""
+
+#: elements/allelements/carousel-slider.php:7
+msgid "Carousel Slider"
+msgstr ""
+
+#: elements/allelements/carousel-slider.php:32
+#: elements/allelements/service-list-alt.php:28
+msgid "Subtitle"
+msgstr ""
+
+#: elements/allelements/carousel-slider.php:54
+#: elements/allelements/tabs-slider.php:65
+msgid "MP4 - Video URL"
+msgstr ""
+
+#: elements/allelements/carousel-slider.php:84
+#: elements/allelements/portfolio-slider.php:60
+msgid "Center Slide"
+msgstr ""
+
+#: elements/allelements/carousel-slider.php:118
+#: elements/allelements/image.php:228
+#: elements/allelements/thumbnail-slider.php:113
+#: elements/allelements/video.php:352
+msgid "Overlay Color"
+msgstr ""
+
+#: elements/allelements/carousel-slider.php:198
+msgid "Content Location"
+msgstr ""
+
+#: elements/allelements/carousel-slider.php:202
+#: elements/allelements/counter.php:249 elements/allelements/counter.php:301
+#: elements/allelements/moving-gallery.php:76
+#: elements/allelements/service-list.php:261
+#: elements/allelements/services-accordion.php:294 elements/arrays.php:18
+#: elements/arrays.php:49 elements/extenders/animation-effects.php:104
+#: elements/extenders/clips-animation.php:243
+#: elements/extenders/parallax-animation.php:225
+#: elements/extenders/parallax-animation.php:307
+msgid "Top"
+msgstr ""
+
+#: elements/allelements/carousel-slider.php:204
+#: elements/allelements/counter.php:251 elements/allelements/counter.php:303
+#: elements/allelements/image.php:438
+#: elements/allelements/moving-gallery.php:78
+#: elements/allelements/services-accordion.php:295 elements/arrays.php:20
+#: elements/arrays.php:51 elements/extenders/animation-effects.php:105
+#: elements/extenders/parallax-animation.php:226
+msgid "Bottom"
+msgstr ""
+
+#: elements/allelements/cart.php:7
+msgid "Cart"
+msgstr ""
+
+#: elements/allelements/cart.php:19
+msgid "Display Cart Icon"
+msgstr ""
+
+#: elements/allelements/cart.php:22
+msgid "All Pages"
+msgstr ""
+
+#: elements/allelements/cart.php:23
+msgid "Shop Pages"
+msgstr ""
+
+#: elements/allelements/cart.php:124 elements/allelements/icon-list.php:50
+#: elements/arrays.php:149
+msgid "Number"
+msgstr ""
+
+#: elements/allelements/cart.php:132 elements/allelements/tabs-slider.php:195
+#: elements/allelements/thumbnail-slider.php:222
+msgid "Top Margin"
+msgstr ""
+
+#: elements/allelements/cart.php:182 elements/allelements/circle-text.php:96
+#: elements/allelements/services-accordion.php:185
+#: elements/allelements/tabs-slider.php:414
+msgid "Circle Size"
+msgstr ""
+
+#: elements/allelements/cart.php:207 elements/allelements/title.php:290
+#: elements/allelements/title.php:325 elements/allelements/title.php:360
+msgid "Font Size"
+msgstr ""
+
+#: elements/allelements/cart.php:230 elements/allelements/icon-list.php:414
+msgid "Font Weight"
+msgstr ""
+
+#: elements/allelements/cart.php:234 elements/allelements/icon-list.php:419
+msgid "100"
+msgstr ""
+
+#: elements/allelements/cart.php:235 elements/allelements/icon-list.php:420
+msgid "200"
+msgstr ""
+
+#: elements/allelements/cart.php:236 elements/allelements/icon-list.php:421
+msgid "300"
+msgstr ""
+
+#: elements/allelements/cart.php:237 elements/allelements/icon-list.php:422
+msgid "400"
+msgstr ""
+
+#: elements/allelements/cart.php:238 elements/allelements/icon-list.php:423
+msgid "500"
+msgstr ""
+
+#: elements/allelements/cart.php:239 elements/allelements/icon-list.php:424
+msgid "600"
+msgstr ""
+
+#: elements/allelements/cart.php:240 elements/allelements/icon-list.php:425
+msgid "700"
+msgstr ""
+
+#: elements/allelements/cart.php:241 elements/allelements/icon-list.php:426
+msgid "800"
+msgstr ""
+
+#: elements/allelements/cart.php:242 elements/allelements/icon-list.php:427
+msgid "900"
+msgstr ""
+
+#: elements/allelements/cart.php:253
+#: elements/allelements/horizontal-menu.php:47
+#: elements/allelements/horizontal-menu.php:152
+#: elements/allelements/search-form.php:136
+#: elements/allelements/search-form.php:224
+#: elements/allelements/thumbnail-slider.php:479
+#: elements/allelements/vertical-menu.php:47
+#: elements/allelements/vertical-menu.php:81
+msgid "Font Color"
+msgstr ""
+
+#: elements/allelements/cart.php:287 elements/allelements/off-canvas.php:53
+msgid "Off-Canvas Width"
+msgstr ""
+
+#: elements/allelements/cart.php:307
+msgid "Off-Canvas Position"
+msgstr ""
+
+#: elements/allelements/cart.php:318
+msgid "Heading Text"
+msgstr ""
+
+#: elements/allelements/cart.php:342
+msgid "Show Close Button"
+msgstr ""
+
+#: elements/allelements/cart.php:348 elements/allelements/off-canvas.php:223
+msgid "Close With Click on Overlay"
+msgstr ""
+
+#: elements/allelements/cart.php:355 elements/allelements/off-canvas.php:229
+msgid "Close by ESC Button Click"
+msgstr ""
+
+#: elements/allelements/circle-button.php:6
+msgid "Circle Button"
+msgstr ""
+
+#: elements/allelements/circle-button.php:19
+msgid "Start Now"
+msgstr ""
+
+#: elements/allelements/circle-button.php:47
+msgid "Text Max Width"
+msgstr ""
+
+#: elements/allelements/circle-text.php:7
+msgid "Circle Text"
+msgstr ""
+
+#: elements/allelements/circle-text.php:19
+msgid "Circle Text 1"
+msgstr ""
+
+#: elements/allelements/circle-text.php:26
+msgid "Circle Text 2"
+msgstr ""
+
+#: elements/allelements/circle-text.php:33
+msgid "Circle Text 3"
+msgstr ""
+
+#: elements/allelements/circle-text.php:40
+msgid "Circle Text 4"
+msgstr ""
+
+#: elements/allelements/circle-text.php:47
+msgid ""
+"You can use HTML entity/unicode to display different symbols.<br/>\n"
+"                    <a href=\"https://www.w3schools.com/charsets/"
+"ref_html_entities_4.asp\" target=\"_blank\">Reference Site 1</a><br/>\n"
+"                    <a href=\"https://www.w3schools.com/charsets/"
+"ref_utf_geometric.asp\" target=\"_blank\">Reference Site 2"
+msgstr ""
+
+#: elements/allelements/circle-text.php:54
+#: elements/allelements/service-list.php:102
+msgid "Link Type"
+msgstr ""
+
+#: elements/allelements/circle-text.php:58
+msgid "Video"
+msgstr ""
+
+#: elements/allelements/circle-text.php:65
+#: elements/allelements/video-icon.php:21
+msgid "YouTube/Vimeo Video URL"
+msgstr ""
+
+#: elements/allelements/circle-text.php:108
+msgid "Stop Text Rotation on Hover"
+msgstr ""
+
+#: elements/allelements/circle-text.php:131
+#: elements/allelements/portfolio-modern.php:255
+#: elements/allelements/search.php:109
+#: elements/extenders/section-extenders.php:121
+#: elements/extenders/section-extenders.php:147
+msgid "Background Blur Level"
+msgstr ""
+
+#: elements/allelements/circle-text.php:156
+#: elements/allelements/countdown.php:277
+#: elements/allelements/filterable-gallery.php:393
+#: elements/allelements/filterable-gallery.php:420
+#: elements/allelements/filterable-gallery.php:512
+#: elements/allelements/icon-button.php:129
+#: elements/allelements/icon-list.php:111
+#: elements/allelements/off-canvas.php:82
+#: elements/allelements/off-canvas.php:145
+#: elements/allelements/portfolio-modern.php:236
+#: elements/allelements/portfolio-modern.php:245
+#: elements/allelements/portfolio-slider.php:234
+#: elements/allelements/service-box.php:79
+#: elements/allelements/thumbnail-slider.php:242
+#: elements/allelements/video-icon.php:258
+#: elements/allelements/video-icon.php:318
+msgid "Background"
+msgstr ""
+
+#: elements/allelements/circle-text.php:198
+msgid "Icon Holder Circle Size"
+msgstr ""
+
+#: elements/allelements/circle-text.php:248
+#: elements/allelements/circle-text.php:269
+#: elements/allelements/icon-button.php:267
+#: elements/allelements/pricing-table.php:124
+#: elements/allelements/pricing-table.php:946
+#: elements/allelements/search-form.php:169
+#: elements/allelements/search-form.php:258 elements/allelements/search.php:82
+#: elements/allelements/service-list.php:521
+#: elements/allelements/service-list.php:570
+#: elements/allelements/text-marquee.php:255
+#: elements/allelements/vertical-menu.php:174
+#: elements/allelements/video-icon.php:245
+#: elements/allelements/video-icon.php:305
+msgid "Icon Color"
+msgstr ""
+
+#: elements/allelements/circle-text.php:258
+#: elements/allelements/circle-text.php:279
+msgid "Icon Background"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:7
+msgid "Contact Form 7 Styler"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:35
+#: elements/allelements/contact-form-styler.php:1293
+msgid ""
+"Contact Form not found. Please add contact form from Dashboard > Contact > "
+"Add New."
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:77
+msgid "Select Form"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:87
+msgid "Field Style"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:91
+msgid "Box"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:92
+msgid "Underline"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:101
+#: elements/allelements/contact-form-styler.php:1116
+msgid "Field Padding"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:128
+#: elements/allelements/contact-form-styler.php:1082
+msgid "Field Background Color"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:145
+#: elements/allelements/contact-form-styler.php:416
+msgid "Label Color"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:157
+msgid "Input Text"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:180
+#: elements/allelements/contact-form-styler.php:1101
+msgid "Placeholder Color"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:197
+msgid "Border Style"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:203
+#: elements/allelements/icon-list.php:192
+#: elements/allelements/icon-list.php:239
+#: elements/allelements/service-list.php:308 elements/arrays.php:129
+msgid "Solid"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:204
+#: elements/allelements/icon-list.php:193
+#: elements/allelements/icon-list.php:240
+#: elements/allelements/service-list.php:309 elements/arrays.php:130
+msgid "Double"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:205
+#: elements/allelements/icon-list.php:194
+#: elements/allelements/icon-list.php:241
+#: elements/allelements/service-list.php:310 elements/arrays.php:131
+msgid "Dotted"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:206
+#: elements/allelements/icon-list.php:195
+#: elements/allelements/icon-list.php:242
+#: elements/allelements/service-list.php:311 elements/arrays.php:132
+msgid "Dashed"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:219
+#: elements/allelements/contact-form-styler.php:446
+msgid "Border Width"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:262
+#: elements/allelements/contact-form-styler.php:909
+#: elements/allelements/page-titlebar.php:112
+#: elements/allelements/service-list-alt.php:102
+#: elements/allelements/service-list-simple.php:68
+msgid "Border Size"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:307
+msgid "Border Active Color"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:336
+#: elements/allelements/contact-form-styler.php:1076
+msgid "Override Current Style"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:398
+msgid "Selected Color"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:471
+msgid "Checkbox Rounded Corners"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:498
+msgid "Button Alignment"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:529
+msgid "Hide Button Text"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:536
+#: elements/allelements/service-list-alt.php:233
+#: elements/allelements/service-list-simple.php:166
+msgid "Arrow Icon"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:574
+msgid "Absolute Position"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:725
+msgid "Message Position"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:730
+msgid "Bottom Right Side of Field"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:739
+#: elements/allelements/contact-form-styler.php:754
+msgid "Message Color"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:769
+msgid "Message Background Color"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:782
+msgid "Highlight Borders"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:791
+msgid "Highlight Border Color"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:828
+msgid "Success Message Color"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:840
+msgid "Success Message Background Color"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:852
+msgid "Success Border Color"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:867
+msgid "Error Message Color"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:879
+msgid "Error Message Background Color"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:891
+msgid "Error Border Color"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:997
+msgid "Between Label & Input"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:1023
+msgid "Between Fields"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:1049
+msgid "Textarea Height"
+msgstr ""
+
+#: elements/allelements/contact-form-styler.php:1278
+msgid "Please select a Contact Form 7 from dropdown."
+msgstr ""
+
+#: elements/allelements/countdown.php:8
+msgid "Countdown"
+msgstr ""
+
+#: elements/allelements/countdown.php:22
+msgid "Due Date"
+msgstr ""
+
+#: elements/allelements/countdown.php:32
+msgid "Standard Countdown"
+msgstr ""
+
+#: elements/allelements/countdown.php:40
+msgid "Time Units"
+msgstr ""
+
+#: elements/allelements/countdown.php:43 elements/allelements/countdown.php:140
+msgid "Years"
+msgstr ""
+
+#: elements/allelements/countdown.php:44 elements/allelements/countdown.php:152
+msgid "Month"
+msgstr ""
+
+#: elements/allelements/countdown.php:45 elements/allelements/countdown.php:176
+msgid "Week"
+msgstr ""
+
+#: elements/allelements/countdown.php:46 elements/allelements/countdown.php:200
+msgid "Day"
+msgstr ""
+
+#: elements/allelements/countdown.php:47 elements/allelements/countdown.php:227
+msgid "Hours"
+msgstr ""
+
+#: elements/allelements/countdown.php:48 elements/allelements/countdown.php:245
+msgid "Minutes"
+msgstr ""
+
+#: elements/allelements/countdown.php:49 elements/allelements/countdown.php:254
+msgid "Second"
+msgstr ""
+
+#: elements/allelements/countdown.php:87
+msgid "Action"
+msgstr ""
+
+#: elements/allelements/countdown.php:90 elements/allelements/countdown.php:100
+msgid "Message"
+msgstr ""
+
+#: elements/allelements/countdown.php:91
+msgid "Redirection Link"
+msgstr ""
+
+#: elements/allelements/countdown.php:93
+msgid "Choose whether if you want to set a message or a redirect link"
+msgstr ""
+
+#: elements/allelements/countdown.php:111
+msgid "Redirect To"
+msgstr ""
+
+#: elements/allelements/countdown.php:128
+#: elements/allelements/portfolio-accordion.php:31
+msgid "Year"
+msgstr ""
+
+#: elements/allelements/countdown.php:164
+msgid "Months"
+msgstr ""
+
+#: elements/allelements/countdown.php:188
+msgid "Weeks"
+msgstr ""
+
+#: elements/allelements/countdown.php:209
+msgid "Days"
+msgstr ""
+
+#: elements/allelements/countdown.php:218
+msgid "Hour"
+msgstr ""
+
+#: elements/allelements/countdown.php:236
+msgid "Minute"
+msgstr ""
+
+#: elements/allelements/countdown.php:263
+msgid "Seconds"
+msgstr ""
+
+#: elements/allelements/countdown.php:539
+msgid "Show Dots"
+msgstr ""
+
+#: elements/allelements/countdown.php:567
+msgid "Dots Color"
+msgstr ""
+
+#: elements/allelements/counter.php:7
+#: elements/allelements/interactive-showcase.php:307
+#: elements/allelements/portfolio-accordion.php:284
+#: elements/allelements/service-box.php:34
+#: elements/allelements/services-slider.php:35
+msgid "Counter"
+msgstr ""
+
+#: elements/allelements/counter.php:22 elements/allelements/title.php:22
+#: elements/allelements/video-icon.php:84
+msgid "Enter Title"
+msgstr ""
+
+#: elements/allelements/counter.php:23 elements/allelements/title.php:51
+msgid "You can use HTML."
+msgstr ""
+
+#: elements/allelements/counter.php:28
+msgid "Start Number"
+msgstr ""
+
+#: elements/allelements/counter.php:37
+msgid "Stop Number"
+msgstr ""
+
+#: elements/allelements/counter.php:46
+msgid "Thousand Delimiter"
+msgstr ""
+
+#: elements/allelements/counter.php:50
+msgid "Comma"
+msgstr ""
+
+#: elements/allelements/counter.php:51
+msgid "Dot"
+msgstr ""
+
+#: elements/allelements/counter.php:52
+msgid "Pipe"
+msgstr ""
+
+#: elements/allelements/counter.php:53
+msgid "space"
+msgstr ""
+
+#: elements/allelements/counter.php:59
+msgid "Counting Duration"
+msgstr ""
+
+#: elements/allelements/counter.php:68 elements/allelements/title.php:196
+msgid "Prefix"
+msgstr ""
+
+#: elements/allelements/counter.php:70
+msgid "Enter Prefix"
+msgstr ""
+
+#: elements/allelements/counter.php:74 elements/allelements/title.php:232
+msgid "Suffix"
+msgstr ""
+
+#: elements/allelements/counter.php:76
+msgid "Enter Suffix"
+msgstr ""
+
+#: elements/allelements/counter.php:85 elements/allelements/image.php:467
+#: elements/allelements/portfolio-modern.php:20
+msgid "Content Position"
+msgstr ""
+
+#: elements/allelements/counter.php:95
+msgid "Content Box Size"
+msgstr ""
+
+#: elements/allelements/counter.php:144 elements/allelements/counter.php:218
+#: elements/allelements/counter.php:270
+msgid "Gradient Text"
+msgstr ""
+
+#: elements/allelements/counter.php:151 elements/allelements/counter.php:225
+#: elements/allelements/counter.php:277
+msgid "Gradient Color"
+msgstr ""
+
+#: elements/allelements/counter.php:183
+#: elements/allelements/interactive-showcase.php:145
+#: elements/allelements/interactive-showcase.php:339
+#: elements/allelements/page-titlebar.php:194
+#: elements/allelements/portfolio-accordion.php:332
+#: elements/allelements/title.php:137
+msgid "Stroke Width"
+msgstr ""
+
+#: elements/allelements/counter.php:194
+#: elements/allelements/interactive-showcase.php:170
+#: elements/allelements/interactive-showcase.php:364
+#: elements/allelements/page-titlebar.php:185
+#: elements/allelements/portfolio-accordion.php:322
+#: elements/allelements/title.php:118
+msgid "Stroke Color"
+msgstr ""
+
+#: elements/allelements/counter.php:246 elements/allelements/counter.php:298
+#: elements/allelements/service-list.php:377
+#: elements/extenders/parallax-animation.php:211
+msgid "Horizontal Align"
+msgstr ""
+
+#: elements/allelements/counter.php:316
+msgid "Title Position ( For Display Style : Standard )"
+msgstr ""
+
+#: elements/allelements/counter.php:319
+msgid "Above Number"
+msgstr ""
+
+#: elements/allelements/counter.php:320
+msgid "Below Number"
+msgstr ""
+
+#: elements/allelements/counter.php:353
+#: elements/allelements/thumbnail-slider.php:430
+msgid "Text Align"
+msgstr ""
+
+#: elements/allelements/counter.php:366
+#: elements/allelements/pricing-table.php:428 elements/helpers.php:504
+msgid "H1"
+msgstr ""
+
+#: elements/allelements/counter.php:367
+#: elements/allelements/pricing-table.php:429 elements/helpers.php:505
+msgid "H2"
+msgstr ""
+
+#: elements/allelements/counter.php:368
+#: elements/allelements/pricing-table.php:430 elements/helpers.php:506
+msgid "H3"
+msgstr ""
+
+#: elements/allelements/counter.php:369
+#: elements/allelements/pricing-table.php:431 elements/helpers.php:507
+msgid "H4"
+msgstr ""
+
+#: elements/allelements/counter.php:370
+#: elements/allelements/pricing-table.php:432 elements/helpers.php:508
+msgid "H5"
+msgstr ""
+
+#: elements/allelements/counter.php:371
+#: elements/allelements/pricing-table.php:433 elements/helpers.php:509
+msgid "H6"
+msgstr ""
+
+#: elements/allelements/counter.php:372 elements/helpers.php:510
+msgid "div"
+msgstr ""
+
+#: elements/allelements/counter.php:373 elements/helpers.php:511
+msgid "span"
+msgstr ""
+
+#: elements/allelements/counter.php:374
+#: elements/allelements/pricing-table.php:434 elements/helpers.php:512
+msgid "p"
+msgstr ""
+
+#: elements/allelements/counter.php:385
+msgid "Bottom Margin"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:7
+msgid "Filterable Gallery"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:22
+#: elements/allelements/filterable-gallery.php:207
+msgid "Item Name"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:25
+msgid "Enter Item Name"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:32
+msgid ""
+"Multiple category must be comma separated. Do not give blank SPACE after "
+"comma."
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:37
+#: elements/allelements/image-accordion.php:31
+#: elements/extenders/clips-animation.php:39
+#: elements/extenders/parallax-animation.php:85
+#: elements/extenders/parallax-animation.php:259
+#: elements/extenders/parallax-basic.php:32
+msgid "Choose Image"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:44
+#: elements/allelements/image-accordion.php:41
+#: elements/allelements/image.php:44 elements/allelements/testimonial.php:85
+#: elements/allelements/title.php:58
+msgid "https://your-link.com"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:51
+#: meta-box/post-meta-boxes.php:16 post-types/portfolio-metabox.php:9
+msgid "Image Orientation"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:53
+#: post-types/portfolio-metabox.php:10
+msgid "Select image orientation for \"Packery\" layout."
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:66
+#: elements/allelements/moving-gallery.php:41 widgets/about-author.php:124
+msgid "Add Image"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:78
+#, php-format
+msgid ""
+"NOTICE: When you change columns, don't forget to click the %s\"Apply\"%s "
+"button to see the actual result!"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:103
+#: elements/allelements/icon-button.php:19
+#: elements/allelements/icon-list.php:18
+#: elements/allelements/image-accordion.php:19
+msgid "Layout"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:106 elements/arrays.php:185
+msgid "Grid"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:116
+msgid "Original"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:117
+msgid "Packery"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:131
+msgid "Show Filterable Tabs"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:137
+msgid "\"All\" Tab Label"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:147
+#: elements/allelements/thumbnail-slider.php:188
+#: elements/allelements/thumbnail-slider.php:328
+#: elements/allelements/thumbnail-slider.php:377
+msgid "Overlay"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:153
+msgid "Click Action"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:160
+#: elements/allelements/image.php:36
+msgid "Lightbox"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:161
+msgid "Media File"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:162
+msgid "Attachment Page"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:163
+msgid "Custom Link"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:169
+msgid "Overlay Effects"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:173
+#: elements/extenders/parallax-animation.php:120
+msgid "Zoom"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:174
+msgid "Fade & Buttons Move"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:175
+msgid "Zoom & Buttons Move"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:184
+msgid "Show Zoom Icon"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:191
+msgid "Show Link Icon"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:197
+msgid "Show Image Caption"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:203
+msgid "Image Caption Source"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:204
+msgid "The caption will not display in the \"Image Size\" -> \"Packery\". "
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:208
+msgid "Image Caption"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:209
+msgid "Image Title"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:230
+#: elements/allelements/full-screen-menu.php:51
+#: elements/allelements/full-screen-menu.php:143
+#: elements/allelements/full-screen-menu.php:184
+msgid "Hover/Active Color"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:247 elements/helpers.php:646
+msgid "Items Margin"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:279
+#, php-format
+msgid ""
+"NOTICE: When you edit item gap, don't forget to click the %s\"Apply\"%s "
+"button to see the actual result!"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:339
+msgid "Hover Zoom Image Effect"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:346
+#: elements/allelements/image.php:249
+#: elements/allelements/portfolio-tooltip.php:131
+msgid "Image Appear Animation"
+msgstr ""
+
+#: elements/allelements/filterable-gallery.php:439
+msgid "Icons Gap"
+msgstr ""
+
+#: elements/allelements/full-screen-menu.php:7
+msgid "Full Screen Menu"
+msgstr ""
+
+#: elements/allelements/full-screen-menu.php:20
+#: elements/allelements/horizontal-menu.php:18
+#: elements/allelements/vertical-menu.php:19
+msgid "Select Menu"
+msgstr ""
+
+#: elements/allelements/full-screen-menu.php:33
+msgid "Space Between Two Items"
+msgstr ""
+
+#: elements/allelements/full-screen-menu.php:89
+msgid "Hove/Active Color"
+msgstr ""
+
+#: elements/allelements/full-screen-menu.php:103
+msgid "Dropdown Indicator"
+msgstr ""
+
+#: elements/allelements/full-screen-menu.php:113
+msgid "Main Links"
+msgstr ""
+
+#: elements/allelements/full-screen-menu.php:154
+msgid "Sub Links"
+msgstr ""
+
+#: elements/allelements/google-map.php:7
+msgid "Google Map"
+msgstr ""
+
+#: elements/allelements/google-map.php:36
+#, php-format
+msgid ""
+"Google Map API is required to display customized Google Map without an "
+"issue. Please add Google Map API key from <a href=\"%s\" target=\"_blank\" "
+"rel=\"noopener\">HERE</a>."
+msgstr ""
+
+#: elements/allelements/google-map.php:50
+msgid "Latitude"
+msgstr ""
+
+#: elements/allelements/google-map.php:51
+#, php-format
+msgid "%sClick%s here to find Latitude of your location"
+msgstr ""
+
+#: elements/allelements/google-map.php:64
+msgid "Longitude"
+msgstr ""
+
+#: elements/allelements/google-map.php:65
+#, php-format
+msgid "%sClick%s here to find Longitude of your location"
+msgstr ""
+
+#: elements/allelements/google-map.php:78
+msgid "Address Title"
+msgstr ""
+
+#: elements/allelements/google-map.php:91
+msgid "Display Info Window"
+msgstr ""
+
+#: elements/allelements/google-map.php:97
+msgid "On Mouse Click"
+msgstr ""
+
+#: elements/allelements/google-map.php:98
+msgid "On Page Load"
+msgstr ""
+
+#: elements/allelements/google-map.php:106
+msgid "Address Information"
+msgstr ""
+
+#: elements/allelements/google-map.php:127
+msgid "Marker Icon"
+msgstr ""
+
+#: elements/allelements/google-map.php:138
+msgid "Select Marker"
+msgstr ""
+
+#: elements/allelements/google-map.php:146
+msgid "Marker Size"
+msgstr ""
+
+#: elements/allelements/google-map.php:149
+msgid ""
+"Note: Leave above size field blank to display Marker image with original "
+"size."
+msgstr ""
+
+#: elements/allelements/google-map.php:183
+msgid "Canal Street, New York"
+msgstr ""
+
+#: elements/allelements/google-map.php:201
+msgid "Map Type"
+msgstr ""
+
+#: elements/allelements/google-map.php:205
+msgid "Road Map"
+msgstr ""
+
+#: elements/allelements/google-map.php:206
+msgid "Satellite"
+msgstr ""
+
+#: elements/allelements/google-map.php:207
+msgid "Hybrid"
+msgstr ""
+
+#: elements/allelements/google-map.php:208
+msgid "Terrain"
+msgstr ""
+
+#: elements/allelements/google-map.php:216
+msgid "Map Skin"
+msgstr ""
+
+#: elements/allelements/google-map.php:221
+msgid "Aqua"
+msgstr ""
+
+#: elements/allelements/google-map.php:222
+msgid "Aubergine"
+msgstr ""
+
+#: elements/allelements/google-map.php:223
+msgid "Classic Blue"
+msgstr ""
+
+#: elements/allelements/google-map.php:224 elements/allelements/popup.php:54
+#: meta-box/page-meta-boxes.php:191
+msgid "Dark"
+msgstr ""
+
+#: elements/allelements/google-map.php:225
+msgid "Earth"
+msgstr ""
+
+#: elements/allelements/google-map.php:226
+msgid "Magnesium"
+msgstr ""
+
+#: elements/allelements/google-map.php:227
+msgid "Night"
+msgstr ""
+
+#: elements/allelements/google-map.php:228
+msgid "Retro"
+msgstr ""
+
+#: elements/allelements/google-map.php:229
+msgid "Silver"
+msgstr ""
+
+#: elements/allelements/google-map.php:244
+msgid "Custom Style"
+msgstr ""
+
+#: elements/allelements/google-map.php:245
+#, php-format
+msgid "%sClick here%s to get custom style Google Map JSON code."
+msgstr ""
+
+#: elements/allelements/google-map.php:257
+msgid "Marker Animation"
+msgstr ""
+
+#: elements/allelements/google-map.php:262
+msgid "On Load"
+msgstr ""
+
+#: elements/allelements/google-map.php:263
+msgid "Continuous"
+msgstr ""
+
+#: elements/allelements/google-map.php:271
+msgid "Map Zoom"
+msgstr ""
+
+#: elements/allelements/google-map.php:315
+#: elements/allelements/google-map.php:339
+msgid "Street View Controls"
+msgstr ""
+
+#: elements/allelements/google-map.php:321
+msgid "Map Type Control"
+msgstr ""
+
+#: elements/allelements/google-map.php:327
+msgid "Zoom Control"
+msgstr ""
+
+#: elements/allelements/google-map.php:333
+msgid "Fullscreen Control"
+msgstr ""
+
+#: elements/allelements/google-map.php:347
+msgid "Map Alignment"
+msgstr ""
+
+#: elements/allelements/google-map.php:352
+msgid "Moderate"
+msgstr ""
+
+#: elements/allelements/google-map.php:354
+msgid ""
+"Default setting of map is center align. You can switch to moderate mode when "
+"you have multiple locations. Moderate mode will make first location center "
+"point."
+msgstr ""
+
+#: elements/allelements/google-map.php:359
+msgid "Cluster the Markers"
+msgstr ""
+
+#: elements/allelements/google-map.php:368
+msgid ""
+"Enable this If you have a lot of markers on the map and they are close to "
+"each other. This utility helps you to manage multiple markers at different "
+"zoom levels."
+msgstr ""
+
+#: elements/allelements/google-map.php:385
+#: elements/allelements/tabs-slider.php:302
+msgid "Maximum Width"
+msgstr ""
+
+#: elements/allelements/google-map.php:418
+msgid "Spacing Between Title & Description"
+msgstr ""
+
+#: elements/allelements/horizontal-menu.php:7
+msgid "Horizontal Menu"
+msgstr ""
+
+#: elements/allelements/horizontal-menu.php:58
+msgid "Active/Hover Font Color"
+msgstr ""
+
+#: elements/allelements/horizontal-menu.php:74
+msgid "Sublevel Indicator"
+msgstr ""
+
+#: elements/allelements/horizontal-menu.php:111
+msgid "Active/Hover Line Shape"
+msgstr ""
+
+#: elements/allelements/horizontal-menu.php:118
+msgid "Small Circle Color"
+msgstr ""
+
+#: elements/allelements/horizontal-menu.php:127
+msgid "Line Width"
+msgstr ""
+
+#: elements/allelements/horizontal-menu.php:162
+msgid "Hover Font Color"
+msgstr ""
+
+#: elements/allelements/horizontal-menu.php:206
+msgid "Sublevel Indicator Icon"
+msgstr ""
+
+#: elements/allelements/horizontal-menu.php:213
+msgid "Active/Hover Star Icon"
+msgstr ""
+
+#: elements/allelements/horizontal-menu.php:221
+msgid "Hover Star Icon Color"
+msgstr ""
+
+#: elements/allelements/horizontal-menu.php:249
+msgid "Left Position"
+msgstr ""
+
+#: elements/allelements/horizontal-menu.php:298
+msgid "Top Position"
+msgstr ""
+
+#: elements/allelements/icon-button.php:7
+msgid "Icon Button"
+msgstr ""
+
+#: elements/allelements/icon-button.php:22
+msgid "Filled"
+msgstr ""
+
+#: elements/allelements/icon-button.php:23
+msgid "Outlined"
+msgstr ""
+
+#: elements/allelements/icon-button.php:29 sections/post-type.php:109
+msgid "Type"
+msgstr ""
+
+#: elements/allelements/icon-button.php:32 elements/arrays.php:120
+msgid "Standard"
+msgstr ""
+
+#: elements/allelements/icon-button.php:33
+msgid "Icon Boxed"
+msgstr ""
+
+#: elements/allelements/icon-button.php:46
+msgid "Button Subtext"
+msgstr ""
+
+#: elements/allelements/icon-button.php:53
+msgid "Button Link"
+msgstr ""
+
+#: elements/allelements/icon-button.php:76
+msgid "Subtext Typography"
+msgstr ""
+
+#: elements/allelements/icon-button.php:120
+msgid "Sub Text Color"
+msgstr ""
+
+#: elements/allelements/icon-button.php:140 elements/allelements/title.php:109
+msgid "Text Hover Color"
+msgstr ""
+
+#: elements/allelements/icon-button.php:148
+msgid "Sub Hover Text Color"
+msgstr ""
+
+#: elements/allelements/icon-button.php:157
+msgid "Background Hover Color"
+msgstr ""
+
+#: elements/allelements/icon-button.php:164
+msgid "Border Hover Text Color"
+msgstr ""
+
+#: elements/allelements/icon-button.php:211
+msgid "Enable Icon Side Border"
+msgstr ""
+
+#: elements/allelements/icon-button.php:218
+msgid "Icon Margin"
+msgstr ""
+
+#: elements/allelements/icon-button.php:228
+msgid "Icon Side Border Height"
+msgstr ""
+
+#: elements/allelements/icon-button.php:245
+msgid "Icon Side Border Width"
+msgstr ""
+
+#: elements/allelements/icon-button.php:274
+msgid "Icon Background Color"
+msgstr ""
+
+#: elements/allelements/icon-button.php:283
+msgid "Icon Side Border Color"
+msgstr ""
+
+#: elements/allelements/icon-button.php:297 elements/allelements/search.php:90
+#: elements/allelements/vertical-menu.php:183
+msgid "Icon Hover Color"
+msgstr ""
+
+#: elements/allelements/icon-button.php:304
+msgid "Icon Background Hover Color"
+msgstr ""
+
+#: elements/allelements/icon-button.php:313
+msgid "Icon Side Border Hover Color"
+msgstr ""
+
+#: elements/allelements/icon-button.php:322
+msgid "Move Icon"
+msgstr ""
+
+#: elements/allelements/icon-button.php:328
+#: elements/extenders/parallax-animation.php:146
+msgid "Rotate"
+msgstr ""
+
+#: elements/allelements/icon-button.php:329
+msgid "Bounce Right"
+msgstr ""
+
+#: elements/allelements/icon-button.php:330
+msgid "Bounce Bottom"
+msgstr ""
+
+#: elements/allelements/icon-button.php:332
+#: elements/extenders/infinite-animation.php:43
+msgid "Spin"
+msgstr ""
+
+#: elements/allelements/icon-list.php:7
+msgid "Icon List"
+msgstr ""
+
+#: elements/allelements/icon-list.php:23
+msgid "Inline"
+msgstr ""
+
+#: elements/allelements/icon-list.php:39 elements/allelements/icon-list.php:92
+msgid "List Item #1"
+msgstr ""
+
+#: elements/allelements/icon-list.php:43
+#: elements/allelements/service-list-alt.php:36
+#: elements/allelements/service-list.php:49
+#: elements/allelements/video-icon.php:29
+msgid "Icon Type"
+msgstr ""
+
+#: elements/allelements/icon-list.php:61
+msgid "01."
+msgstr ""
+
+#: elements/allelements/icon-list.php:92 elements/allelements/icon-list.php:93
+#: elements/allelements/service-list.php:190
+msgid "fa fa-check"
+msgstr ""
+
+#: elements/allelements/icon-list.php:93
+msgid "List Item #2"
+msgstr ""
+
+#: elements/allelements/icon-list.php:119
+#: elements/allelements/icon-list.php:135
+msgid "List Items Gap"
+msgstr ""
+
+#: elements/allelements/icon-list.php:174
+msgid "Item Center"
+msgstr ""
+
+#: elements/allelements/icon-list.php:181
+#: elements/allelements/pricing-table.php:736
+msgid "Divider"
+msgstr ""
+
+#: elements/allelements/icon-list.php:189
+#: elements/allelements/icon-list.php:236
+#: elements/allelements/pricing-table.php:185
+#: elements/allelements/service-list.php:305 meta-box/page-meta-boxes.php:161
+msgid "Style"
+msgstr ""
+
+#: elements/allelements/icon-list.php:196
+#: elements/allelements/icon-list.php:243
+msgid "Groove"
+msgstr ""
+
+#: elements/allelements/icon-list.php:197
+#: elements/allelements/icon-list.php:244
+msgid "Ridge"
+msgstr ""
+
+#: elements/allelements/icon-list.php:210
+#: elements/allelements/icon-list.php:255
+msgid "Weight"
+msgstr ""
+
+#: elements/allelements/icon-list.php:285
+#: elements/allelements/off-canvas.php:38
+#: elements/allelements/pricing-table.php:281
+#: elements/allelements/service-list.php:250 elements/allelements/team.php:30
+#: elements/allelements/team.php:247 elements/allelements/testimonial.php:26
+#: elements/allelements/testimonial.php:214
+#: elements/allelements/testimonials-slider.php:29
+msgid "Position"
+msgstr ""
+
+#: elements/allelements/icon-list.php:295
+#: elements/allelements/page-titlebar.php:29
+#: elements/allelements/portfolio-accordion.php:128
+msgid "Vertical Alignment"
+msgstr ""
+
+#: elements/allelements/icon-list.php:404
+msgid "Font Family"
+msgstr ""
+
+#: elements/allelements/icon-list.php:409
+msgid "Headings"
+msgstr ""
+
+#: elements/allelements/icon-list.php:435
+#: elements/allelements/service-list.php:418
+msgid "Box Size"
+msgstr ""
+
+#: elements/allelements/image-accordion.php:7
+msgid "Image Accordion"
+msgstr ""
+
+#: elements/allelements/image-accordion.php:23 meta-box/post-meta-boxes.php:22
+#: post-types/portfolio-metabox.php:15
+msgid "Horizontal"
+msgstr ""
+
+#: elements/allelements/image-accordion.php:24 meta-box/post-meta-boxes.php:23
+#: post-types/portfolio-metabox.php:16
+msgid "Vertical"
+msgstr ""
+
+#: elements/allelements/image-accordion.php:61
+msgid "Item Spacing"
+msgstr ""
+
+#: elements/allelements/image-accordion.php:81
+msgid "Data Expandable column"
+msgstr ""
+
+#: elements/allelements/image-accordion.php:93
+msgid "Active Item No"
+msgstr ""
+
+#: elements/allelements/image.php:24
+msgid "Hover Image"
+msgstr ""
+
+#: elements/allelements/image.php:42
+msgid "Image Link"
+msgstr ""
+
+#: elements/allelements/image.php:68
+msgid "Overflow"
+msgstr ""
+
+#: elements/allelements/image.php:71
+msgid "Visible"
+msgstr ""
+
+#: elements/allelements/image.php:72
+#: elements/extenders/parallax-animation.php:55
+msgid "Hidden"
+msgstr ""
+
+#: elements/allelements/image.php:103 elements/allelements/image.php:147
+msgid "Opacity (%)"
+msgstr ""
+
+#: elements/allelements/image.php:129 elements/allelements/image.php:173
+msgid "Box Shadow"
+msgstr ""
+
+#: elements/allelements/image.php:135 elements/allelements/image.php:179
+msgid "CSS filters"
+msgstr ""
+
+#: elements/allelements/image.php:192
+msgid "Add lines"
+msgstr ""
+
+#: elements/allelements/image.php:198
+msgid "Lines Count"
+msgstr ""
+
+#: elements/allelements/image.php:205
+msgid "Lines color"
+msgstr ""
+
+#: elements/allelements/image.php:221
+msgid "Add overlay background"
+msgstr ""
+
+#: elements/allelements/image.php:236
+msgid "Hover Overlay Color"
+msgstr ""
+
+#: elements/allelements/image.php:269
+#: elements/allelements/testimonials-slider.php:56
+msgid "Direction"
+msgstr ""
+
+#: elements/allelements/image.php:273
+#: elements/extenders/parallax-animation.php:100
+msgid "Left to Right"
+msgstr ""
+
+#: elements/allelements/image.php:274
+#: elements/extenders/parallax-animation.php:101
+msgid "Right to Left"
+msgstr ""
+
+#: elements/allelements/image.php:275
+#: elements/extenders/parallax-animation.php:102
+msgid "Top to Bottom"
+msgstr ""
+
+#: elements/allelements/image.php:276
+#: elements/allelements/thumbnail-slider.php:417
+#: elements/extenders/parallax-animation.php:99
+msgid "Bottom to Top"
+msgstr ""
+
+#: elements/allelements/image.php:282
+msgid "Duration (mili seconds)"
+msgstr ""
+
+#: elements/allelements/image.php:283
+msgid "Total Time taken for animation to take place"
+msgstr ""
+
+#: elements/allelements/image.php:292
+msgid "Delay (mili seconds)"
+msgstr ""
+
+#: elements/allelements/image.php:301
+msgid "Animation start view port"
+msgstr ""
+
+#: elements/allelements/image.php:302
+msgid "Set bottom view port scroll size to start animation."
+msgstr ""
+
+#: elements/allelements/image.php:317
+msgid "Floating effect"
+msgstr ""
+
+#: elements/allelements/image.php:323
+msgid "Float easing"
+msgstr ""
+
+#: elements/allelements/image.php:327
+#: elements/extenders/animation-effects.php:124
+msgid "Ease"
+msgstr ""
+
+#: elements/allelements/image.php:328
+msgid "Ease In"
+msgstr ""
+
+#: elements/allelements/image.php:329
+msgid "Ease Out"
+msgstr ""
+
+#: elements/allelements/image.php:330
+msgid "Ease In Out"
+msgstr ""
+
+#: elements/allelements/image.php:339
+msgid "Float animate from (%)"
+msgstr ""
+
+#: elements/allelements/image.php:353
+msgid "Float animate to (%)"
+msgstr ""
+
+#: elements/allelements/image.php:367
+msgid "Float starting delay (seconds)"
+msgstr ""
+
+#: elements/allelements/image.php:397
+msgid "Cursor Image"
+msgstr ""
+
+#: elements/allelements/image.php:398
+msgid ""
+"Replace the default hover \"hand\" icon with a custom image. This option "
+"will work if the \"Lightbox\" option is enabled or an image has a link."
+msgstr ""
+
+#: elements/allelements/image.php:416
+msgid "Add label"
+msgstr ""
+
+#: elements/allelements/image.php:422
+msgid "Label"
+msgstr ""
+
+#: elements/allelements/image.php:430
+msgid "Content alignment"
+msgstr ""
+
+#: elements/allelements/image.php:455
+msgid "Content position"
+msgstr ""
+
+#: elements/allelements/image.php:488
+msgid "Label color"
+msgstr ""
+
+#: elements/allelements/image.php:497
+msgid "Overlay background color"
+msgstr ""
+
+#: elements/allelements/interactive-showcase.php:7
+msgid "Interactive Showcase"
+msgstr ""
+
+#: elements/allelements/interactive-showcase.php:27
+#: elements/allelements/portfolio-accordion.php:27
+#: elements/allelements/team.php:26
+msgid "John Doe"
+msgstr ""
+
+#: elements/allelements/interactive-showcase.php:35
+#: elements/allelements/portfolio-accordion.php:34
+#: elements/allelements/team.php:40
+msgid "About Him"
+msgstr ""
+
+#: elements/allelements/interactive-showcase.php:193
+#: elements/allelements/interactive-showcase.php:387
+msgid "Stroke Hover Color"
+msgstr ""
+
+#: elements/allelements/interactive-showcase.php:215
+msgid "Color 1 (Dark)"
+msgstr ""
+
+#: elements/allelements/interactive-showcase.php:225
+msgid "Color 2 (Light)"
+msgstr ""
+
+#: elements/allelements/interactive-showcase.php:274
+#: elements/allelements/team.php:384
+msgid "Right Distance"
+msgstr ""
+
+#: elements/allelements/interactive-showcase.php:284
+#: elements/allelements/team.php:394
+msgid "Top Distance"
+msgstr ""
+
+#: elements/allelements/media-reveal.php:6
+msgid "Media Reveal"
+msgstr ""
+
+#: elements/allelements/media-reveal.php:18
+msgid "Media Type"
+msgstr ""
+
+#: elements/allelements/media-reveal.php:48
+msgid "Initial Width"
+msgstr ""
+
+#: elements/allelements/moving-gallery.php:7
+msgid "Moving Gallery"
+msgstr ""
+
+#: elements/allelements/moving-gallery.php:35
+#: elements/allelements/moving-gallery.php:58
+#: elements/allelements/portfolio-accordion.php:167
+#: elements/allelements/services-slider.php:205
+msgid "Image Width"
+msgstr ""
+
+#: elements/allelements/moving-gallery.php:73
+msgid "Image Align"
+msgstr ""
+
+#: elements/allelements/off-canvas.php:7 sections/sections-metabox.php:18
+msgid "Off-Canvas"
+msgstr ""
+
+#: elements/allelements/off-canvas.php:24
+msgid "Choose Custom Section"
+msgstr ""
+
+#: elements/allelements/off-canvas.php:32
+msgid ""
+"No Off-Canvas sections were found. Create Off-Canvas section from Dashboard "
+"&rarr; Sections &rarr; Add New. Select \"Off-Canvas\" from \"Section Type\" "
+"dropdown."
+msgstr ""
+
+#: elements/allelements/off-canvas.php:96
+msgid "Overlay Background"
+msgstr ""
+
+#: elements/allelements/off-canvas.php:107
+msgid "Icon Style"
+msgstr ""
+
+#: elements/allelements/off-canvas.php:117 elements/allelements/video.php:453
+#: elements/allelements/video.php:555 elements/allelements/video.php:607
+#: elements/arrays.php:201
+msgid "Float"
+msgstr ""
+
+#: elements/allelements/off-canvas.php:154
+msgid "Off-Canvas Icon"
+msgstr ""
+
+#: elements/allelements/off-canvas.php:235
+msgid "Close Icon"
+msgstr ""
+
+#: elements/allelements/off-canvas.php:246
+msgid "Close Icon Size"
+msgstr ""
+
+#: elements/allelements/off-canvas.php:259 elements/allelements/search.php:141
+msgid "Close Icon Color"
+msgstr ""
+
+#: elements/allelements/off-canvas.php:268
+msgid "Close Icon Margin"
+msgstr ""
+
+#: elements/allelements/page-titlebar.php:7 meta-box/page-meta-boxes.php:102
+msgid "Page Title Bar"
+msgstr ""
+
+#: elements/allelements/page-titlebar.php:20
+msgid "Content Style"
+msgstr ""
+
+#: elements/allelements/page-titlebar.php:67
+msgid "Replace with featured image"
+msgstr ""
+
+#: elements/allelements/page-titlebar.php:73
+msgid "Content Area Maximum Width"
+msgstr ""
+
+#: elements/allelements/page-titlebar.php:123
+msgid "Border Top Space"
+msgstr ""
+
+#: elements/allelements/page-titlebar.php:139
+msgid "Show Post Title"
+msgstr ""
+
+#: elements/allelements/page-titlebar.php:216
+msgid "Show breadcrumbs"
+msgstr ""
+
+#: elements/allelements/page-titlebar.php:224
+#, php-format
+msgid ""
+"Set Posts list and Portfolio list page from Admin > <a href=\"%s\" "
+"target=\"_blank\" rel=\"noopener\">Theme Panel > Advanced Settings > "
+"Permalinks</a>."
+msgstr ""
+
+#: elements/allelements/page-titlebar.php:241
+msgid "Link Color"
+msgstr ""
+
+#: elements/allelements/page-titlebar.php:250
+msgid "Link Hover Color"
+msgstr ""
+
+#: elements/allelements/page-titlebar.php:259
+msgid "Separator Color"
+msgstr ""
+
+#: elements/allelements/popup.php:7 sections/sections-metabox.php:19
+msgid "Popup"
+msgstr ""
+
+#: elements/allelements/popup.php:24
+msgid "Choose Popup Section"
+msgstr ""
+
+#: elements/allelements/popup.php:31
+msgid ""
+"No custom sections were found. Create custom section from Dashboard &rarr; "
+"Sections &rarr; Add New. Select \"Custom\" from \"Section Type\" dropdown."
+msgstr ""
+
+#: elements/allelements/popup.php:36
+msgid "Show on"
+msgstr ""
+
+#: elements/allelements/popup.php:38
+msgid "The event by which the popup should be displayed"
+msgstr ""
+
+#: elements/allelements/popup.php:41
+msgid "Do not show on page loads"
+msgstr ""
+
+#: elements/allelements/popup.php:42
+msgid "Every time the page loads"
+msgstr ""
+
+#: elements/allelements/popup.php:43
+msgid "When the page first loads"
+msgstr ""
+
+#: elements/allelements/popup.php:44
+msgid "When leaving site"
+msgstr ""
+
+#: elements/allelements/popup.php:50
+msgid "Popup Background Skin"
+msgstr ""
+
+#: elements/allelements/popup.php:53 meta-box/page-meta-boxes.php:190
+msgid "Light"
+msgstr ""
+
+#: elements/allelements/portfolio-accordion.php:7
+msgid "Portfolio Accordion"
+msgstr ""
+
+#: elements/allelements/portfolio-accordion.php:92
+msgid "Active Item Max Height"
+msgstr ""
+
+#: elements/allelements/portfolio-accordion.php:177
+msgid "Image Section Max Width"
+msgstr ""
+
+#: elements/allelements/portfolio-accordion.php:208
+#: elements/allelements/video-icon.php:417
+msgid "Title Margin"
+msgstr ""
+
+#: elements/allelements/portfolio-accordion.php:315
+msgid "Inactive Items Strock Effect"
+msgstr ""
+
+#: elements/allelements/portfolio-modern.php:7
+msgid "Portfolio - Main"
+msgstr ""
+
+#: elements/allelements/portfolio-modern.php:53
+#: elements/allelements/portfolio-tooltip.php:41
+#: post-types/portfolio-metabox.php:43
+msgid "Custom Padding"
+msgstr ""
+
+#: elements/allelements/portfolio-modern.php:54
+#: elements/allelements/portfolio-tooltip.php:42
+#, php-format
+msgid ""
+"Apply custom portfolio items padding which you set in Admin > %sPortfolio%s "
+"> Portfolio Item > \"Portfolio Options\" metabox > Custom Padding."
+msgstr ""
+
+#: elements/allelements/portfolio-modern.php:86
+msgid "Join Items"
+msgstr ""
+
+#: elements/allelements/portfolio-modern.php:139
+#: elements/allelements/portfolio-tooltip.php:105
+msgid "Additional Params"
+msgstr ""
+
+#: elements/allelements/portfolio-modern.php:145
+#: elements/allelements/portfolio-tooltip.php:111
+msgid "Categories"
+msgstr ""
+
+#: elements/allelements/portfolio-modern.php:153
+#: elements/allelements/portfolio-tooltip.php:119 elements/arrays.php:11
+msgid "Posts"
+msgstr ""
+
+#: elements/allelements/portfolio-modern.php:176
+#: elements/allelements/portfolio-tooltip.php:175
+msgid ""
+"You can set \"Packery\" image sizes for each portfolio item from  Admin > "
+"Portfolio > Edit Portfolio Item > \"Portfolio Options\" metabox > \"Image "
+"Orientation\" meta field."
+msgstr ""
+
+#: elements/allelements/portfolio-modern.php:196
+msgid "Content Box Width"
+msgstr ""
+
+#: elements/allelements/portfolio-modern.php:200
+msgid "Full Width"
+msgstr ""
+
+#: elements/allelements/portfolio-modern.php:217
+msgid "Content Box Height"
+msgstr ""
+
+#: elements/allelements/portfolio-modern.php:327
+#: elements/allelements/portfolio-modern.php:371
+#: elements/allelements/portfolio-tooltip.php:267
+msgid "Show Subtitle"
+msgstr ""
+
+#: elements/allelements/portfolio-modern.php:333
+#: elements/allelements/portfolio-tooltip.php:273
+msgid "Subtitle Type"
+msgstr ""
+
+#: elements/allelements/portfolio-modern.php:407
+#: elements/allelements/testimonial.php:172
+msgid "Click the \"Apply\" button to see the changes."
+msgstr ""
+
+#: elements/allelements/portfolio-slider.php:7
+msgid "Portfolio Slider"
+msgstr ""
+
+#: elements/allelements/portfolio-slider.php:25
+msgid "Ocean Shine"
+msgstr ""
+
+#: elements/allelements/portfolio-slider.php:30
+msgid "Web Design"
+msgstr ""
+
+#: elements/allelements/portfolio-slider.php:98
+msgid "Odd Items Content Padding"
+msgstr ""
+
+#: elements/allelements/portfolio-slider.php:107
+msgid "Even Items Content Padding"
+msgstr ""
+
+#: elements/allelements/portfolio-slider.php:205
+msgid "Dots Navigation Vertical Offset"
+msgstr ""
+
+#: elements/allelements/portfolio-tooltip.php:7
+msgid "Portfolio - Tooltip"
+msgstr ""
+
+#: elements/allelements/portfolio-tooltip.php:188
+msgid "Hover Shrink Effect"
+msgstr ""
+
+#: elements/allelements/post-single-pagination.php:7
+msgid "Post Single Pagination"
+msgstr ""
+
+#: elements/allelements/post-single-pagination.php:18
+msgid "Post Order"
+msgstr ""
+
+#: elements/allelements/post-single-pagination.php:21 elements/arrays.php:113
+msgid "Ascending"
+msgstr ""
+
+#: elements/allelements/post-single-pagination.php:22 elements/arrays.php:112
+msgid "Descending"
+msgstr ""
+
+#: elements/allelements/post-single-pagination.php:27
+msgid "Prev/Next Titles"
+msgstr ""
+
+#: elements/allelements/post-single-pagination.php:30
+msgid "Post Names"
+msgstr ""
+
+#: elements/allelements/post-single-pagination.php:36
+msgid "Previous Post"
+msgstr ""
+
+#: elements/allelements/post-single-pagination.php:42
+msgid "Previous Post Text"
+msgstr ""
+
+#: elements/allelements/post-single-pagination.php:46
+msgid "prev post"
+msgstr ""
+
+#: elements/allelements/post-single-pagination.php:50
+msgid "Next Post"
+msgstr ""
+
+#: elements/allelements/post-single-pagination.php:56
+msgid "Next Post Text"
+msgstr ""
+
+#: elements/allelements/post-single-pagination.php:60
+msgid "next post"
+msgstr ""
+
+#: elements/allelements/post-single-pagination.php:64
+msgid "Thumbnail Icon Link"
+msgstr ""
+
+#: elements/allelements/post-single-pagination.php:115
+msgid "Arrow Spacing"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:7
+msgid "Price Table"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:20
+msgid "Begginer"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:21
+msgid "Enter table title"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:30
+msgid "Currency Symbol"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:34
+msgid "Dollar"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:35
+msgid "Euro"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:36
+msgid "Baht"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:37
+msgid "Franc"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:38
+msgid "Guilder"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:39
+msgid "Krona"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:40
+msgid "Lira"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:41
+msgid "Peseta"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:42
+msgid "Peso"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:43
+msgid "Pound Sterling"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:44
+msgid "Real"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:45
+msgid "Ruble"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:46
+msgid "Rupee"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:47
+msgid "Rupee (Indian)"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:48
+msgid "Shekel"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:49
+msgid "Yen/Yuan"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:50
+msgid "Won"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:57
+msgid "Custom Currency Symbol"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:68
+msgid "Currency Symbol Position"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:71
+msgid "Before Price"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:72
+msgid "After Price"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:81
+msgid "Price"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:92
+msgid "/monthly"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:108
+#: elements/allelements/pricing-table.php:109
+msgid "Feature"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:113
+msgid "Exclude"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:154
+msgid "Features Text"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:159
+msgid "Veritatis rtrdr modimodi"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:162
+msgid "Similique rgjhu pariatur"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:165
+msgid "Commodi oklgy facilisra"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:168
+msgid "Reidis umkol noiupus"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:179
+msgid "Ribbon"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:190
+msgid "Circle"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:191
+msgid "Flag"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:238
+msgid "Distance from Top"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:263
+msgid "Distance"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:301
+msgid "Order Now"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:322
+#: elements/allelements/pricing-table.php:337
+msgid "Marquee Text"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:332
+#: elements/allelements/pricing-table.php:341 post-types/portfolio.php:55
+msgid "Popular"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:342
+msgid "Best Value"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:348
+#: elements/allelements/text-marquee.php:108
+#: elements/allelements/text-marquee.php:250
+msgid "Separator Icon"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:439
+msgid "padding"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:448
+msgid "Bottom Spacing"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:493
+msgid "Vertical Position"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:639
+msgid "Striped Rows"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:645
+msgid "Minimum Width Rows"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:665
+msgid "Even"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:698
+msgid "Odd"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:860
+#: elements/allelements/pricing-table.php:893
+#: elements/allelements/services-accordion.php:211
+#: elements/allelements/services-accordion.php:241
+#: elements/allelements/testimonials-slider.php:159
+#: elements/allelements/testimonials-slider.php:196
+msgid "Arrow Color"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:911
+#: elements/allelements/text-marquee.php:134
+msgid "Animation Duration (Seconds)"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:920
+#: elements/allelements/text-marquee.php:143
+msgid "Reverse Direction"
+msgstr ""
+
+#: elements/allelements/pricing-table.php:974
+msgid "Distance from Bottom"
+msgstr ""
+
+#: elements/allelements/search-form.php:7
+msgid "Search Form"
+msgstr ""
+
+#: elements/allelements/search-form.php:98 elements/allelements/search.php:59
+msgid "Placeholder Text"
+msgstr ""
+
+#: elements/allelements/search-form.php:100 elements/allelements/search.php:61
+msgid "Search for anything"
+msgstr ""
+
+#: elements/allelements/search-form.php:105
+msgid "Search Bar Padding"
+msgstr ""
+
+#: elements/allelements/search-form.php:114
+msgid "Search Icon Padding"
+msgstr ""
+
+#: elements/allelements/search-form.php:147
+#: elements/allelements/search-form.php:235
+msgid "Placeholder Font Color"
+msgstr ""
+
+#: elements/allelements/search-form.php:181
+#: elements/allelements/search-form.php:270
+msgid "Shadow"
+msgstr ""
+
+#: elements/allelements/search.php:6 post-types/portfolio.php:54
+msgid "Search"
+msgstr ""
+
+#: elements/allelements/search.php:17
+msgid "Search Icon"
+msgstr ""
+
+#: elements/allelements/search.php:26
+msgid "Button Icon Size"
+msgstr ""
+
+#: elements/allelements/search.php:41
+msgid "Search Bar Width"
+msgstr ""
+
+#: elements/allelements/search.php:65
+msgid "Search Icon Size"
+msgstr ""
+
+#: elements/allelements/search.php:116
+msgid "Input Font Color"
+msgstr ""
+
+#: elements/allelements/search.php:122
+msgid "Input Placeholder Font Color"
+msgstr ""
+
+#: elements/allelements/search.php:128
+msgid "Search Input Border Color"
+msgstr ""
+
+#: elements/allelements/search.php:135
+msgid "Search Icon Color"
+msgstr ""
+
+#: elements/allelements/service-box.php:7
+msgid "Service Box"
+msgstr ""
+
+#: elements/allelements/service-box.php:22
+msgid "Web & Hosting"
+msgstr ""
+
+#: elements/allelements/service-box.php:26
+#: elements/allelements/service-list.php:39
+#: elements/allelements/services-slider.php:29
+#: elements/allelements/title.php:47
+msgid "Description"
+msgstr ""
+
+#: elements/allelements/service-box.php:29
+msgid "Enter Summery Text"
+msgstr ""
+
+#: elements/allelements/service-box.php:69
+msgid "Service Box Height"
+msgstr ""
+
+#: elements/allelements/service-box.php:211
+msgid "Service Box Width"
+msgstr ""
+
+#: elements/allelements/service-list-alt.php:7
+msgid "Service List 2"
+msgstr ""
+
+#: elements/allelements/service-list-alt.php:20
+#: elements/allelements/service-list-simple.php:20
+msgid "Service Title"
+msgstr ""
+
+#: elements/allelements/service-list-alt.php:24
+#: elements/allelements/service-list-simple.php:24
+msgid "infographic design"
+msgstr ""
+
+#: elements/allelements/service-list-alt.php:32
+msgid "interface"
+msgstr ""
+
+#: elements/allelements/service-list-alt.php:112
+#: elements/allelements/service-list-simple.php:78
+msgid "Hover Border Size"
+msgstr ""
+
+#: elements/allelements/service-list-simple.php:7
+msgid "Service List 3 (Simple)"
+msgstr ""
+
+#: elements/allelements/service-list-simple.php:132
+#: elements/allelements/title.php:437
+msgid "Bullet Size"
+msgstr ""
+
+#: elements/allelements/service-list-simple.php:142
+msgid "Hover Bullet Size"
+msgstr ""
+
+#: elements/allelements/service-list-simple.php:152
+#: elements/allelements/title.php:447
+msgid "Bullet Spacing"
+msgstr ""
+
+#: elements/allelements/service-list-simple.php:209
+msgid "Arrow Angle"
+msgstr ""
+
+#: elements/allelements/service-list-simple.php:219
+msgid "Hover Arrow Angle"
+msgstr ""
+
+#: elements/allelements/service-list.php:7
+msgid "Service List 1"
+msgstr ""
+
+#: elements/allelements/service-list.php:26
+msgid "List Item Title"
+msgstr ""
+
+#: elements/allelements/service-list.php:45
+msgid "List Item Description"
+msgstr ""
+
+#: elements/allelements/service-list.php:92
+msgid "Icon Text"
+msgstr ""
+
+#: elements/allelements/service-list.php:95
+msgid "1"
+msgstr ""
+
+#: elements/allelements/service-list.php:106
+msgid "All Content"
+msgstr ""
+
+#: elements/allelements/service-list.php:119
+msgid "Get Started"
+msgstr ""
+
+#: elements/allelements/service-list.php:126
+msgid "Button Icon"
+msgstr ""
+
+#: elements/allelements/service-list.php:175
+#: elements/allelements/service-list.php:532
+#: elements/allelements/service-list.php:581
+msgid "Icon Box Background"
+msgstr ""
+
+#: elements/allelements/service-list.php:189
+msgid "List Item One"
+msgstr ""
+
+#: elements/allelements/service-list.php:193
+msgid "List Item Two"
+msgstr ""
+
+#: elements/allelements/service-list.php:194
+msgid "fa fa-heart"
+msgstr ""
+
+#: elements/allelements/service-list.php:197
+msgid "List Item Three"
+msgstr ""
+
+#: elements/allelements/service-list.php:198
+msgid "eicon-star"
+msgstr ""
+
+#: elements/allelements/service-list.php:213
+msgid "Connector"
+msgstr ""
+
+#: elements/allelements/service-list.php:219
+msgid "Hide Corner Lines"
+msgstr ""
+
+#: elements/allelements/service-list.php:230
+msgid "Items Spacing"
+msgstr ""
+
+#: elements/allelements/service-list.php:273
+msgid "Responsive Breakpoint"
+msgstr ""
+
+#: elements/allelements/service-list.php:279 elements/allelements/video.php:801
+#: elements/arrays.php:139 elements/arrays.php:169 elements/arrays.php:178
+#: elements/extenders/sticky-section.php:46
+msgid "Tablet"
+msgstr ""
+
+#: elements/allelements/service-list.php:280 elements/allelements/video.php:802
+#: elements/arrays.php:140 elements/arrays.php:170 elements/arrays.php:179
+#: elements/extenders/scroll-animation.php:44
+#: elements/extenders/sticky-section.php:47
+msgid "Mobile"
+msgstr ""
+
+#: elements/allelements/service-list.php:359
+#: elements/allelements/text-marquee.php:283
+#: elements/extenders/parallax-animation.php:222
+msgid "Vertical Align"
+msgstr ""
+
+#: elements/allelements/service-list.php:488
+msgid "Box Border Radius"
+msgstr ""
+
+#: elements/allelements/service-list.php:506 widgets/about-author.php:150
+msgid "Image Border Radius"
+msgstr ""
+
+#: elements/allelements/service-list.php:549
+msgid "Outside Border"
+msgstr ""
+
+#: elements/allelements/service-list.php:559
+msgid "Inside Border"
+msgstr ""
+
+#: elements/allelements/service-list.php:588
+msgid "Inside Border Color"
+msgstr ""
+
+#: elements/allelements/service-list.php:597
+msgid "Outside Border Color"
+msgstr ""
+
+#: elements/allelements/service-list.php:764
+msgid "Extra Small"
+msgstr ""
+
+#: elements/allelements/service-list.php:765
+msgid "Small"
+msgstr ""
+
+#: elements/allelements/service-list.php:766
+msgid "Medium"
+msgstr ""
+
+#: elements/allelements/service-list.php:767 elements/allelements/title.php:278
+msgid "Large"
+msgstr ""
+
+#: elements/allelements/service-list.php:768
+msgid "Extra Large"
+msgstr ""
+
+#: elements/allelements/services-accordion.php:7
+msgid "Services Accordion"
+msgstr ""
+
+#: elements/allelements/services-accordion.php:77
+msgid "Box Border"
+msgstr ""
+
+#: elements/allelements/services-accordion.php:96
+msgid "Items Border"
+msgstr ""
+
+#: elements/allelements/services-accordion.php:280
+msgid "Image Max Height"
+msgstr ""
+
+#: elements/allelements/services-accordion.php:290
+msgid "Image Position"
+msgstr ""
+
+#: elements/allelements/services-slider.php:7
+msgid "Services Slider"
+msgstr ""
+
+#: elements/allelements/services-slider.php:25
+msgid "ocean shine"
+msgstr ""
+
+#: elements/allelements/services-slider.php:73
+msgid "Item Height"
+msgstr ""
+
+#: elements/allelements/services-slider.php:106
+msgid "Description Typography"
+msgstr ""
+
+#: elements/allelements/services-slider.php:112
+msgid "Counter Typography"
+msgstr ""
+
+#: elements/allelements/services-slider.php:132
+#: elements/allelements/services-slider.php:172
+msgid "Description Color"
+msgstr ""
+
+#: elements/allelements/services-slider.php:141
+#: elements/allelements/services-slider.php:181
+msgid "Counter Color"
+msgstr ""
+
+#: elements/allelements/simple-button.php:6
+msgid "Simple Button"
+msgstr ""
+
+#: elements/allelements/tabs-slider.php:7
+msgid "Tabs Slider"
+msgstr ""
+
+#: elements/allelements/tabs-slider.php:38
+msgid "Thumbnail Image"
+msgstr ""
+
+#: elements/allelements/tabs-slider.php:95
+#: elements/allelements/thumbnail-slider.php:36 elements/helpers.php:8
+msgid "Arrow Navigation"
+msgstr ""
+
+#: elements/allelements/tabs-slider.php:102
+#: elements/allelements/thumbnail-slider.php:48 elements/helpers.php:22
+msgid "Continuous Loop"
+msgstr ""
+
+#: elements/allelements/tabs-slider.php:109
+#: elements/allelements/thumbnail-slider.php:54 elements/helpers.php:29
+msgid "Mousewheel Control"
+msgstr ""
+
+#: elements/allelements/tabs-slider.php:116
+#: elements/allelements/thumbnail-slider.php:60 elements/helpers.php:36
+msgid "Auto Play"
+msgstr ""
+
+#: elements/allelements/tabs-slider.php:123
+#: elements/allelements/thumbnail-slider.php:66 elements/helpers.php:43
+msgid "Pause on Hover"
+msgstr ""
+
+#: elements/allelements/tabs-slider.php:156
+#: elements/allelements/thumbnail-slider.php:82 elements/helpers.php:60
+msgid "Animation Speed"
+msgstr ""
+
+#: elements/allelements/tabs-slider.php:165
+msgid "Hover Cursor"
+msgstr ""
+
+#: elements/allelements/tabs-slider.php:169
+msgid ""
+"When you add a new slide or enable/disable the Cursor, click the \"Apply\" "
+"button to refresh the settings and clear the cookies."
+msgstr ""
+
+#: elements/allelements/tabs-slider.php:173
+msgid "Cursor Text"
+msgstr ""
+
+#: elements/allelements/tabs-slider.php:176
+msgid "View Project * View Project *"
+msgstr ""
+
+#: elements/allelements/tabs-slider.php:199
+msgid ""
+"If the slider height is set in \"vh\", utilize top margin adjustment for "
+"full-screen display optimization."
+msgstr ""
+
+#: elements/allelements/tabs-slider.php:230
+msgid "Thambnails"
+msgstr ""
+
+#: elements/allelements/tabs-slider.php:238
+msgid "Thumbnail Image Size"
+msgstr ""
+
+#: elements/allelements/tabs-slider.php:322
+msgid "Text Aligh"
+msgstr ""
+
+#: elements/allelements/team.php:7
+msgid "Team Members"
+msgstr ""
+
+#: elements/allelements/team.php:23 elements/allelements/testimonial.php:19
+#: elements/allelements/testimonial.php:204
+#: elements/allelements/testimonials-slider.php:22
+msgid "Name"
+msgstr ""
+
+#: elements/allelements/team.php:33
+msgid "Web Designer"
+msgstr ""
+
+#: elements/allelements/team.php:51
+msgid "Person Image"
+msgstr ""
+
+#: elements/allelements/team.php:62
+#: options/includes/class-theme-settings.php:48
+msgid "Social Icons"
+msgstr ""
+
+#: elements/allelements/team.php:71
+msgid "Social Media Icon 1"
+msgstr ""
+
+#: elements/allelements/team.php:80
+msgid "Social Media Link 1"
+msgstr ""
+
+#: elements/allelements/team.php:89
+msgid "Social Media Icon 2"
+msgstr ""
+
+#: elements/allelements/team.php:98
+msgid "Social Media Link 2"
+msgstr ""
+
+#: elements/allelements/team.php:107
+msgid "Social Media Icon 3"
+msgstr ""
+
+#: elements/allelements/team.php:116
+msgid "Social Media Link 3"
+msgstr ""
+
+#: elements/allelements/team.php:125
+msgid "Social Media Icon 4"
+msgstr ""
+
+#: elements/allelements/team.php:134
+msgid "Social Media Link 4"
+msgstr ""
+
+#: elements/allelements/team.php:168 elements/allelements/video.php:587
+#: elements/helpers.php:792
+msgid "Hover Background Color"
+msgstr ""
+
+#: elements/allelements/team.php:212
+msgid "Title Hover Color"
+msgstr ""
+
+#: elements/allelements/team.php:250
+msgid "Position Color"
+msgstr ""
+
+#: elements/allelements/team.php:274
+msgid "Icons"
+msgstr ""
+
+#: elements/allelements/team.php:277
+msgid "Icons Color"
+msgstr ""
+
+#: elements/allelements/team.php:285
+msgid "Icons Hover Color"
+msgstr ""
+
+#: elements/allelements/team.php:353
+msgid "Circle and Text Spacing"
+msgstr ""
+
+#: elements/allelements/testimonial.php:7
+msgid "Testimonial"
+msgstr ""
+
+#: elements/allelements/testimonial.php:21
+#: elements/allelements/testimonials-slider.php:24
+msgid "Enter Name"
+msgstr ""
+
+#: elements/allelements/testimonial.php:28
+#: elements/allelements/testimonials-slider.php:31
+msgid "Enter Position"
+msgstr ""
+
+#: elements/allelements/testimonial.php:33
+#: elements/allelements/testimonial.php:194
+#: elements/allelements/testimonials-slider.php:36
+msgid "Comment"
+msgstr ""
+
+#: elements/allelements/testimonial.php:36
+#: elements/allelements/testimonials-slider.php:39
+msgid "Enter Comment"
+msgstr ""
+
+#: elements/allelements/testimonial.php:53
+msgid "Ratings"
+msgstr ""
+
+#: elements/allelements/testimonial.php:59
+msgid "Rating Scale"
+msgstr ""
+
+#: elements/allelements/testimonial.php:67
+msgid "Star Icon Color"
+msgstr ""
+
+#: elements/allelements/testimonial.php:145
+msgid "Quote Icon"
+msgstr ""
+
+#: elements/allelements/testimonial.php:161
+msgid "Background 1"
+msgstr ""
+
+#: elements/allelements/testimonial.php:170
+msgid "Background 2"
+msgstr ""
+
+#: elements/allelements/testimonial.php:224
+msgid "Content Box Both Sides"
+msgstr ""
+
+#: elements/allelements/testimonials-slider.php:7
+msgid "Testimonials Slider"
+msgstr ""
+
+#: elements/allelements/testimonials-slider.php:44
+msgid "Add Testimonial"
+msgstr ""
+
+#: elements/allelements/text-marquee.php:7
+msgid "Text Marquee"
+msgstr ""
+
+#: elements/allelements/text-marquee.php:33
+#: elements/allelements/text-marquee.php:173
+msgid "Blur"
+msgstr ""
+
+#: elements/allelements/text-marquee.php:51
+#: elements/allelements/text-marquee.php:189
+msgid "Text Stroke Effect"
+msgstr ""
+
+#: elements/allelements/text-marquee.php:57
+#: elements/allelements/text-marquee.php:195
+msgid "Text Stroke Color"
+msgstr ""
+
+#: elements/allelements/text-marquee.php:66
+#: elements/allelements/text-marquee.php:204
+msgid "Text Stroke Width"
+msgstr ""
+
+#: elements/allelements/text-marquee.php:123
+msgid "Items"
+msgstr ""
+
+#: elements/allelements/thumbnail-slider.php:7
+msgid "Thumbnail Slider"
+msgstr ""
+
+#: elements/allelements/thumbnail-slider.php:19
+msgid "Add Images"
+msgstr ""
+
+#: elements/allelements/thumbnail-slider.php:42 elements/helpers.php:15
+msgid "Dots Navigation"
+msgstr ""
+
+#: elements/allelements/thumbnail-slider.php:92
+msgid "Large Image Caption"
+msgstr ""
+
+#: elements/allelements/thumbnail-slider.php:95
+msgid "Caption"
+msgstr ""
+
+#: elements/allelements/thumbnail-slider.php:271
+msgid "Space Between Slides"
+msgstr ""
+
+#: elements/allelements/thumbnail-slider.php:337
+msgid "Hover / Actice"
+msgstr ""
+
+#: elements/allelements/thumbnail-slider.php:400
+msgid "Minimum Width"
+msgstr ""
+
+#: elements/allelements/thumbnail-slider.php:411
+msgid "Content Animation"
+msgstr ""
+
+#: elements/allelements/thumbnail-slider.php:422
+msgid "Caption Display Position"
+msgstr ""
+
+#: elements/allelements/title.php:33
+msgid "Title Suffix Text"
+msgstr ""
+
+#: elements/allelements/title.php:42
+msgid "Enter Sub Title"
+msgstr ""
+
+#: elements/allelements/title.php:50
+msgid "Enter Description"
+msgstr ""
+
+#: elements/allelements/title.php:148 elements/allelements/title.php:410
+msgid "Margin Bottom"
+msgstr ""
+
+#: elements/allelements/title.php:207
+msgid "Prefix Text Color"
+msgstr ""
+
+#: elements/allelements/title.php:216
+msgid "Prefix Spacing"
+msgstr ""
+
+#: elements/allelements/title.php:243
+msgid "Suffix Text Color"
+msgstr ""
+
+#: elements/allelements/title.php:252
+msgid "Suffix Spacing"
+msgstr ""
+
+#: elements/allelements/title.php:269
+msgid "Large Screen Styles"
+msgstr ""
+
+#: elements/allelements/title.php:283 elements/allelements/title.php:318
+#: elements/allelements/title.php:353
+msgid "Screen Size"
+msgstr ""
+
+#: elements/allelements/title.php:300 elements/allelements/title.php:335
+#: elements/allelements/title.php:370
+msgid "Line Height"
+msgstr ""
+
+#: elements/allelements/title.php:313
+msgid "X - Large"
+msgstr ""
+
+#: elements/allelements/title.php:348
+msgid "XX - Large"
+msgstr ""
+
+#: elements/allelements/vertical-menu.php:7
+msgid "Vertical Menu"
+msgstr ""
+
+#: elements/allelements/vertical-menu.php:56
+#: elements/allelements/vertical-menu.php:90
+msgid "Font Hover Color"
+msgstr ""
+
+#: elements/allelements/vertical-menu.php:103
+msgid "Padding ( Sub Level 1 )"
+msgstr ""
+
+#: elements/allelements/vertical-menu.php:112
+msgid "Padding ( Sub Level 2 )"
+msgstr ""
+
+#: elements/allelements/vertical-menu.php:121
+msgid "Padding ( Sub Level 3 )"
+msgstr ""
+
+#: elements/allelements/vertical-menu.php:130
+msgid "Padding ( Sub Level 4 )"
+msgstr ""
+
+#: elements/allelements/vertical-menu.php:143
+msgid "Indicator Size"
+msgstr ""
+
+#: elements/allelements/video-icon.php:7
+msgid "Video Icon"
+msgstr ""
+
+#: elements/allelements/video-icon.php:46
+msgid "Play Icon"
+msgstr ""
+
+#: elements/allelements/video-icon.php:73
+msgid "Pulse Animation"
+msgstr ""
+
+#: elements/allelements/video-icon.php:91
+msgid "Backround Image"
+msgstr ""
+
+#: elements/allelements/video-icon.php:120
+msgid "Video Icon Position"
+msgstr ""
+
+#: elements/allelements/video-icon.php:152
+msgid "Icon Box Width"
+msgstr ""
+
+#: elements/allelements/video-icon.php:174
+msgid "Icon Box Height"
+msgstr ""
+
+#: elements/allelements/video-icon.php:217
+msgid "Video Margin"
+msgstr ""
+
+#: elements/allelements/video-icon.php:273
+#: elements/allelements/video-icon.php:332
+msgid "Pulse Animation Color"
+msgstr ""
+
+#: elements/allelements/video-icon.php:288
+#: elements/allelements/video-icon.php:347
+msgid "Icon Box - Box Shadow"
+msgstr ""
+
+#: elements/allelements/video-icon.php:359
+msgid "Title Text Position"
+msgstr ""
+
+#: elements/allelements/video-icon.php:362
+msgid "After Icon"
+msgstr ""
+
+#: elements/allelements/video-icon.php:363
+msgid "Before Icon"
+msgstr ""
+
+#: elements/allelements/video-icon.php:364
+msgid "Above Icon"
+msgstr ""
+
+#: elements/allelements/video-icon.php:365
+msgid "Below Icon"
+msgstr ""
+
+#: elements/allelements/video.php:7
+msgid "video"
+msgstr ""
+
+#: elements/allelements/video.php:28
+msgid "Video Type"
+msgstr ""
+
+#: elements/allelements/video.php:32
+msgid "YouTube"
+msgstr ""
+
+#: elements/allelements/video.php:33
+msgid "Vimeo"
+msgstr ""
+
+#: elements/allelements/video.php:64
+msgid ""
+"<b>Note:</b>Please add standard URL of YouTube video. Share URL will not "
+"work. Below are valid and invalid URL examples.</br></br><b>Valid:</b>&nbsp;"
+"https://www.youtube.com/watch?v=1MMPlZuvEPs</br><b>Invalid:</b>&nbsp;https://"
+"youtu.be/1MMPlZuvEPs"
+msgstr ""
+
+#: elements/allelements/video.php:96
+msgid ""
+"<b>Note:</b> Make sure you add the actual URL of the video and not the "
+"categorized URL.</br></br><b>Valid:</b>&nbsp;https://vimeo.com/13017242</"
+"br><b>Invalid:</b>&nbsp;https://vimeo.com/channels/staffpicks/13017242"
+msgstr ""
+
+#: elements/allelements/video.php:108
+msgid "Video Start Time"
+msgstr ""
+
+#: elements/allelements/video.php:110
+msgid "Specify a start time (in seconds)"
+msgstr ""
+
+#: elements/allelements/video.php:120
+msgid "Video End Time"
+msgstr ""
+
+#: elements/allelements/video.php:122
+msgid "Specify an end time (in seconds)"
+msgstr ""
+
+#: elements/allelements/video.php:132
+msgid "Aspect Ratio"
+msgstr ""
+
+#: elements/allelements/video.php:147
+msgid "Video Options"
+msgstr ""
+
+#: elements/allelements/video.php:155 elements/allelements/video.php:212
+msgid "Autoplay"
+msgstr ""
+
+#: elements/allelements/video.php:164
+msgid "Related Videos From"
+msgstr ""
+
+#: elements/allelements/video.php:168
+msgid "Current Video Channel"
+msgstr ""
+
+#: elements/allelements/video.php:169
+msgid "Any Random Video"
+msgstr ""
+
+#: elements/allelements/video.php:178
+msgid "Player Control"
+msgstr ""
+
+#: elements/allelements/video.php:185 elements/allelements/video.php:226
+msgid "Mute"
+msgstr ""
+
+#: elements/allelements/video.php:192
+msgid "Hide YouTube logo from the player"
+msgstr ""
+
+#: elements/allelements/video.php:201
+msgid "Privacy Mode"
+msgstr ""
+
+#: elements/allelements/video.php:203
+msgid ""
+"When enabled, YouTube won't store information about visitors to on your site "
+"unless visitors interact with the video."
+msgstr ""
+
+#: elements/allelements/video.php:219
+msgid "Loop"
+msgstr ""
+
+#: elements/allelements/video.php:233
+msgid "Intro Title"
+msgstr ""
+
+#: elements/allelements/video.php:240
+msgid "Intro Portrait"
+msgstr ""
+
+#: elements/allelements/video.php:247
+msgid "Intro Byline"
+msgstr ""
+
+#: elements/allelements/video.php:256
+msgid "Controls Color"
+msgstr ""
+
+#: elements/allelements/video.php:275
+msgid "Enable Double Click on Mobile"
+msgstr ""
+
+#: elements/allelements/video.php:284
+msgid ""
+"Turn on this option if you are not able to see custom thumbnail or overlay "
+"color on Mobile."
+msgstr ""
+
+#: elements/allelements/video.php:299
+msgid "Thumbnail Size"
+msgstr ""
+
+#: elements/allelements/video.php:302
+msgid "Maximum Resolution"
+msgstr ""
+
+#: elements/allelements/video.php:303
+msgid "High Quality"
+msgstr ""
+
+#: elements/allelements/video.php:304
+msgid "Medium Quality"
+msgstr ""
+
+#: elements/allelements/video.php:305
+msgid "Standard Quality"
+msgstr ""
+
+#: elements/allelements/video.php:315
+msgid "Custom Thumbnail"
+msgstr ""
+
+#: elements/allelements/video.php:323 elements/allelements/video.php:393
+msgid "Select Image"
+msgstr ""
+
+#: elements/allelements/video.php:370
+msgid "Image/Icon"
+msgstr ""
+
+#: elements/allelements/video.php:447 elements/allelements/video.php:549
+#: elements/allelements/video.php:601
+msgid "Hover Animation"
+msgstr ""
+
+#: elements/allelements/video.php:452 elements/allelements/video.php:554
+#: elements/allelements/video.php:606 elements/arrays.php:200
+msgid "Grow"
+msgstr ""
+
+#: elements/allelements/video.php:454 elements/allelements/video.php:556
+#: elements/allelements/video.php:608 elements/arrays.php:202
+msgid "Sink"
+msgstr ""
+
+#: elements/allelements/video.php:455 elements/allelements/video.php:557
+#: elements/allelements/video.php:609 elements/arrays.php:203
+msgid "Wobble Vertical"
+msgstr ""
+
+#: elements/allelements/video.php:625
+msgid "Enable Subscribe Bar"
+msgstr ""
+
+#: elements/allelements/video.php:637
+msgid "Use Channel Name"
+msgstr ""
+
+#: elements/allelements/video.php:638
+msgid "Use Channel ID"
+msgstr ""
+
+#: elements/allelements/video.php:651
+msgid "YouTube Channel Name"
+msgstr ""
+
+#: elements/allelements/video.php:666
+msgid "YouTube Channel ID"
+msgstr ""
+
+#: elements/allelements/video.php:684
+msgid ""
+"If your YouTube channel has custom URL then you can use channel name "
+"otherwise we suggest to enter channel ID."
+msgstr ""
+
+#: elements/allelements/video.php:701
+#, php-format
+msgid "%1$s Click Here %2$s to find your YouTube Channel ID."
+msgstr ""
+
+#: elements/allelements/video.php:715
+msgid "Subscribe to Channel Text"
+msgstr ""
+
+#: elements/allelements/video.php:727
+msgid "Show Subscribers Count"
+msgstr ""
+
+#: elements/allelements/video.php:794
+msgid "Stack on"
+msgstr ""
+
+#: elements/allelements/video.php:795
+msgid "Choose a breakpoint where the subscribe bar content will stack."
+msgstr ""
+
+#: elements/allelements/video.php:800 elements/arrays.php:177
+msgid "Desktop"
+msgstr ""
+
+#: elements/allelements/video.php:991
+msgid "from "
+msgstr ""
+
+#: elements/arrays.php:19
+msgid "Middle"
+msgstr ""
+
+#: elements/arrays.php:26
+msgid "Flex Start"
+msgstr ""
+
+#: elements/arrays.php:28
+msgid "Flex End"
+msgstr ""
+
+#: elements/arrays.php:68
+msgid "justify"
+msgstr ""
+
+#: elements/arrays.php:102 post-types/portfolio.php:90
+msgid "Date"
+msgstr ""
+
+#: elements/arrays.php:103
+msgid "ID"
+msgstr ""
+
+#: elements/arrays.php:106 post-types/portfolio.php:89
+msgid "Menu Order"
+msgstr ""
+
+#: elements/arrays.php:119
+msgid "No Pagination"
+msgstr ""
+
+#: elements/arrays.php:121
+msgid "Load More"
+msgstr ""
+
+#: elements/arrays.php:122
+msgid "Infinite Scroll"
+msgstr ""
+
+#: elements/arrays.php:138
+msgid "Nothing"
+msgstr ""
+
+#: elements/arrays.php:155 elements/helpers.php:488
+msgid "Top Left"
+msgstr ""
+
+#: elements/arrays.php:156 elements/extenders/pin-element.php:91
+#: elements/extenders/pin-element.php:129 elements/helpers.php:489
+msgid "Top Center"
+msgstr ""
+
+#: elements/arrays.php:157 elements/helpers.php:490
+msgid "Top Right"
+msgstr ""
+
+#: elements/arrays.php:159 elements/helpers.php:492
+msgid "Center Left"
+msgstr ""
+
+#: elements/arrays.php:160 elements/helpers.php:493
+msgid "Center Right"
+msgstr ""
+
+#: elements/arrays.php:161 elements/helpers.php:494
+msgid "Bottom Left"
+msgstr ""
+
+#: elements/arrays.php:162 elements/extenders/pin-element.php:97
+#: elements/extenders/pin-element.php:135 elements/helpers.php:495
+msgid "Bottom Center"
+msgstr ""
+
+#: elements/arrays.php:163 elements/helpers.php:496
+msgid "Bottom Right"
+msgstr ""
+
+#: elements/arrays.php:231
+msgid "Saved Section"
+msgstr ""
+
+#: elements/arrays.php:232
+msgid "Saved Widget"
+msgstr ""
+
+#: elements/arrays.php:233
+msgid "Saved Page Template"
+msgstr ""
+
+#: elements/elements.php:39 elements/elements.php:54
+#, php-format
+msgid "\"%1$s\" requires \"%2$s\" version %3$s or greater."
+msgstr ""
+
+#: elements/elements.php:40 elements/elements.php:55
+msgid "Mk Elements for Elementor"
+msgstr ""
+
+#: elements/elements.php:41
+msgid "Elementor"
+msgstr ""
+
+#: elements/elements.php:56
+msgid "PHP"
+msgstr ""
+
+#: elements/elements.php:168
+msgid "Theme General Elements"
+msgstr ""
+
+#: elements/elements.php:169
+msgid "Theme Sliders Elements"
+msgstr ""
+
+#: elements/elements.php:170
+msgid "Theme Sections Elements"
+msgstr ""
+
+#: elements/extenders/animation-effects.php:37
+msgid "Custom - Animation"
+msgstr ""
+
+#: elements/extenders/animation-effects.php:48
+msgid "fade animation"
+msgstr ""
+
+#: elements/extenders/animation-effects.php:99
+msgid "Fade from"
+msgstr ""
+
+#: elements/extenders/animation-effects.php:108
+msgid "In"
+msgstr ""
+
+#: elements/extenders/animation-effects.php:129
+msgid "Power2.out"
+msgstr ""
+
+#: elements/extenders/animation-effects.php:131
+msgid "Back"
+msgstr ""
+
+#: elements/extenders/animation-effects.php:132
+msgid "Elastic"
+msgstr ""
+
+#: elements/extenders/animation-effects.php:133
+msgid "Slowmo"
+msgstr ""
+
+#: elements/extenders/animation-effects.php:134
+msgid "Stepped"
+msgstr ""
+
+#: elements/extenders/animation-effects.php:135
+msgid "Sine"
+msgstr ""
+
+#: elements/extenders/animation-effects.php:136
+msgid "Expo"
+msgstr ""
+
+#: elements/extenders/animation-effects.php:143
+msgid "Fade offset"
+msgstr ""
+
+#: elements/extenders/animation-effects.php:194
+msgid "Enable Scroll Smoother"
+msgstr ""
+
+#: elements/extenders/animation-effects.php:195
+msgid ""
+"If you want to use scroll smooth, please enable global settings first from "
+"Admin > Appearance > Customize > General > Smooth Scroll"
+msgstr ""
+
+#: elements/extenders/animation-effects.php:205
+msgid "Speed"
+msgstr ""
+
+#: elements/extenders/animation-effects.php:213
+msgid "Lag"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:20
+msgid "Custom - Clips Animation"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:26
+#: elements/extenders/colors-animation.php:26
+#: elements/extenders/parallax-animation.php:27
+#: elements/extenders/scroll-animation.php:22
+msgid ""
+"NOTICE: When you turn enabled or disabled this feature don't forget to click "
+"the \"Apply\" button to see the actual result!"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:31
+#: elements/extenders/colors-animation.php:40
+msgid "Animation Enable"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:46
+#: elements/extenders/parallax-animation.php:92
+msgid "Effects"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:50
+msgid "Move Horizontal"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:59
+msgid "Move Vertical"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:68
+msgid "Zoom Horizontal"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:78
+msgid "Zoom Vertical"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:87
+#: elements/extenders/parallax-animation.php:149
+msgid "Rotate X Axis"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:97
+#: elements/extenders/parallax-animation.php:150
+msgid "Rotate Y Axis"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:106
+#: elements/extenders/parallax-animation.php:151
+msgid "Rotate Z Axis"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:115
+msgid "Skew Horizontal"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:124
+msgid "Skew Vertical"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:162
+#: elements/extenders/infinite-animation.php:51
+msgid "Easing"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:165
+#: elements/extenders/infinite-animation.php:64
+msgid "easeInSine"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:166
+#: elements/extenders/infinite-animation.php:72
+msgid "easeOutSine"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:167
+#: elements/extenders/infinite-animation.php:80
+msgid "easeInOutSine"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:168
+#: elements/extenders/infinite-animation.php:60
+msgid "easeInQuad"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:169
+#: elements/extenders/infinite-animation.php:68
+msgid "easeOutQuad"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:170
+#: elements/extenders/infinite-animation.php:76
+msgid "easeInOutQuad"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:171
+#: elements/extenders/infinite-animation.php:61
+msgid "easeInCubic"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:172
+#: elements/extenders/infinite-animation.php:69
+msgid "easeOutCubic"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:173
+#: elements/extenders/infinite-animation.php:77
+msgid "easeInOutCubic"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:174
+#: elements/extenders/infinite-animation.php:62
+msgid "easeInQuart"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:175
+#: elements/extenders/infinite-animation.php:70
+msgid "easeOutQuart"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:176
+#: elements/extenders/infinite-animation.php:78
+msgid "easeInOutQuart"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:177
+#: elements/extenders/infinite-animation.php:63
+msgid "easeInQuint"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:178
+#: elements/extenders/infinite-animation.php:71
+msgid "easeOutQuint"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:179
+#: elements/extenders/infinite-animation.php:79
+msgid "easeInOutQuint"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:180
+#: elements/extenders/infinite-animation.php:65
+msgid "easeInExpo"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:181
+#: elements/extenders/infinite-animation.php:73
+msgid "easeOutExpo"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:182
+#: elements/extenders/infinite-animation.php:81
+msgid "easeInOutExpo"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:183
+#: elements/extenders/infinite-animation.php:66
+msgid "easeInCirc"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:184
+#: elements/extenders/infinite-animation.php:74
+msgid "easeOutCirc"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:185
+#: elements/extenders/infinite-animation.php:82
+msgid "easeInOutCirc"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:186
+#: elements/extenders/infinite-animation.php:67
+msgid "easeInBack"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:187
+#: elements/extenders/infinite-animation.php:75
+msgid "easeOutBack"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:188
+#: elements/extenders/infinite-animation.php:83
+msgid "easeInOutBack"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:189
+msgid "easeInElastic"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:190
+msgid "easeOutElastic"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:191
+msgid "easeInOutElastic"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:192
+msgid "easeInBounce"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:193
+msgid "easeOutBounce"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:194
+msgid "easeInOutBounce"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:202
+#: elements/extenders/parallax-animation.php:182
+#: elements/extenders/parallax-animation.php:264
+msgid "Styles"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:216
+#: elements/extenders/parallax-animation.php:196
+#: elements/extenders/parallax-animation.php:280
+msgid "Width Size"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:254
+#: elements/extenders/parallax-animation.php:77
+#: elements/extenders/parallax-animation.php:330
+msgid "Z-Index"
+msgstr ""
+
+#: elements/extenders/clips-animation.php:265
+msgid "Add Clips"
+msgstr ""
+
+#: elements/extenders/colors-animation.php:20
+msgid "Custom - Colors Animation"
+msgstr ""
+
+#: elements/extenders/colors-animation.php:32
+msgid ""
+"NOTICE: Please remove Elementor's background image/gradient for this section."
+msgstr ""
+
+#: elements/extenders/colors-animation.php:45
+#: elements/extenders/infinite-animation.php:33
+msgid "Animation Type"
+msgstr ""
+
+#: elements/extenders/colors-animation.php:49
+msgid "Horizontal Moving"
+msgstr ""
+
+#: elements/extenders/colors-animation.php:50
+msgid "Vertical Moving"
+msgstr ""
+
+#: elements/extenders/colors-animation.php:86
+msgid "Angle (deg)"
+msgstr ""
+
+#: elements/extenders/colors-animation.php:100
+msgid "Select Color"
+msgstr ""
+
+#: elements/extenders/colors-animation.php:104
+msgid "Add color"
+msgstr ""
+
+#: elements/extenders/cursor-move-effect.php:22
+msgid "Custom - Mouse Move Effect"
+msgstr ""
+
+#: elements/extenders/cursor-move-effect.php:27
+msgid "Enable"
+msgstr ""
+
+#: elements/extenders/cursor-move-effect.php:35
+msgid "Movement Wrapper"
+msgstr ""
+
+#: elements/extenders/cursor-move-effect.php:48
+msgid "Custom Area"
+msgstr ""
+
+#: elements/extenders/cursor-move-effect.php:49
+msgid ""
+"Please use the parent section or container class where the element will be "
+"movable."
+msgstr ""
+
+#: elements/extenders/cursor-move-effect.php:52
+msgid ".movement_area"
+msgstr ""
+
+#: elements/extenders/cursor-move-effect.php:62
+msgid "Move X"
+msgstr ""
+
+#: elements/extenders/cursor-move-effect.php:71
+msgid "Move Y"
+msgstr ""
+
+#: elements/extenders/cursor-move-effect.php:91
+msgid "Customs"
+msgstr ""
+
+#: elements/extenders/cursor-move-effect.php:94
+msgid "property:value, property2:value2"
+msgstr ""
+
+#: elements/extenders/infinite-animation.php:16
+msgid "Custom - Infinite Animation"
+msgstr ""
+
+#: elements/extenders/infinite-animation.php:21
+msgid "Infinite Animation"
+msgstr ""
+
+#: elements/extenders/infinite-animation.php:22
+msgid "Add custom infinite animation to element"
+msgstr ""
+
+#: elements/extenders/infinite-animation.php:44
+msgid "Spin 2"
+msgstr ""
+
+#: elements/extenders/infinite-animation.php:55
+msgid "linear"
+msgstr ""
+
+#: elements/extenders/infinite-animation.php:56
+msgid "ease"
+msgstr ""
+
+#: elements/extenders/infinite-animation.php:57
+msgid "ease-in"
+msgstr ""
+
+#: elements/extenders/infinite-animation.php:58
+msgid "ease-out"
+msgstr ""
+
+#: elements/extenders/infinite-animation.php:59
+msgid "ease-in-out"
+msgstr ""
+
+#: elements/extenders/infinite-animation.php:90
+msgid "Animation Duration (s)"
+msgstr ""
+
+#: elements/extenders/parallax-animation.php:21
+msgid "Custom - Parallax (Advanced)"
+msgstr ""
+
+#: elements/extenders/parallax-animation.php:32
+#: elements/extenders/parallax-basic.php:26
+msgid "Parallax Enable"
+msgstr ""
+
+#: elements/extenders/parallax-animation.php:38
+msgid "Parallax Type"
+msgstr ""
+
+#: elements/extenders/parallax-animation.php:41
+msgid "On Scroll"
+msgstr ""
+
+#: elements/extenders/parallax-animation.php:42
+msgid "Mouse Move"
+msgstr ""
+
+#: elements/extenders/parallax-animation.php:51
+msgid "Container Overflow"
+msgstr ""
+
+#: elements/extenders/parallax-animation.php:53
+msgid "For large image(s) you can use \"hidden\" value."
+msgstr ""
+
+#: elements/extenders/parallax-animation.php:64
+msgid "Container Z-Index"
+msgstr ""
+
+#: elements/extenders/parallax-animation.php:96
+msgid "Move"
+msgstr ""
+
+#: elements/extenders/parallax-animation.php:109
+msgid "Move Size"
+msgstr ""
+
+#: elements/extenders/parallax-animation.php:124
+msgid "Zoom Out"
+msgstr ""
+
+#: elements/extenders/parallax-animation.php:131
+msgid "Zoom Size"
+msgstr ""
+
+#: elements/extenders/parallax-animation.php:158
+msgid "Rotate Size"
+msgstr ""
+
+#: elements/extenders/parallax-animation.php:172
+msgid "Fade In"
+msgstr ""
+
+#: elements/extenders/parallax-animation.php:173
+msgid "Fade Out"
+msgstr ""
+
+#: elements/extenders/parallax-animation.php:242
+#: elements/extenders/parallax-animation.php:337
+msgid "Add item"
+msgstr ""
+
+#: elements/extenders/parallax-animation.php:320
+msgid "Velocity"
+msgstr ""
+
+#: elements/extenders/parallax-basic.php:21
+msgid "Custom - Parallax (Basic)"
+msgstr ""
+
+#: elements/extenders/pin-element.php:22
+msgid "Custom - Pin Element"
+msgstr ""
+
+#: elements/extenders/pin-element.php:27
+msgid "Enable Pin"
+msgstr ""
+
+#: elements/extenders/pin-element.php:36
+msgid "Important Note"
+msgstr ""
+
+#: elements/extenders/pin-element.php:38
+msgid ""
+"Please use full width Container to work properly and see the result in view "
+"mode."
+msgstr ""
+
+#: elements/extenders/pin-element.php:45
+msgid "Pin Wrapper"
+msgstr ""
+
+#: elements/extenders/pin-element.php:57
+msgid "Custom Pin Area"
+msgstr ""
+
+#: elements/extenders/pin-element.php:58
+msgid ""
+"Add the section class where the element will be pin. please use the parent "
+"section or container class."
+msgstr ""
+
+#: elements/extenders/pin-element.php:61
+msgid ".pin_area"
+msgstr ""
+
+#: elements/extenders/pin-element.php:71
+msgid "End Trigger"
+msgstr ""
+
+#: elements/extenders/pin-element.php:74
+msgid ".end_trigger"
+msgstr ""
+
+#: elements/extenders/pin-element.php:84 elements/extenders/pin-element.php:121
+msgid "First value is element position, Second value is display position"
+msgstr ""
+
+#: elements/extenders/pin-element.php:90 elements/extenders/pin-element.php:128
+msgid "Top Top"
+msgstr ""
+
+#: elements/extenders/pin-element.php:92 elements/extenders/pin-element.php:130
+msgid "Top Bottom"
+msgstr ""
+
+#: elements/extenders/pin-element.php:93 elements/extenders/pin-element.php:131
+msgid "Center Top"
+msgstr ""
+
+#: elements/extenders/pin-element.php:94 elements/extenders/pin-element.php:132
+msgid "Center Center"
+msgstr ""
+
+#: elements/extenders/pin-element.php:95 elements/extenders/pin-element.php:133
+msgid "Center Bottom"
+msgstr ""
+
+#: elements/extenders/pin-element.php:96 elements/extenders/pin-element.php:134
+msgid "Bottom Top"
+msgstr ""
+
+#: elements/extenders/pin-element.php:98 elements/extenders/pin-element.php:136
+msgid "Bottom Bottom"
+msgstr ""
+
+#: elements/extenders/pin-element.php:99 elements/extenders/pin-element.php:137
+msgid "custom"
+msgstr ""
+
+#: elements/extenders/pin-element.php:109
+msgid "top top"
+msgstr ""
+
+#: elements/extenders/pin-element.php:110
+msgid "top top+=100"
+msgstr ""
+
+#: elements/extenders/pin-element.php:147
+msgid "bottom top"
+msgstr ""
+
+#: elements/extenders/pin-element.php:148
+msgid "bottom top+=100"
+msgstr ""
+
+#: elements/extenders/pin-element.php:166
+#, php-format
+msgid "%1$s (%2$s %3$dpx)"
+msgstr ""
+
+#: elements/extenders/pin-element.php:177
+msgid "Note: Choose at which breakpoint Pin element will work."
+msgstr ""
+
+#: elements/extenders/pin-element.php:186
+msgid "Auto Hide Pin Container After Second Container Ends"
+msgstr ""
+
+#: elements/extenders/scroll-animation.php:16
+msgid "Custom - Scroll Animation"
+msgstr ""
+
+#: elements/extenders/scroll-animation.php:27
+msgid "Scroll Animation"
+msgstr ""
+
+#: elements/extenders/scroll-animation.php:28
+msgid "Add animation to element when scrolling through page contents"
+msgstr ""
+
+#: elements/extenders/scroll-animation.php:38
+msgid "Disable for"
+msgstr ""
+
+#: elements/extenders/scroll-animation.php:43
+msgid "Mobile and Tablet"
+msgstr ""
+
+#: elements/extenders/scroll-animation.php:51
+msgid "Smoothness"
+msgstr ""
+
+#: elements/extenders/scroll-animation.php:52
+msgid "factor that slowdown the animation, the more the smoothier"
+msgstr ""
+
+#: elements/extenders/scroll-animation.php:64
+msgid "Scale X"
+msgstr ""
+
+#: elements/extenders/scroll-animation.php:76
+msgid "Scale Y"
+msgstr ""
+
+#: elements/extenders/scroll-animation.php:88
+msgid "Scale Z"
+msgstr ""
+
+#: elements/extenders/scroll-animation.php:100
+msgid "Rotate X"
+msgstr ""
+
+#: elements/extenders/scroll-animation.php:112
+msgid "Rotate Y"
+msgstr ""
+
+#: elements/extenders/scroll-animation.php:124
+msgid "Rotate Z"
+msgstr ""
+
+#: elements/extenders/scroll-animation.php:136
+msgid "Translate X"
+msgstr ""
+
+#: elements/extenders/scroll-animation.php:148
+msgid "Translate Y"
+msgstr ""
+
+#: elements/extenders/scroll-animation.php:160
+msgid "Translate Z"
+msgstr ""
+
+#: elements/extenders/section-extenders.php:16
+#: elements/extenders/section-extenders.php:57
+msgid "Color 2"
+msgstr ""
+
+#: elements/extenders/section-extenders.php:27
+#: elements/extenders/section-extenders.php:68
+msgid "Color 3"
+msgstr ""
+
+#: elements/extenders/section-extenders.php:38
+#: elements/extenders/section-extenders.php:79
+msgid "Color 4"
+msgstr ""
+
+#: elements/extenders/sticky-section.php:17
+msgid "Custom - Sticky Options"
+msgstr ""
+
+#: elements/extenders/sticky-section.php:22
+msgid "Enbale Sticky Column"
+msgstr ""
+
+#: elements/extenders/sticky-section.php:23
+msgid "Enbale this option to sticky this element to parent element"
+msgstr ""
+
+#: elements/extenders/sticky-section.php:35
+msgid "NOTE: Please use brower frontend to view sticky effect. "
+msgstr ""
+
+#: elements/extenders/sticky-section.php:43
+msgid "Disable Sticky Column on"
+msgstr ""
+
+#: elements/grid-functions.php:102
+msgid "Options data is array with all selected shortcode parameters value"
+msgstr ""
+
+#: elements/grid-functions.php:114
+msgid "Get method is invalid"
+msgstr ""
+
+#: elements/grid-functions.php:145
+msgid "Items are loaded"
+msgstr ""
+
+#: elements/grid-functions.php:147
+msgid "Options are invalid"
+msgstr ""
+
+#: elements/helpers.php:75
+msgid "Responsive Columns"
+msgstr ""
+
+#: elements/helpers.php:99
+msgid "Columns - 1369px and above"
+msgstr ""
+
+#: elements/helpers.php:110
+msgid "Columns - 1201px to 1368px"
+msgstr ""
+
+#: elements/helpers.php:121
+msgid "Columns - 1025px to 1200px"
+msgstr ""
+
+#: elements/helpers.php:132
+msgid "Columns - 881px to 1024px"
+msgstr ""
+
+#: elements/helpers.php:143
+msgid "Columns - 768px to 880px"
+msgstr ""
+
+#: elements/helpers.php:154
+msgid "Columns - 0 to 767px"
+msgstr ""
+
+#: elements/helpers.php:164
+msgid "Responsive Space"
+msgstr ""
+
+#: elements/helpers.php:182
+msgid "Space - 1369px and above"
+msgstr ""
+
+#: elements/helpers.php:191
+msgid "Space - 1201px to 1368px"
+msgstr ""
+
+#: elements/helpers.php:200
+msgid "Space - 1025px to 1200px"
+msgstr ""
+
+#: elements/helpers.php:209
+msgid "Space - 881px to 1024px"
+msgstr ""
+
+#: elements/helpers.php:218
+msgid "Space - 768px to 880px"
+msgstr ""
+
+#: elements/helpers.php:227
+msgid "Space - 0 to 767px"
+msgstr ""
+
+#: elements/helpers.php:324
+msgid "No Comments"
+msgstr ""
+
+#: elements/helpers.php:326
+msgid " Comments"
+msgstr ""
+
+#: elements/helpers.php:328
+msgid "1 Comment"
+msgstr ""
+
+#: elements/helpers.php:587
+msgid "Enable Filter"
+msgstr ""
+
+#: elements/helpers.php:593
+msgid "Filter \"Show All\" Text"
+msgstr ""
+
+#: elements/helpers.php:595
+msgid "View All"
+msgstr ""
+
+#: elements/helpers.php:639
+msgid "Active Typography"
+msgstr ""
+
+#: elements/helpers.php:656
+msgid "Items Padding"
+msgstr ""
+
+#: elements/helpers.php:689
+msgid "Pagination"
+msgstr ""
+
+#: elements/helpers.php:697
+msgid "Load more"
+msgstr ""
+
+#: elements/helpers.php:803
+msgid "Hover Border Color"
+msgstr ""
+
+#: elements/helpers.php:812
+msgid "Spinner Color"
+msgstr ""
+
+#: elements/helpers.php:830
+msgid "Align"
+msgstr ""
+
+#: elements/js/min/mk-smooth-scrollbar.min.js:1
+msgid "entries"
+msgstr ""
+
+#: elements/js/min/mk-smooth-scrollbar.min.js:1
+msgid "values"
+msgstr ""
+
+#: elements/js/min/mk-smooth-scrollbar.min.js:1
+msgid "keys"
+msgstr ""
+
+#: elements/parts/pagination/pagination-standard.php:8
+msgid "&hellip;"
+msgstr ""
+
+#: functions/breadcrumbs.php:17 functions/helpers.php:347
+msgid "Home"
+msgstr ""
+
+#: functions/breadcrumbs.php:335
+msgid "g:i a"
+msgstr ""
+
+#: functions/breadcrumbs.php:337
+#, php-format
+msgid "Minute %1$s"
+msgstr ""
+
+#: functions/breadcrumbs.php:337
+msgid "i"
+msgstr ""
+
+#: functions/breadcrumbs.php:339
+msgid "g a"
+msgstr ""
+
+#: functions/breadcrumbs.php:353 functions/breadcrumbs.php:364
+#: functions/breadcrumbs.php:428
+msgid "F"
+msgstr ""
+
+#: functions/breadcrumbs.php:354 functions/breadcrumbs.php:432
+msgid "d"
+msgstr ""
+
+#: functions/breadcrumbs.php:359
+#, php-format
+msgid "Week %1$s"
+msgstr ""
+
+#: functions/breadcrumbs.php:359
+msgid "W"
+msgstr ""
+
+#: functions/breadcrumbs.php:375
+#, php-format
+msgid "Search results for &quot;%1$s&quot;"
+msgstr ""
+
+#: functions/breadcrumbs.php:380
+msgid "404 Error"
+msgstr ""
+
+#: functions/breadcrumbs.php:428
+msgid "F Y"
+msgstr ""
+
+#: functions/breadcrumbs.php:432
+msgid "F j, Y"
+msgstr ""
+
+#: functions/helpers.php:248
+msgid "Author Job Title"
+msgstr ""
+
+#: functions/helpers.php:249
+msgid "Facebook URL"
+msgstr ""
+
+#: functions/helpers.php:250
+msgid "Twitter URL"
+msgstr ""
+
+#: functions/helpers.php:251
+msgid "Pinterest URL"
+msgstr ""
+
+#: functions/helpers.php:252
+msgid "LinkedIn URL"
+msgstr ""
+
+#: functions/helpers.php:253
+msgid "Instagram URL"
+msgstr ""
+
+#: functions/helpers.php:254
+msgid "Tumblr URL"
+msgstr ""
+
+#: functions/helpers.php:255
+msgid "Delicious URL"
+msgstr ""
+
+#: functions/helpers.php:256
+msgid "Vimeo URL"
+msgstr ""
+
+#: functions/helpers.php:257
+msgid "YouTube URL"
+msgstr ""
+
+#: functions/helpers.php:351
+msgid "All Posts"
+msgstr ""
+
+#: functions/helpers.php:354
+#, php-format
+msgid "Author page: %s"
+msgstr ""
+
+#: functions/helpers.php:356
+msgid "Page not found"
+msgstr ""
+
+#: functions/helpers.php:358
+#, php-format
+msgid "Search: %s"
+msgstr ""
+
+#: functions/helpers.php:360
+#, php-format
+msgid "Daily Archives: %s"
+msgstr ""
+
+#: functions/helpers.php:362
+#, php-format
+msgid "Monthly Archives: %s"
+msgstr ""
+
+#: functions/helpers.php:364
+#, php-format
+msgid "Yearly Archives: %s"
+msgstr ""
+
+#: functions/helpers.php:366 functions/helpers.php:393
+#, php-format
+msgid "%s"
+msgstr ""
+
+#: functions/helpers.php:368
+#, php-format
+msgid "Tag: %s"
+msgstr ""
+
+#: functions/helpers.php:379
+#, php-format
+msgid "Attachment: %s"
+msgstr ""
+
+#: functions/helpers.php:755
+msgid "Share  this post on Facebook"
+msgstr ""
+
+#: functions/helpers.php:761
+msgid "Share this post on Twitter"
+msgstr ""
+
+#: functions/helpers.php:767
+msgid "Share this post on Pinterest"
+msgstr ""
+
+#: functions/helpers.php:773
+msgid "Share this post on LinkedIn"
+msgstr ""
+
+#: functions/helpers.php:779
+msgid "Share this post on Tumblr"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:11
+msgid "Content Layout"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:12
+msgid "Select layout between header and footer"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:17
+msgid "Content Left - Sidebar Right"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:18
+msgid "Content Right - Sidebar Left"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:19
+msgid "No Sidebar"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:20
+msgid "100% Width - Full Screen"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:26
+msgid "Page Content Padding"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:27
+msgid ""
+"Set padding that will be applied for page content in format: top right "
+"bottom left (e.g. 10px 5px 10px 5px)"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:34
+msgid "Page Content Padding Mobile"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:35
+msgid ""
+"Set padding that will be applied for page content on mobile screens (1024px "
+"and below) in format: top right bottom left (e.g. 10px 5px 10px 5px))"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:42
+msgid "Sidebar"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:43
+msgid "Select your a custom sidebar for this page or post"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:53 sections/sections-metabox.php:14
+msgid "Header"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:57 meta-box/page-meta-boxes.php:106
+#: meta-box/page-meta-boxes.php:130 meta-box/page-meta-boxes.php:154
+#: meta-box/page-meta-boxes.php:203
+msgid "On"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:58 meta-box/page-meta-boxes.php:107
+#: meta-box/page-meta-boxes.php:131 meta-box/page-meta-boxes.php:155
+#: meta-box/page-meta-boxes.php:204
+msgid "Off"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:62 meta-box/page-meta-boxes.php:117
+#: meta-box/page-meta-boxes.php:141 sections/megamenu.php:138
+msgid "- Not Selected -"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:66
+msgid "Custom - Header"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:67 meta-box/page-meta-boxes.php:76
+msgid "Edit Selected Header Section"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:75
+msgid "Custom - Sticky Header"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:113
+msgid "Custom - Page Title Bar"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:114
+msgid "Edit Selected Page Title Bar Section"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:126 sections/sections-metabox.php:16
+msgid "Footer"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:137
+msgid "Custom - Footer"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:138
+msgid "Edit Selected Footer Section"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:148
+msgid "Page Preloader"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:167
+msgid "Bounce Dots"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:168
+msgid "Chase"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:169
+msgid "Circular Spin"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:170
+msgid "Dot Loading"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:171
+msgid "Five Dots"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:172
+msgid "Flow Dots"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:173
+msgid "Fold"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:174
+msgid "Horizontal Lines"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:175
+msgid "Kinetex Network"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:176 meta-box/post-meta-boxes.php:24
+#: post-types/portfolio-metabox.php:17
+msgid "Square"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:177
+msgid "Swing Dots"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:178
+msgid "Wandering Cubes"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:185
+msgid "Skin"
+msgstr ""
+
+#: meta-box/page-meta-boxes.php:197
+msgid "Scroll To Top Arrow"
+msgstr ""
+
+#: meta-box/post-meta-boxes.php:9
+msgid "Add YouTube video Embed code"
+msgstr ""
+
+#: meta-box/post-meta-boxes.php:10
+msgid "Default embed video width - 616"
+msgstr ""
+
+#: meta-box/post-meta-boxes.php:17
+msgid "Select image orientation for packery layout."
+msgstr ""
+
+#: meta-box/post-meta-boxes.php:25 post-types/portfolio-metabox.php:18
+msgid "Large Square"
+msgstr ""
+
+#: meta-box/post-meta-boxes.php:30
+msgid "Post Display Style"
+msgstr ""
+
+#: meta-box/post-meta-boxes.php:31
+msgid "You can set different post display style for this post single page. "
+msgstr ""
+
+#: options/includes/class-options-media-uploader.php:33
+msgid "No file chosen"
+msgstr ""
+
+#: options/includes/class-options-media-uploader.php:36
+#: options/includes/class-options-media-uploader.php:79
+msgid "Upload"
+msgstr ""
+
+#: options/includes/class-options-media-uploader.php:38
+#: options/includes/class-options-media-uploader.php:80
+msgid "Remove"
+msgstr ""
+
+#: options/includes/class-options-media-uploader.php:41
+msgid "Upgrade your version of WordPress for full media support."
+msgstr ""
+
+#: options/includes/class-options-media-uploader.php:64
+msgid "View File"
+msgstr ""
+
+#: options/includes/class-theme-settings-admin.php:23
+msgid "Advanced Settings"
+msgstr ""
+
+#: options/includes/class-theme-settings-admin.php:67
+msgid "Save Changes"
+msgstr ""
+
+#: options/includes/class-theme-settings-admin.php:83
+msgid "Default options restored."
+msgstr ""
+
+#: options/includes/class-theme-settings-admin.php:118
+msgid "Settings Saved!"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:25
+msgid "Google Map API Key"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:25
+#, php-format
+msgid "%sClick here%s to create your own Google Maps API key"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:27 sidebars/sidebars.php:25
+msgid "Custom Sidebar"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:27
+msgid ""
+"Enable/Disable the \"Add New Sidebar\" section where you can create a custom "
+"widget area. ( Dashboard > Appearance > Widgets > \"Add New Sidebar\" on "
+"Right Side ) "
+msgstr ""
+
+#: options/includes/class-theme-settings.php:29
+msgid "Widget Blocks"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:29
+msgid "Enable/Disable blocks based widgets editor."
+msgstr ""
+
+#: options/includes/class-theme-settings.php:30
+msgid "One Click Demo Import"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:30
+msgid ""
+"Enable/Disable one click demo import feature after demo site content "
+"installation."
+msgstr ""
+
+#: options/includes/class-theme-settings.php:32
+msgid "Custom Widgets"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:32
+msgid ""
+"Enable/Disable custom widgets e.g. \"Recent Posts\" , \"Social Icons\" "
+"( Dashboard > Appearance > Widgets )"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:34
+msgid "Custom Extenders"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:37
+msgid "Move Styles to Head"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:37
+msgid ""
+"Optimize page loading by moving CSS code and link from body/footer to the "
+"head section for improved performance."
+msgstr ""
+
+#: options/includes/class-theme-settings.php:39
+msgid "Remove Emoji Scripts"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:39
+msgid ""
+"WordPress by default supports the use of emojis. However, unless your blog "
+"has a personal nature, you might not require feature at all and need to "
+"disable it."
+msgstr ""
+
+#: options/includes/class-theme-settings.php:41
+msgid "Permalinks"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:43
+msgid "Posts List Page"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:43
+msgid ""
+"Set posts \"Default\" page from Admin > Settings > Reading > Your homepage "
+"displays > Posts Page"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:44
+msgid "Select Posts List Page"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:45
+msgid "Portfolio Posts List Page"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:46
+msgid "Select Portfolio Posts List Page"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:48
+msgid ""
+"Enable or disable social icons for sharing posts on the post detail page"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:50
+msgid "Post Share Section"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:63
+msgid "Facebook"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:64
+msgid "Twitter"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:65
+msgid "Pinterest"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:66
+msgid "Linkedin"
+msgstr ""
+
+#: options/includes/class-theme-settings.php:67
+msgid "Tumblr"
+msgstr ""
+
+#: post-types/portfolio-metabox.php:24
+msgid "Custom Link URL on Thumbnail/Title "
+msgstr ""
+
+#: post-types/portfolio-metabox.php:25
+msgid ""
+"Link URL that will be use on portfolio list page for thumbnail, title text "
+"or link icon. Leave blank for post URL."
+msgstr ""
+
+#: post-types/portfolio-metabox.php:32
+msgid "Custom Link Target"
+msgstr ""
+
+#: post-types/portfolio-metabox.php:36
+msgid "Same Window"
+msgstr ""
+
+#: post-types/portfolio-metabox.php:37
+msgid "New Window"
+msgstr ""
+
+#: post-types/portfolio-metabox.php:44
+msgid ""
+"Set custom padding (top, right, bottom, left) when it displays in the "
+"portfolio list (e.g. 10px or 10px 20px 10px 20px or 10% 20%)"
+msgstr ""
+
+#: post-types/portfolio.php:8 post-types/portfolio.php:9
+msgid "Portfolio"
+msgstr ""
+
+#: post-types/portfolio.php:10 post-types/portfolio.php:61
+#: sections/post-type.php:61
+msgid "Add New"
+msgstr ""
+
+#: post-types/portfolio.php:11
+msgid "Add New Portfolio"
+msgstr ""
+
+#: post-types/portfolio.php:12
+msgid "Edit Portfolio"
+msgstr ""
+
+#: post-types/portfolio.php:13
+msgid "New Portfolio Item"
+msgstr ""
+
+#: post-types/portfolio.php:14
+msgid "View Portfolio Item"
+msgstr ""
+
+#: post-types/portfolio.php:15
+msgid "Search Portfolio Items"
+msgstr ""
+
+#: post-types/portfolio.php:16
+msgid "No portfolio items found"
+msgstr ""
+
+#: post-types/portfolio.php:17
+msgid "No portfolio items found in Trash"
+msgstr ""
+
+#: post-types/portfolio.php:40
+msgid "portfolio"
+msgstr ""
+
+#: post-types/portfolio.php:46
+msgid "Portfolio Categories"
+msgstr ""
+
+#: post-types/portfolio.php:57 post-types/portfolio.php:58
+msgid "Parent"
+msgstr ""
+
+#: post-types/portfolio.php:59
+msgid "Edit"
+msgstr ""
+
+#: post-types/portfolio.php:60
+msgid "Update"
+msgstr ""
+
+#: post-types/portfolio.php:62
+msgid "New"
+msgstr ""
+
+#: post-types/portfolio.php:63
+msgid "Separate with commas"
+msgstr ""
+
+#: post-types/portfolio.php:64
+msgid "Add or remove"
+msgstr ""
+
+#: post-types/portfolio.php:65
+msgid "Choose from the most used"
+msgstr ""
+
+#: sections/elementor.php:116
+#, php-format
+msgid "Edit \"%s\" Section"
+msgstr ""
+
+#: sections/megamenu.php:152
+msgid "Select Mega Menu"
+msgstr ""
+
+#: sections/megamenu.php:163
+msgid "Open selected section in a new tab to edit"
+msgstr ""
+
+#: sections/megamenu.php:186
+msgid "Enter custom width in pixels e.g. 1100px"
+msgstr ""
+
+#: sections/megamenu.php:192
+msgid "Menu Align"
+msgstr ""
+
+#: sections/megamenu.php:198
+msgid "Set menu position with main menu item."
+msgstr ""
+
+#: sections/megamenu.php:204
+msgid "Relative Position"
+msgstr ""
+
+#: sections/megamenu.php:209
+msgid ""
+"Set menu position to parent menu item or content section for medium size "
+"menu."
+msgstr ""
+
+#: sections/post-type.php:18
+msgid "Sections Group"
+msgstr ""
+
+#: sections/post-type.php:19
+msgid "Group"
+msgstr ""
+
+#: sections/post-type.php:20
+msgid "Section Group"
+msgstr ""
+
+#: sections/post-type.php:21
+msgid "Search Groups"
+msgstr ""
+
+#: sections/post-type.php:22
+msgid "All Groups"
+msgstr ""
+
+#: sections/post-type.php:23
+msgid "Parent Group"
+msgstr ""
+
+#: sections/post-type.php:24
+msgid "Parent Group:"
+msgstr ""
+
+#: sections/post-type.php:25
+msgid "Edit Group"
+msgstr ""
+
+#: sections/post-type.php:26
+msgid "Update Group"
+msgstr ""
+
+#: sections/post-type.php:27
+msgid "Add New Group"
+msgstr ""
+
+#: sections/post-type.php:28
+msgid "New Group Name"
+msgstr ""
+
+#: sections/post-type.php:51 sections/post-type.php:55
+msgid "Section"
+msgstr ""
+
+#: sections/post-type.php:52
+msgid "Section Description"
+msgstr ""
+
+#: sections/post-type.php:54 sections/post-type.php:56
+msgid "Sections"
+msgstr ""
+
+#: sections/post-type.php:57
+msgid "Parent Item:"
+msgstr ""
+
+#: sections/post-type.php:58
+msgid "All Sections"
+msgstr ""
+
+#: sections/post-type.php:59
+msgid "View Section"
+msgstr ""
+
+#: sections/post-type.php:60
+msgid "Add New Section"
+msgstr ""
+
+#: sections/post-type.php:62
+msgid "Edit Section"
+msgstr ""
+
+#: sections/post-type.php:63
+msgid "Update Section"
+msgstr ""
+
+#: sections/post-type.php:64
+msgid "Search Section"
+msgstr ""
+
+#: sections/post-type.php:65
+msgid "Not found"
+msgstr ""
+
+#: sections/post-type.php:66
+msgid "Not found in Trash"
+msgstr ""
+
+#: sections/sections-metabox.php:9
+msgid "Section Type"
+msgstr ""
+
+#: sections/sections-metabox.php:10
+msgid "Type of this section"
+msgstr ""
+
+#: sections/sections-metabox.php:15
+msgid "Title Bar"
+msgstr ""
+
+#: sections/sections-metabox.php:17
+msgid "Megamenu"
+msgstr ""
+
+#: sidebars/sidebars.php:30
+msgid "Enter New Widget Area Name"
+msgstr ""
+
+#: sidebars/sidebars.php:30
+msgid "Sidebar Name"
+msgstr ""
+
+#: sidebars/sidebars.php:33
+msgid "Add"
+msgstr ""
+
+#: sidebars/sidebars.php:177
+msgid "Widget ID"
+msgstr ""
+
+#: sidebars/sidebars.php:178
+msgid "Delete"
+msgstr ""
+
+#: sidebars/sidebars.php:179
+msgid "Confirm"
+msgstr ""
+
+#: sidebars/sidebars.php:180
+msgid "Cancel"
+msgstr ""
+
+#: widgets/about-author.php:6
+msgid "Display about author information"
+msgstr ""
+
+#: widgets/about-author.php:7
+msgid "Custom - About Author"
+msgstr ""
+
+#: widgets/about-author.php:98
+msgid "john doe"
+msgstr ""
+
+#: widgets/about-author.php:99
+msgid "web designer"
+msgstr ""
+
+#: widgets/about-author.php:121
+msgid "Author Image:"
+msgstr ""
+
+#: widgets/about-author.php:128 widgets/recent-posts.php:121
+#: widgets/social-icons.php:96
+msgid "Widget Title:"
+msgstr ""
+
+#: widgets/about-author.php:130
+msgid "Subtitle:"
+msgstr ""
+
+#: widgets/about-author.php:132
+msgid "HTML Content:"
+msgstr ""
+
+#: widgets/about-author.php:141
+msgid "Image Width (only Number)"
+msgstr ""
+
+#: widgets/about-author.php:145
+msgid "Image Height (only Number)"
+msgstr ""
+
+#: widgets/about-author.php:156 widgets/social-icons.php:111
+#, php-format
+msgid "Icon Names Page: %sFont Awesome%s"
+msgstr ""
+
+#: widgets/about-author.php:160 widgets/social-icons.php:103
+msgid "Open social media website in new window"
+msgstr ""
+
+#: widgets/about-author.php:164
+msgid "Align Content:"
+msgstr ""
+
+#: widgets/recent-posts.php:6
+msgid "Display latest blog posts"
+msgstr ""
+
+#: widgets/recent-posts.php:7
+msgid "Custom - Recent Posts"
+msgstr ""
+
+#: widgets/recent-posts.php:13 widgets/recent-posts.php:117
+msgid "Recent Posts"
+msgstr ""
+
+#: widgets/recent-posts.php:119
+msgid "Date Format Reference"
+msgstr ""
+
+#: widgets/recent-posts.php:123
+msgid "Title Text Characters Limit:"
+msgstr ""
+
+#: widgets/recent-posts.php:125
+msgid "Number of Posts to Display:"
+msgstr ""
+
+#: widgets/recent-posts.php:127
+msgid "Display Specific Categories:"
+msgstr ""
+
+#: widgets/recent-posts.php:127
+msgid ""
+"If you want to display specific category(ies) recent posts only, then add "
+"Category IDs with comma seperated (e.g. 1,2,3) or Leave it blank for default."
+msgstr ""
+
+#: widgets/recent-posts.php:129
+msgid "Date Display Format:"
+msgstr ""
+
+#: widgets/recent-posts.php:129
+msgid "Display custom date format."
+msgstr ""
+
+#: widgets/recent-posts.php:135
+msgid "Display Post Meta"
+msgstr ""
+
+#: widgets/recent-posts.php:139
+msgid "Text Transform:"
+msgstr ""
+
+#: widgets/recent-posts.php:142
+msgid "Uppercase"
+msgstr ""
+
+#: widgets/recent-posts.php:143
+msgid "Lowercase"
+msgstr ""
+
+#: widgets/social-icons.php:7
+msgid "Display social icons list"
+msgstr ""
+
+#: widgets/social-icons.php:8
+msgid "Custom - Social Icons"
+msgstr ""

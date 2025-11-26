@@ -1,0 +1,133 @@
+.customize-control { margin-bottom: 21px }
+.customize-control-radio { padding: 0 }
+.customize-control-radio label { line-height: 25px }
+.customize-control input[type=text],
+.customize-control select { width: 100% }
+.customize-control.customize-control-textarea textarea { height: 100px }
+.customize-control-image .dropdown { width: 100% }
+.customize-control-image .dropdown-content { float: none }
+.customize-control-image .dropdown-status { max-width: none }
+.customize-control-image .dropdown-arrow:after { position: absolute; top: 50%; margin-top: -12px }
+.accordion-section .customize-control-image .preview-thumbnail img { width: auto; max-width: 100%; max-height: none }
+.wp-color-result { top: 0 }
+.wp-color-result:active,
+.wp-color-result:focus { outline: 0; -webkit-box-shadow: none; box-shadow: none }
+.customize-control-sub-title { margin: 15px 0 10px }
+.customize-sub-title { display: block; margin: 20px -20px 10px; border-left: 0; border-right: 0; padding: 9px 20px 9px 15px; font-size: 14px; font-weight: 700; line-height: 1; color: #f0f0f1; background: #222222 }
+.customize-description { margin: 0; font-size: 11px; line-height: 1.4; color: #888; font-style: normal }
+.customize-description span { font-size: 10px; font-weight: 700; text-transform: uppercase; color: #2a93c2 }
+.customize-description a { font-weight: 700 }
+span.customize-control-title { font-size: 13px }
+#customize-theme-controls ul li.customize-control { margin-bottom: 15px }
+.accordion-section .customize-control-image .dropdown-status { font-size: 11px }
+#customize-theme-controls ul li select { font-size: 12px }
+#customize-theme-controls ul li h3:before,
+#customize-theme-controls ul li h4:before { font: 400 18px/1 dashicons; speak: none; left: 0; float: left; display: inline-block; padding: 2px 10px 0 0; text-indent: 0; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-decoration: none !important }
+#customize-theme-controls ul li h4:before { content: '\f139'; padding: 0; font: 400 16px/1 dashicons; margin-top: -2px }
+.swm-customizer-slider-control { width: 100%; position: relative; float: left }
+.swm-customizer-slider-control .left { width: 180px; display: inline-block; float: left }
+.swm-customizer-slider-control .left input { width: 175px }
+.swm-customizer-slider-control .right { width: 60px; display: inline-block; float: right }
+.swm-customizer-slider-control .right input { text-align: center; background: #eee; font-size: 95% }
+.customize-control-radio label { font-size: 12px }
+#customize-control-swm_content_link_hover_color,
+#customize-control-swm_icon1_url,
+#customize-control-swm_icon2_url,
+#customize-control-swm_icon3_url,
+#customize-control-swm_icon4_url,
+#customize-control-swm_icon5_url,
+#customize-control-swm_icon6_url,
+#customize-control-swm_icon7_url,
+#customize-control-swm_icon8_url,
+#customize-control-swm_icon9_url,
+#customize-control-swm_shop_single_page_sections_title_col,
+#customize-control-swm_tertiary_skin_text_color,
+#customize-control-swm_widget_footer_column,
+#customize-control-swm_small_footer_copyright,
+#customize-control-swm_color_dark_4 { border-bottom: 1px dotted #888; padding-bottom: 25px; margin-bottom: 20px }
+#customize-theme-controls ul li#customize-control-swm_color_body_bg,
+#customize-theme-controls ul li#customize-control-swm_color_headings,
+#customize-theme-controls ul li#customize-control-swm_color_text,
+#customize-theme-controls ul li#customize-control-swm_color_link,
+#customize-theme-controls ul li#customize-control-swm_color_link_hover,
+#customize-theme-controls ul li#customize-control-swm_color_border,
+#customize-theme-controls ul li#customize-control-swm_color_hover_border { padding: 8px 20px; background: rgba(0, 0, 0, 0.07); width: calc(100% - 40px); margin: 0; }
+#customize-theme-controls ul li#customize-control-swm_color_body_bg { margin-top: 10px; padding-top: 16px; border-radius: 5px 5px 0 0 }
+#customize-theme-controls ul li#customize-control-swm_color_hover_border { padding-bottom: 16px; border-radius: 0 0 5px 5px; margin-bottom: 25px; }
+#customize-control-swm_pagetitlebar_section_type,
+#customize-control-swm_footer_section_type,
+#customize-control-swm_wc_single_gallery_section_width,
+#customize-control-swm_single_page_titlebar_on,
+#customize-control-swm_posts_lists_titlebar,
+#customize-control-swm_custom_sticky_header_on,
+#customize-control-swm_wc_shop_sale_badge { border-top: 1px dotted #888; padding-top: 25px; margin-top: 20px }
+label.swm-customizer-image-height { width: 190px }
+label.swm-customizer-image-height span { font-size: 12px; line-height: 18px; display: table-cell; vertical-align: middle; font-weight: 400 }
+#customize-theme-controls .control-section.open .accordion-section-title { background: #2ea2cc; color: #fff }
+#customize-theme-controls .control-section.open .accordion-section-title:after { color: #fff }
+#swm-customizer-loading { position: fixed; width: 100%; height: 100%; background-color: #fff; z-index: 9999999; font-weight: 300; text-align: center }
+#swm-customizer-loading #swm-cs-proload-content { width: 250px; height: 100px; top: 50%; left: 50%; margin: -60px 0 0 -125px; display: table; position: absolute }
+#swm-customizer-loading #swm-cs-proload-content p { padding: 0 0 10px; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: #444 }
+#swm-customizer-loading #swm-cs-proload-content p span { position: relative; display: block; z-index: 99999999 }
+#swm-customizer-loading #swm-cs-proload-content p span.swm-cs-loading-title { margin: 7px 0 0 0; font-size: 36px; letter-spacing: -1px }
+#swm-customizer-loading #swm-cs-proload-content p span.swm-cs-loading { left: 50%; background: url(../../images/loader-infinite.gif) no-repeat 0 0; width: 24px; height: 24px; margin: 0 0 15px -12px }
+.swm_h1_font_size-subtitle .customize-sub-title { margin-top: 0; }
+.customize-control select[multiple].swm-customizer-multipost { height: 250px }
+.swm-customizer-divider { height: 1px; background: rgba(0, 0, 0, .1); width: 100%; display: block; clear: both; margin: 10px 0 10px 0 }
+.customize-control-radio-image .image input[type=radio] { height: auto }
+.customize-control-radio-image .image label img { border: 2px solid #999; display: inline-block; margin-right: 5px; margin-bottom: 5px }
+.customize-control-radio-image .image label.ui-state-active img { background: 0 0; border: 2px solid #000 }
+.customize-control-radio-image .image label img { display: inline-block; opacity: .4 }
+.customize-control-radio-image .image label.ui-state-active img { opacity: 1 }
+.customize-control-radio-image .image label.ui-button { padding: 0; background: 0 0; border: 0; box-shadow: none; height: 20px; line-height: 20px; width: 20px }
+.swm-image-switch { display: block; margin-bottom: 15px }
+.swm-image-switch-block { height: 20px; width: 40px; padding: 3px; background: #fff; float: left; margin-right: 8px; display: inline; border-radius: 20px }
+.swm-image-switch-title { float: left; line-height: 26px; overflow: hidden; }
+.customize-control-radio-switch .image.swm-image-switch label { float: right }
+.customize-control-radio-switch .image.swm-image-switch label p { background: #333; width: 20px; height: 20px; line-height: 20px; border-radius: 100px; margin: 0; padding: 0; font-size: 0; opacity: 0; position: relative; }
+.customize-control-radio-switch .image.swm-image-switch label.ui-state-active p { opacity: 1 }
+.customize-control-radio-switch .image.swm-image-switch label p.mode-on { background: #0079b8; margin: 0 -5px 0 0; }
+.customize-control-radio-switch .image.swm-image-switch label p.mode-off { background: #999; }
+.customize-control-radio-switch .image.swm-image-switch label.ui-button { box-shadow: none; border: 0; padding: 0; height: 20px; width: 20px; background: 0 0; margin-right: 0 }
+#swm-tooltip { text-align: center; color: #fff; font-size: 12px; background: #111; position: absolute; z-index: 9999999; padding: 8px 12px; border-radius: 3px }
+#swm-tooltip:after { width: 0; height: 0; border-left: 10px solid transparent; border-right: 10px solid transparent; border-top: 10px solid #111; content: ''; position: absolute; left: 50%; bottom: -10px; margin-left: -10px }
+#swm-tooltip.top:after { border-top-color: transparent; border-bottom: 10px solid #111; top: -20px; bottom: auto }
+#swm-tooltip.left:after { left: 10px; margin: 0 }
+#swm-tooltip.right:after { right: 10px; left: auto; margin: 0 }
+.customize-control-title i,
+.swm-image-switch-title i { margin-left: 3px; font-size: 16px; color: #666; line-height: 26px }
+.customize-control-title i:hover { color: #000 }
+span.swm-customizer-info-text { font-size: 12px; margin-bottom: 20px; display: block }
+[data-custmizer-hide] { display: none !important }
+
+#customize-theme-controls .accordion-section-content { padding-bottom: 60px }
+.swm-sortable ul { margin-top: 10px }
+.swm-sortable li.swm-sortable-li { cursor: move; background: #fafafa; padding: 0; padding-left: 15px; height: 40px; line-height: 40px; white-space: nowrap; border: 1px solid #e5e5e5; text-overflow: ellipsis; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; color: #222; position: relative }
+.swm-sortable li.swm-sortable-li:hover { border-color: #999 }
+.swm-sortable li.swm-sortable-li.swm-hide { opacity: .75; border-color: #e5e5e5 }
+.swm-sortable li.swm-sortable-li .swm-hide-sortee { cursor: pointer }
+.swm-sortable li.swm-sortable-li .swm-hide-sortee:hover { color: #222 }
+.swm-sortable ul li:last-child { margin-bottom: 0 }
+.swm-sortable li.swm-hide { color: #ccc; background: 0 0 }
+.swm-sortable li.swm-sortable-li .onofficons { display: block; position: absolute; top: 0; right: 0; width: 13px; height: 13px; display: inline-block; border-radius: 100px; background: green; margin: 13px }
+.swm-sortable li.swm-sortable-li .onofficons.green { background: green }
+.swm-sortable li.swm-sortable-li .onofficons.red { background: red; opacity: .5 }
+.swm-buttonset { border: 1px solid rgba(0, 0, 0, .1); display: inline-block; font-size: 14px; padding: 0; line-height: normal; border-radius: 3px; overflow: hidden }
+.swm-buttonset label { padding: 5px 10px; border-color: #eee; border-left: 1px solid rgba(0, 0, 0, .1); display: inline-block; float: left }
+.swm-buttonset label.ui-state-default { background: #fff }
+.swm-buttonset label.ui-state-hover { background: rgba(0, 0, 0, .05) }
+.swm-buttonset label.ui-button.ui-state-active { color: #fff; background: #008ec2 }
+.swm-buttonset label.ui-button { border: 0; line-height: normal; height: auto; width: auto; box-shadow: none; border-left: 1px solid rgba(0, 0, 0, .1); border-radius: 0; background: #fff; }
+.ui-button-text-only .ui-button-text { padding: 0 }
+.ui-buttonset .ui-button { margin-right: 0 }
+.ui-widget { font-size: 12px }
+#customize-theme-controls .ui-helper-hidden-accessible { top: auto }
+#customize-theme-controls ul li#customize-control-swm_logo_retina { position: relative; margin-top: 20px }
+.mk_hidden { display: none; }
+.swm-image-switch-block { position: relative; background: none; }
+.swm-image-switch-block:before { content: ''; display: block; position: absolute; width: 38px; height: 10px; border-radius: 8px; background: #ccc; border: 1px solid #bbb; top: 7px; leftx: 50%; margin-leftx: -15px; z-index: 0; }
+.red,
+p.red { color: red; }
+.customize-control input[type="range"i] { appearance: auto; cursor: default; color: #008ec2; padding: initial; border: initial; margin: 13px 0 0 0; display: block; -webkit-appearance: none; background-color: #bdc3c7; width: 100%; height: 5px; border-radius: 5px; outline: 0; }
+#sub-accordion-section-swm_title_bar_options { margin-bottom: 0; }
+.swm_page_titlebar_on-subtitle .customize-sub-title { margin-top: 0; }

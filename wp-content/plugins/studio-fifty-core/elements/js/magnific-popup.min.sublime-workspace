@@ -1,0 +1,582 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"margin",
+				"margin-top"
+			],
+			[
+				"align",
+				"align-items"
+			],
+			[
+				"ju",
+				"justify-content"
+			],
+			[
+				"flex",
+				"flex-start"
+			],
+			[
+				"inline",
+				"inline-block"
+			],
+			[
+				"font",
+				"font-family"
+			],
+			[
+				"vr",
+				"var()"
+			],
+			[
+				"gyan-fullscr",
+				"gyan-full-screen-menu-{{ID"
+			],
+			[
+				"gyan-full",
+				"gyan-full-screen-menu-{{ID"
+			],
+			[
+				"in",
+				"inline-flex"
+			],
+			[
+				"inlie",
+				"inline-flex"
+			],
+			[
+				"inl",
+				"inline-flex"
+			],
+			[
+				"has",
+				"hasClass"
+			],
+			[
+				"act",
+				"activeClass"
+			],
+			[
+				"add",
+				"addClass"
+			],
+			[
+				"remove",
+				"removeClass"
+			],
+			[
+				"this",
+				"this-is-open"
+			],
+			[
+				"ver",
+				"vertical-align"
+			],
+			[
+				"over",
+				"overflow-x"
+			],
+			[
+				"ali",
+				"align-content"
+			],
+			[
+				"justi",
+				"justify-content"
+			],
+			[
+				"inlin",
+				"inline-block"
+			],
+			[
+				"gyan-portfol",
+				"gyan-portfolio-vertical-container"
+			],
+			[
+				"gyan-portfolio",
+				"gyan-portfolio-vertical"
+			],
+			[
+				"title",
+				"title-subtitle"
+			],
+			[
+				"hori",
+				"horizontal_offset"
+			],
+			[
+				"load",
+				"loading"
+			],
+			[
+				"jquery-effects",
+				"jquery-effects-core"
+			],
+			[
+				"gyan-split",
+				"gyan-split-slider-imgage-bg"
+			],
+			[
+				"same",
+				"same_sticky"
+			],
+			[
+				"gyan-content-",
+				"gyan-content-switcher-holder"
+			],
+			[
+				"fle",
+				"flex-start"
+			],
+			[
+				"magin",
+				"margin-bottom"
+			],
+			[
+				"p",
+				"prefix_class"
+			],
+			[
+				"jus",
+				"justify-content"
+			],
+			[
+				"brder",
+				"border-radius"
+			],
+			[
+				"se",
+				"separator"
+			],
+			[
+				"slider",
+				"slider_navigation"
+			],
+			[
+				"print",
+				"print_r()"
+			],
+			[
+				"icon",
+				"icon_classes"
+			],
+			[
+				"btn_link",
+				"btn_link_key"
+			],
+			[
+				"highlit",
+				"highlight_text"
+			],
+			[
+				"esc",
+				"esc_attr"
+			],
+			[
+				"High",
+				"Highlighted"
+			],
+			[
+				"gyan-content",
+				"gyan-content-switcher-content"
+			],
+			[
+				"animate-",
+				"animate-merge.min.css"
+			],
+			[
+				"position_t",
+				"position_top_bottom"
+			],
+			[
+				"prog",
+				"progressbar"
+			],
+			[
+				"htmove",
+				"htmove-marker-one"
+			],
+			[
+				"gya",
+				"gyan-elements"
+			],
+			[
+				"lines",
+				"lines_count"
+			],
+			[
+				"lightbox",
+				"lightbox_on"
+			],
+			[
+				"swm",
+				"swm_gap_50"
+			],
+			[
+				"gyan-tsetim",
+				"gyan-testimonials-comment"
+			],
+			[
+				"line",
+				"line-height"
+			],
+			[
+				"padding",
+				"padding-right"
+			],
+			[
+				"text",
+				"text-decoration"
+			],
+			[
+				"border",
+				"border-radius"
+			],
+			[
+				"fas",
+				"fa-bars"
+			],
+			[
+				"array",
+				"array()"
+			],
+			[
+				"prepe",
+				"prependTo"
+			],
+			[
+				"esc_",
+				"esc_html"
+			],
+			[
+				"text-doco",
+				"text-decoration"
+			],
+			[
+				"backgorund",
+				"background"
+			],
+			[
+				"contact",
+				"contact-form-7"
+			],
+			[
+				"ucwor",
+				"ucwords()"
+			],
+			[
+				"var",
+				"var_dump()"
+			]
+		]
+	},
+	"buffers":
+	[
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"LiveReload: Enable/disable plugins",
+				"LiveReload: Enable/disable plug-ins"
+			],
+			[
+				"theme",
+				"UI: Select Theme"
+			],
+			[
+				"color",
+				"UI: Select Color Scheme"
+			],
+			[
+				"install",
+				"Package Control: Install Package"
+			]
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"file_history":
+	[
+		"/Users/maheshpatel/Sites/localhost/zscreenshot/idea/isotope.js",
+		"/Users/maheshpatel/Sites/localhost/zscreenshot/idea/jquery.js",
+		"/Users/maheshpatel/Sites/localhost/zscreenshot/idea/plugins.js",
+		"/Users/maheshpatel/Sites/localhost/zscreenshot/idea/settings.js",
+		"/Users/maheshpatel/Sites/localhost/help/help/index.html",
+		"/Users/maheshpatel/Rich-Projects/mywork.sublime-project",
+		"/Users/maheshpatel/Rich-Projects/mywork.sublime-workspace",
+		"/Users/maheshpatel/Sites/localhost/zscreenshot/idea/index.php",
+		"/Users/maheshpatel/Sites/localhost/zscreenshot/tech/index.php",
+		"/Users/maheshpatel/Desktop/temp.txt",
+		"/Users/maheshpatel/Desktop/digiqarc@digiqarc.com.coreftp",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/themes/jbs/customizer/fonts.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/arrays.php",
+		"/Users/maheshpatel/Sites/localhost/bizix/wp-content/plugins/gyan-elements/addons/advanced/gyan-team.php",
+		"/Users/maheshpatel/Sites/localhost/bizix/wp-content/plugins/gyan-elements/addons/basic/gyan-info-box.php",
+		"/Users/maheshpatel/Sites/localhost/kidsworld/wp-content/themes/kids-world/styling.css",
+		"/Users/maheshpatel/Sites/localhost/kidsworld/wp-content/themes/kids-world/framework/theme-filters.php",
+		"/Users/maheshpatel/Sites/localhost/kidsworld/wp-content/themes/kids-world/style.css",
+		"/Users/maheshpatel/Desktop/jquery-collagePlus-master/examples/example6.html",
+		"/Users/maheshpatel/Desktop/jquery-collagePlus-master/examples/example.html",
+		"/Users/maheshpatel/Desktop/jquery-collagePlus-master/examples/example3.html",
+		"/Users/maheshpatel/Desktop/jquery-collagePlus-master/examples/example2.html",
+		"/Users/maheshpatel/Desktop/jquery-collagePlus-master/examples/example5.html",
+		"/Users/maheshpatel/Desktop/jquery-collagePlus-master/examples/example-size-in-tag.html",
+		"/Users/maheshpatel/Desktop/jquery-collagePlus-master/examples/example-multiple-instances.html",
+		"/Users/maheshpatel/Desktop/jquery-collagePlus-master/examples/example4.html",
+		"/Users/maheshpatel/Desktop/jquery-collagePlus-master/examples/example1.html",
+		"/Users/maheshpatel/Desktop/jquery-collagePlus-master/examples/jquery.js",
+		"/Users/maheshpatel/Sites/localhost/raise/wp-content/themes/elvotics/assets/js/theme-settings.js",
+		"/Users/maheshpatel/Sites/localhost/zscreenshot/tech/plugins.js",
+		"/Users/maheshpatel/Sites/localhost/zscreenshot/tech/technology.php",
+		"/Users/maheshpatel/Sites/localhost/zscreenshot/idea/load.php",
+		"/Users/maheshpatel/Desktop/Sparki   Service Repair WordPress Theme FREE + Nulled /style.css",
+		"/Users/maheshpatel/Desktop/Sparki   Service Repair WordPress Theme FREE + Nulled /footer.php",
+		"/Users/maheshpatel/Desktop/Sparki   Service Repair WordPress Theme FREE + Nulled /functions.php",
+		"/Users/maheshpatel/Desktop/Sparki   Service Repair WordPress Theme FREE + Nulled /header.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/jbs-core.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/js/all-widgets.js",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/info-circles.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/css/widgets/info-circles.css",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/js/anime.js",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/themes/jbs/functions/theme-dashboard.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/split-slider.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/pie-donut-charts.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/full-screen-menu.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/link-showcase.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/js/all-widgets-min.js",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/options/includes/class-theme-settings.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/themes/jbs/customizer/output/styling-css.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/sections/css/sections.css",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/one-page-navigation.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/css/widgets/full-screen-menu.css",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/search.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/elementor/includes/controls/groups/flex-container.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/panel-popup.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/themes/jbs/header.php",
+		"/Users/maheshpatel/Sites/localhost/temp/menu/index.html",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/themes/jbs/css/main.css",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/navigation-menu.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/themes/jbs/css/main-min.css",
+		"/Users/maheshpatel/Sites/localhost/temp/menu/script.js",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/portfolio-standard.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/elements-fields.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/elements.php",
+		"/Users/maheshpatel/Sites/localhost/temp/menu/demo.css",
+		"/Users/maheshpatel/Sites/localhost/temp/index.html",
+		"/Users/maheshpatel/Desktop/FullscreenOverlayStyles-master/css/demo.css",
+		"/Users/maheshpatel/Sites/localhost/temp/menu/1/index.html",
+		"/Users/maheshpatel/Desktop/Multilevel-Accordion-Menu-Plugin-For-jQuery/index.html",
+		"/Users/maheshpatel/Desktop/Multilevel-Accordion-Menu-Plugin-For-jQuery/js/script.js",
+		"/Users/maheshpatel/Desktop/Multilevel-Accordion-Menu-Plugin-For-jQuery/css/style.css",
+		"/Users/maheshpatel/Desktop/FullscreenOverlayStyles-master/index.html",
+		"/Users/maheshpatel/Desktop/FullscreenOverlayStyles-master/css/style1.css",
+		"/Users/maheshpatel/Desktop/FullscreenOverlayStyles-master/js/classie.js",
+		"/Users/maheshpatel/Desktop/temp.css",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/css/widgets/overlay-menu.css",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/overlay-menu.php",
+		"/Users/maheshpatel/Desktop/icons8-close.svg",
+		"/Users/maheshpatel/Desktop/css-vertical-accordion-menu/css/style.css",
+		"/Users/maheshpatel/Desktop/css-vertical-accordion-menu/index.html",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/themes/jbs/footer.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/js/appear.js",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/js/appear.min.js",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/portfolio-vertical.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/css/widgets/portfolio-vertical.css",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/image.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/title.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/css/widgets/portfolio-vertical-min.css",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/js/extender-bg-color-animation.js",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/js/post-grid.js",
+		"/Users/maheshpatel/Sites/localhost/montagne/wp-content/plugins/montagne-core/class-montagnecore.php",
+		"/Users/maheshpatel/Sites/localhost/montagne/wp-content/themes/montagne/style.css",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/css/widgets/flip-box-min.css",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/js/anime.min.js",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/css/widgets/link-showcase.css",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/elementor/includes/controls/groups/flex-item.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/helpers.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/video-icon.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/cart.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/basic-slider.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/promo-box.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/css/widgets/title.css",
+		"/Users/maheshpatel/Desktop/improvements.txt",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/parts/grid/portfolio/standard.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/portfolio-tooltip.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/portfolio-overlay.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/portfolio-overlay-modern.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/portfolio-boxed-content.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/parts/grid/portfolio/tooltip.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/parts/grid/portfolio/overlay.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/parts/grid/portfolio/overlay-modern.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/parts/grid/portfolio/boxed-content.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/post-types/portfolio-metabox.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/parts/grid/portfolio-main.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/widgets/CompanyInfoWidget.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/filterable-gallery.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/css/widgets/filterable-gallery.css",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/css/widgets/filterable-gallery-min.css",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/css/widgets/portfolio-standard.css",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/dual-slider.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/team.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/image-slider.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/carousel-slider.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/video.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/flip-box.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/device-slider.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/image-carousel-slider.php",
+		"/Users/maheshpatel/Sites/localhost/jbs/wp-content/plugins/jbs-core/elements/allelements/icon-list.php"
+	],
+	"find":
+	{
+		"height": 39.0
+	},
+	"find_in_files":
+	{
+		"height": 235.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 39.0
+	},
+	"input":
+	{
+		"height": 81.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.SublimeLinter":
+	{
+		"height": 0.0
+	},
+	"output.find_results":
+	{
+		"height": 0.0
+	},
+	"pinned_build_system": "",
+	"project": "magnific-popup.min.sublime-project",
+	"replace":
+	{
+		"height": 74.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": false,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 338.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
